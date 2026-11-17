@@ -5408,6 +5408,143 @@ New to hunting trips? See [how to plan your first hunt](/blog/how-to-plan-your-f
 
 *Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
   },
+  {
+    slug: "massachusetts-gun-law-2026-question-9-age-21-ruling",
+    title: "Massachusetts Kept Its 2024 Gun Law: What Question 9 and the SJC's Age-21 Ruling Mean",
+    excerpt: "Massachusetts voters approved Question 9 on November 3, 2026, so Chapter 135 of the Acts of 2024 stays in force. Two weeks earlier, the Supreme Judicial Court upheld the age-21 rule for a license to carry. What each decision settled, and what is still being litigated.",
+    metaDescription: "Massachusetts Question 9 kept Chapter 135, the 2024 gun law, and the SJC upheld the age-21 license-to-carry rule in Commonwealth v. Thomson. What it means for gun owners.",
+    category: "State Laws",
+    categorySlug: "state-laws",
+    publishedAt: "2026-11-17",
+    readTime: "7 min read",
+    content: `*This article reflects Massachusetts law, the November 3, 2026 election results as reported by the Associated Press, and court decisions as of November 17, 2026. This is general information, not legal advice.*
+
+Two things happened to Massachusetts gun law in the space of two weeks. On October 20, 2026, the Supreme Judicial Court (SJC) upheld the rule that you must be 21 to get a license to carry. On November 3, voters approved Question 9, which keeps the state's 2024 firearms overhaul, Chapter 135 of the Acts of 2024, on the books.
+
+Neither event changes what Massachusetts gun owners have been required to do since October 2024. Both close off a route that some owners had hoped would change it.
+
+## Question 9: the vote
+
+Question 9 was a veto referendum, which works backwards from most ballot questions. A **yes** vote kept Chapter 135; a **no** vote would have repealed it. Gun-rights groups gathered the signatures to put it on the ballot and campaigned for no.
+
+Voters approved it. According to the Associated Press, roughly two-thirds voted yes. WBUR reported that all of the law's provisions remain in effect.
+
+The law was signed on July 25, 2024. Governor Healey attached an emergency preamble on October 2, 2024, which put it into effect immediately. That also meant the referendum petition could not suspend the law while it waited for the ballot, so owners have been living under it for two years already. The vote removes the possibility of a repeal; it doesn't add anything new.
+
+## What Chapter 135 does
+
+Chapter 135 is long. The [session law text](https://malegislature.gov/Laws/SessionLaws/Acts/2024/Chapter135) covers more than 150 sections. Some of the provisions owners ask about most:
+
+- **Assault-style firearms.** It replaced the old "assault weapon" definition with a broader "assault-style firearm" definition based on features, a list of named models, and a state roster.
+- **Privately made firearms.** It requires anyone making or assembling a gun at home to get a serial number from the state first, put it on the firearm, and register the firearm within 7 days.
+- **Registration.** It directs the state to run an electronic registration system for firearms possessed, made or assembled in Massachusetts, under G.L. c. 140, § 121B.
+- **Prohibited areas.** It makes it a crime to carry a firearm in a government building used for administration, courts or corrections (including the grounds and parking areas), and at a polling place or early-voting site while open, or within 150 feet of its entrance. A town may vote to exclude its own administrative buildings. Schools and colleges were already off-limits under existing law.
+- **Training.** The basic firearms safety course required for a license must now include live firearms training, though the law exempts people licensed before the live-fire requirement took effect.
+- **Extreme risk protection orders.** It broadened who may petition a court for one, adding categories such as certain health care providers and school administrators.
+
+The Executive Office of Public Safety and Security has issued several guidance letters on how parts of the law apply, and some provisions were phased in. If you're unsure whether a rule applies to you or to a specific firearm, check the current guidance or ask a Massachusetts firearms attorney.
+
+## The SJC age-21 ruling
+
+The case is *Commonwealth v. Thomson*, SJC-13856, decided October 20, 2026 ([read the opinion](https://commonwealthbeacon.org/wp-content/uploads/2026/10/Thomson-SJC-Ruling.pdf)). Mikai Thomson was 20 when he ran from a traffic stop and threw away a loaded handgun. He was convicted of carrying a firearm without a license. He had never applied for a license, and he argued that the age-21 requirement violated the Second Amendment.
+
+The SJC ruled 5-2 against him. Justice Wolohojian wrote for the majority:
+
+- Because Thomson never applied for a license, he could not challenge the rule **as applied** to him. He could challenge it **on its face**.
+- The court assumed, without deciding, that people under 21 are part of "the people" the Second Amendment protects.
+- Under the test from *New York State Rifle & Pistol Ass'n v. Bruen*, the court found the age-21 license requirement "consistent with the historical requirement that parents or other responsible adults be involved in supplying arms to those under twenty-one."
+
+Justices Kafker and Wendlandt dissented. They would have sent the case back for more briefing and expert historical evidence, noting that several federal appeals courts have reached the opposite result on other states' age limits.
+
+The age-21 rule isn't new. It predates Chapter 135, so the ruling doesn't depend on how the ballot question came out.
+
+## What under-21 adults can and can't do
+
+The opinion describes the state's graduated scheme. In short:
+
+- You must be 21 to get a **license to carry**, which is what you need for handguns and for large-capacity firearms.
+- Adults 18 to 20 may apply for a **firearm identification (FID) card**, which covers a narrower set of rifles and shotguns. Applicants 15 to 17 need a parent's consent.
+- Younger people may use firearms in supervised settings such as hunting, instruction and shooting sports, when the adult furnishing the firearm holds the right license or card.
+
+## What's still in court
+
+The SJC isn't the last word on the Second Amendment, and the courts are split on age limits for 18- to 20-year-olds. In its opinion, the SJC cited *Escher v. Noble*, a federal case in which a Massachusetts district judge upheld the same licensing age restriction on August 21, 2026. Other parts of Chapter 135 also face federal challenges. Any of these could reach the First Circuit or the U.S. Supreme Court, and a ruling there could change the law regardless of the vote.
+
+## What this means for you
+
+- **If you already comply with Chapter 135,** nothing changes because of the vote.
+- **If you were waiting on the ballot to register a privately made firearm or bring a firearm into compliance,** that wait is over.
+- **If you're 18 to 20,** the state license-to-carry age is 21, and the SJC has upheld it. An FID card is the route available to you now.
+- **If you're traveling into Massachusetts,** remember the state doesn't honor other states' carry permits. See our [Massachusetts gun law guide](/massachusetts/gun-laws) and our guide to [carrying across state lines](/reciprocity).
+
+*Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
+  },
+  {
+    slug: "new-gun-laws-january-1-2027",
+    title: "New Gun Laws Taking Effect January 1, 2027: Maine, Virginia, Maryland and California",
+    excerpt: "Four states have firearms laws that start January 1, 2027. Maine and Virginia ban unserialized \"ghost guns\" (with serialization routes), Maryland bans sales of \"machine gun convertible pistols,\" and California lengthens carry licenses and lets bowhunters carry a firearm during deer archery season.",
+    metaDescription: "Gun laws effective January 1, 2027: Maine and Virginia unserialized firearm bans, Maryland SB 334, California AB 1948 three-year CCW licenses and AB 1912 archery carry.",
+    category: "Legal Update",
+    categorySlug: "legal-update",
+    publishedAt: "2026-11-17",
+    readTime: "7 min read",
+    content: `*This article reflects statutes and enacted bill texts we checked in November 2026. It covers four states with notable firearms changes on January 1, 2027, not every state. Laws can be amended or blocked by courts before they start. This is general information, not legal advice.*
+
+January 1 is a common start date for new state laws. For gun owners, January 1, 2027 brings two bans on unserialized firearms, a ban on selling a class of popular pistols in Maryland, and two California changes that loosen rules rather than tighten them.
+
+## Maine: unserialized firearms
+
+Maine's new law, [25 M.R.S. chapter 253-A](https://legislature.maine.gov/statutes/25/title25sec2037.html) (Public Law 2025, chapter 537), became law without the governor's signature and its penalties apply starting January 1, 2027. It says a person may not:
+
+- Knowingly **possess** a firearm, frame or receiver, or an unfinished frame or receiver, that a federal firearms licensee hasn't imprinted with a serial number.
+- Knowingly **import, transfer or offer to transfer** one.
+- **Buy** a serialized frame or receiver, finished or unfinished, without a background check.
+
+**The serialization route.** Under [section 2039](https://legislature.maine.gov/statutes/25/title25sec2039.html), a federal firearms licensee may put a serial number on a firearm, frame or receiver that doesn't have one, and may schedule an appointment to do it. A person who has had an unfinished frame or receiver without a serial number for no more than 48 hours and has an appointment with a licensee is excepted.
+
+**Penalties.** Under [section 2038](https://legislature.maine.gov/statutes/25/title25sec2038.html), unlawful possession is a civil violation with a fine of up to $50 for a first offense, a Class D crime for a second, and a Class C crime after that. Unlawful import, transfer or purchase is a Class D crime for a first offense.
+
+If you own a homemade gun in Maine, the practical step is to contact a dealer about serializing it before January 1.
+
+## Virginia: unserialized firearms
+
+Virginia's law is HB 40 and SB 323 (2026), identical bills signed in April 2026. They create [Va. Code § 18.2-308.5:2](https://law.lis.virginia.gov/vacode/title18.2/chapter7/section18.2-308.5:2/). Starting January 1, 2027, it is unlawful to:
+
+- Import, buy, sell, offer for sale or transfer a completed or unfinished frame or receiver unless it is treated as a firearm under federal law and carries a valid serial number.
+- Make or assemble, import, buy, sell or transfer a firearm without a valid serial number.
+- Sell or transfer a firearm you made yourself without a federal manufacturing license.
+
+**Possession comes later.** The separate ban on knowingly **possessing** an unserialized firearm, frame or receiver (subsection C) starts July 1, 2027. That gives owners until then to have a dealer serialize a firearm. The statute lets a federal firearms licensee imprint a serial number and requires it to keep a record of the transaction.
+
+**Penalties.** A violation is a Class 1 misdemeanor; a second or later violation is a Class 4 felony. Antique firearms, permanently inoperable firearms, and firearms made before October 22, 1968 are excluded.
+
+## Maryland: "machine gun convertible pistols"
+
+Maryland's SB 334 bans the manufacture, sale, offer for sale, purchase, receipt or transfer of what it calls "machine gun convertible pistols" starting January 1, 2027. The definition centers on semiautomatic pistols with a cruciform trigger bar that can be readily converted to automatic fire. People who already own one may keep it. A federal judge denied a preliminary injunction against the law, and the case continues.
+
+We covered the definition, the exceptions and the litigation in detail in [Maryland gun law changes for October 2026](/blog/maryland-gun-law-changes-october-2026). Check the Maryland State Police list before you buy a pistol in Maryland after January 1.
+
+## California: longer carry licenses
+
+[AB 1948](https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1948) (Chapter 44, Statutes of 2026) amends Penal Code § 26220 so that a standard license to carry a concealed firearm (CCW) is valid for up to **three years** instead of two. The bill was sponsored by the San Bernardino County Sheriff and passed without a recorded no vote.
+
+The 90-day employment-based license doesn't change. Your current license keeps its current expiration date, so expect the longer term when you next renew.
+
+## California: carrying while bowhunting deer
+
+[AB 1912](https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1912) (Chapter 132, Statutes of 2026) amends Fish and Game Code § 4370. Since the 1950s, that section barred anyone hunting deer during archery season from possessing a firearm of any kind. AB 1912 removes that ban. Deer must still be taken with a bow during archery season, and the bill doesn't allow a firearm to be used to take deer.
+
+This change doesn't create a right to carry. You still need to be lawfully allowed to carry a firearm, such as under a CCW license or California's existing exemptions for licensed hunters, and all other carry and transport rules still apply.
+
+## Other changes to watch
+
+- **California** enacted several other firearms bills in 2026 with January 1, 2027 or later start dates, including changes to the Firearm Safety Certificate, protective-order rules and serial-number offenses. Some provisions phase in over several years. The California Department of Justice usually publishes an information bulletin on new laws around the turn of the year.
+- **Washington's** permit-to-purchase requirement starts later, on May 1, 2027. See [our guide](/blog/washington-permit-to-purchase-2027).
+
+Before you buy, sell, build or travel with a firearm in January, check your state's current law. See our [state gun law guides](/states).
+
+*Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
+  },
 ];
 
 const slugs = blogPosts.map((p) => p.slug);

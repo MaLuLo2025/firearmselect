@@ -893,6 +893,7 @@ export const faqData: FaqEntry[] = [
       { label: "State Gun Law Guides", href: "/states" },
       { label: "Colorado's 2026 Gun Purchase Requirements", href: "/blog/colorado-gun-laws-2026" },
       { label: "Can 18- to 20-Year-Olds Buy a Handgun in 2026?", href: "/blog/can-18-20-year-olds-buy-handgun-2026" },
+      { label: "Massachusetts' Age-21 Carry Ruling (Commonwealth v. Thomson)", href: "/blog/massachusetts-gun-law-2026-question-9-age-21-ruling" },
     ],
   },
 
@@ -1199,6 +1200,55 @@ export const faqData: FaqEntry[] = [
     relatedLinks: [
       { label: "Driving to an Out-of-State Hunt: Your Rifle and CWD Carcass Rules", href: "/blog/out-of-state-hunt-rifle-transport-cwd-carcass-rules" },
       { label: "Hunting License Guide", href: "/blog/hunting-license-guide-2025-2026" },
+    ],
+  },
+  // ── Gun Laws / Hunting (weekly cycle 2026-11-17 additions) ──
+  {
+    id: "massachusetts-question-9",
+    question: "Did Massachusetts repeal its 2024 gun law?",
+    answer:
+      "No. Question 9 on the November 3, 2026 ballot asked whether to keep Chapter 135 of the Acts of 2024. A yes vote kept it, and voters approved it, roughly two-thirds yes according to the Associated Press. The law has been in effect since October 2, 2024 and stays in force. Separately, on October 20, 2026 the Supreme Judicial Court upheld the rule that you must be 21 to get a license to carry in Commonwealth v. Thomson.",
+    keywords: ["Massachusetts", "Question 9", "Chapter 135", "referendum", "age 21", "license to carry", "Thomson", "SJC"],
+    category: "Gun Laws",
+    relatedLinks: [
+      { label: "Massachusetts Kept Its 2024 Gun Law: Question 9 and the Age-21 Ruling", href: "/blog/massachusetts-gun-law-2026-question-9-age-21-ruling" },
+      { label: "Massachusetts Gun Laws", href: "/massachusetts/gun-laws" },
+    ],
+  },
+  {
+    id: "unserialized-ghost-gun-laws-2027",
+    question: "Is it legal to own a homemade gun without a serial number?",
+    answer:
+      "Federal law generally allows an unlicensed person to make a firearm for personal use, but a growing number of states ban unserialized firearms. Two more start January 1, 2027. Maine bans possessing, importing or transferring an unserialized firearm, frame or receiver, with a route to have a dealer serialize it. Virginia bans making, buying, selling or transferring unserialized firearms on January 1, 2027, and bans possessing them starting July 1, 2027. Check your state's law, and if it requires serialization, contact a licensed dealer before the deadline.",
+    keywords: ["ghost gun", "unserialized", "serial number", "homemade", "privately made firearm", "80% lower", "Maine", "Virginia", "2027"],
+    category: "Gun Laws",
+    relatedLinks: [
+      { label: "New Gun Laws Taking Effect January 1, 2027", href: "/blog/new-gun-laws-january-1-2027" },
+      { label: "State Gun Law Guides", href: "/states" },
+    ],
+  },
+  {
+    id: "california-ccw-three-years",
+    question: "How long is a California concealed carry license valid?",
+    answer:
+      "Starting January 1, 2027, a standard California CCW license may be valid for up to three years instead of two, under AB 1948 (Chapter 44, Statutes of 2026). The 90-day employment-based license is unchanged. A license issued before then keeps its existing expiration date.",
+    keywords: ["California", "CCW", "concealed carry license", "AB 1948", "three years", "renewal", "2027"],
+    category: "Concealed Carry",
+    relatedLinks: [
+      { label: "New Gun Laws Taking Effect January 1, 2027", href: "/blog/new-gun-laws-january-1-2027" },
+      { label: "California Gun Laws", href: "/california/gun-laws" },
+    ],
+  },
+  {
+    id: "california-archery-deer-firearm",
+    question: "Can I carry a handgun while bowhunting deer in California?",
+    answer:
+      "Starting January 1, 2027, the archery-season ban on possessing a firearm while hunting deer is gone. AB 1912 (Chapter 132, Statutes of 2026) amended Fish and Game Code section 4370. Deer must still be taken with a bow during archery season, and the firearm can't be used to take deer. You still need to be lawfully allowed to carry the firearm under California's carry and transport rules.",
+    keywords: ["California", "archery", "bowhunting", "deer", "AB 1912", "handgun", "carry", "4370"],
+    category: "Hunting",
+    relatedLinks: [
+      { label: "New Gun Laws Taking Effect January 1, 2027", href: "/blog/new-gun-laws-january-1-2027" },
+      { label: "Hunting", href: "/hunting" },
     ],
   },
 ];

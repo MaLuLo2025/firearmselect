@@ -724,12 +724,12 @@ export const stateLawDetails: StateLawDetail[] = [
   },
   {
     stateSlug: "massachusetts",
-    effectiveDate: "October 23, 2024",
-    effectiveLaw: "HD 4420 (comprehensive reform)",
+    effectiveDate: "October 2, 2024",
+    effectiveLaw: "Chapter 135 of the Acts of 2024 (comprehensive reform; kept by voters in the November 2026 Question 9 referendum)",
     sections: [
       {
         heading: "Concealed Carry",
-        content: "Massachusetts requires a License to Carry (LTC) for concealed carry, issued by the local police chief. Massachusetts has historically been may-issue with significant discretion. Applicants must complete an approved firearms safety course, be at least 21 (or 18 for an FID card for long guns only), and pass a background check. The LTC is valid for six years.",
+        content: "Massachusetts requires a License to Carry (LTC) for concealed carry, issued by the local police chief. Massachusetts was historically may-issue with significant discretion; under Chapter 135, a licensing authority may deny an otherwise eligible applicant as unsuitable only on reliable, articulable and credible information. Applicants must complete an approved firearms safety course, be at least 21 (or 18 for an FID card for long guns only), and pass a background check. The LTC is valid for six years.",
         keyStatute: "M.G.L. Chapter 140, §§ 131-131P — licensing provisions for firearms.",
       },
       {
@@ -742,14 +742,14 @@ export const stateLawDetails: StateLawDetail[] = [
       },
       {
         heading: "Prohibited Locations",
-        content: "Massachusetts prohibits carry in: schools and school grounds, courthouses, airports, and any location with posted prohibition. The 2024 reform (HD 4420) added additional restricted locations including government buildings, polling places, hospitals, public transit, parks, and houses of worship.",
+        content: "Massachusetts prohibits carry in: schools and school grounds, courthouses, airports, and any location with posted prohibition. Chapter 135 of the Acts of 2024 added government buildings used for administration, courts or corrections (including grounds and parking areas, unless a town votes to exclude its own administrative buildings) and polling places or early-voting sites while open, plus 150 feet from the entrance.",
       },
       {
         heading: "Purchase Requirements",
         content: "Massachusetts requires an LTC or FID card to purchase any firearm. All sales (including private) must be reported to the state through the Electronic Firearms Transaction System. Massachusetts has an assault weapons ban, a magazine capacity limit of 10 rounds (pre-ban magazines grandfathered), and comprehensive firearms registration through the state transaction system. There is no explicit waiting period beyond licensing. The 2024 reform added a ban on ghost guns and strengthened red flag law provisions.",
       },
     ],
-    citations: "M.G.L. Chapter 140 (firearms licensing); M.G.L. Chapter 269 (weapons crimes); HD 4420 (2024 comprehensive reform).",
+    citations: "M.G.L. Chapter 140 (firearms licensing); M.G.L. Chapter 269 (weapons crimes, including § 10(k) prohibited areas); Chapter 135 of the Acts of 2024 (comprehensive reform); Commonwealth v. Thomson, SJC-13856 (2026) (age-21 license requirement upheld).",
   },
   {
     stateSlug: "mississippi",
