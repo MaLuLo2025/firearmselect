@@ -1251,6 +1251,27 @@ export const faqData: FaqEntry[] = [
       { label: "Hunting", href: "/hunting" },
     ],
   },
+  {
+    id: "buy-handgun-out-of-state-fifth-circuit",
+    question: "Can I buy a handgun directly from a dealer in another state now?",
+    answer: "Generally no. Federal law still bars a dealer from selling a handgun to a resident of another state, so the purchase goes through a dealer in your home state. On September 18, 2026, the Fifth Circuit held those restrictions unconstitutional in Elite Precision Customs v. ATF, but the ruling binds only federal courts in Texas, Louisiana and Mississippi, the judgment is in favor of the four plaintiffs, and who else it covers is unsettled as of November 22, 2026. Rifles and shotguns are different: a dealer may sell one in person to a resident of any state if the sale complies with both states' laws. See our [explainer](/blog/fifth-circuit-interstate-handgun-purchase-ban-2026).",
+    keywords: ["out of state", "interstate", "handgun", "Elite Precision", "922(b)(3)", "FFL transfer", "Fifth Circuit"],
+    category: "Buying Your First Firearm",
+    relatedLinks: [
+      { label: "The Fifth Circuit's Interstate Handgun Ruling", href: "/blog/fifth-circuit-interstate-handgun-purchase-ban-2026" },
+      { label: "Interstate Purchases and FFL Transfers", href: "/blog/interstate-firearm-purchases-ffl-transfer-2026" },
+    ],
+  },
+  {
+    id: "ammunition-background-check-states",
+    question: "Do I need a background check or license to buy ammunition?",
+    answer: "Not under federal law, which has age limits for dealer sales (18 for rifle and shotgun ammunition, 21 for other ammunition) and bars prohibited persons from possessing ammunition, but no background check. Some states add their own rules: California requires a state eligibility check for every purchase, New York requires sellers to run a state background check, and Illinois (FOID card), Massachusetts (FID or LTC), New Jersey (for handgun ammunition) and Connecticut require a license or certificate to buy. California's check is being challenged in Rhode v. Bonta; as of November 22, 2026 it remains in effect. See our [state guide](/blog/ammunition-laws-by-state-2026).",
+    keywords: ["ammunition", "ammo", "background check", "FOID", "Rhode v. Bonta", "buy ammo online", "age"],
+    category: "Buying Your First Firearm",
+    relatedLinks: [
+      { label: "Ammunition Laws by State (2026)", href: "/blog/ammunition-laws-by-state-2026" },
+    ],
+  },
 ];
 
 export function getFaqsByCategory(category: string): FaqEntry[] {

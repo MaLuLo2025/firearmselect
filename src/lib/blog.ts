@@ -3778,7 +3778,7 @@ Yes, though pre-existing incidents may not be covered by a new provider. Coverag
     category: "Buying Guides",
     categorySlug: "buying-guides",
     publishedAt: "2026-09-28",
-    dateModified: "2026-11-02",
+    dateModified: "2026-11-23",
     readTime: "9 min read",
     content: `*This article reflects federal and state firearm transfer rules as of publication in September 2026. State laws in this area shift frequently. Confirm current requirements with your local FFL and your state's licensing authority before completing a purchase.*
 
@@ -3790,7 +3790,7 @@ This guide covers the actual mechanics of an interstate firearm purchase in 2026
 
 Under the Gun Control Act of 1968, codified at 18 U.S.C. § 922, an unlicensed person cannot receive a firearm across state lines from another unlicensed person. If the seller is not a federally licensed dealer, and you are not either, the firearm has to go through a licensed intermediary. That intermediary is the FFL — the Federal Firearms Licensee — in your state of residence.
 
-The rule differs slightly for long guns and handguns. **Handguns** must be purchased in your state of residence, which effectively means the transfer has to go through an FFL in your state. **Long guns** — rifles and shotguns — can be purchased in a contiguous state at a licensed dealer's premises if the sale complies with the laws of both states, but for interstate mail-order purchases (which is what most online sales are), the same FFL-in-your-state rule applies.
+The rule differs slightly for long guns and handguns. **Handguns** must be purchased in your state of residence, which effectively means the transfer has to go through an FFL in your state. **Long guns** — rifles and shotguns — can be bought in person at a licensed dealer's premises in any state, not just a neighboring one, if the sale complies with the laws of both states ([18 U.S.C. 922(b)(3)](https://www.law.cornell.edu/uscode/text/18/922)). For interstate mail-order purchases (which is what most online sales are), the same FFL-in-your-state rule applies. In September 2026, the Fifth Circuit held the federal ban on direct interstate handgun sales unconstitutional, but who that ruling covers is unsettled; see [our explainer on that case](/blog/fifth-circuit-interstate-handgun-purchase-ban-2026).
 
 The mechanics are consistent across the country. The out-of-state seller ships the firearm to your local FFL. Your FFL receives it into their bound book. You go to the FFL's premises, complete ATF Form 4473, submit to a NICS background check, and if you clear, you take the firearm home. The FFL charges a transfer fee for this service, usually between $25 and $75 depending on the market.
 
@@ -5490,6 +5490,125 @@ This change doesn't create a right to carry. You still need to be lawfully allow
 - **Washington's** permit-to-purchase requirement starts later, on May 1, 2027. See [our guide](/blog/washington-permit-to-purchase-2027).
 
 Before you buy, sell, build or travel with a firearm in January, check your state's current law. See our [state gun law guides](/states).
+
+*Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
+  },
+  {
+    slug: "fifth-circuit-interstate-handgun-purchase-ban-2026",
+    title: "The Fifth Circuit Struck the Ban on Buying a Handgun Out of State. What Changes, and for Whom",
+    excerpt: "On September 18, 2026, the Fifth Circuit held that the federal laws barring direct handgun sales to out-of-state buyers violate the Second Amendment. The ruling is real, but who it covers is unsettled, and outside the case nothing has changed yet. Here is what the court decided and what it means for buyers and dealers.",
+    metaDescription: "Elite Precision Customs v. ATF explained: the Fifth Circuit's ruling on 18 U.S.C. 922(a)(3), (a)(5) and (b)(3), who it covers, and what still applies to handgun buyers.",
+    category: "Legal Update",
+    categorySlug: "legal-update",
+    publishedAt: "2026-11-23",
+    readTime: "7 min read",
+    content: `*This article reflects the court record and federal law as of November 22, 2026. The case may still be reviewed, and who the ruling protects is unsettled. Check the current docket and talk to your dealer before you rely on anything here. This is general information, not legal advice.*
+
+For decades, buying a handgun from a dealer in another state has meant an extra step: the dealer ships the gun to a licensed dealer in your home state, and you pick it up there. On September 18, 2026, a divided panel of the U.S. Court of Appeals for the Fifth Circuit held that the federal laws behind that rule violate the Second Amendment.
+
+That does not mean you can walk into an out-of-state gun shop and leave with a handgun. The ruling came in a lawsuit with four plaintiffs, the court did not say how far its judgment reaches, and the rest of the country is still under the old rule. Here is what the court decided, what is still unsettled, and what applies to you.
+
+## What the court decided
+
+The case is *Elite Precision Customs, L.L.C. v. ATF*, No. 25-11206 ([opinion](https://www.courtlistener.com/opinion/10976968/elite-precision-v-atf/)). Judge Jerry Smith wrote the opinion; Judge Kurt Engelhardt joined it, and Judge Catharina Haynes dissented.
+
+The plaintiffs challenged three provisions of the Gun Control Act of 1968 ([18 U.S.C. 922](https://www.law.cornell.edu/uscode/text/18/922)):
+
+- **922(a)(3)** bars an unlicensed person from bringing into or receiving in their home state a firearm they bought outside it.
+- **922(a)(5)** bars an unlicensed person from selling or delivering a firearm to an unlicensed resident of another state.
+- **922(b)(3)** bars a licensed dealer from selling or delivering a firearm to someone who does not live in the dealer's state. It has an exception that lets a dealer sell a rifle or shotgun in person to a resident of another state if the sale complies with both states' laws. There is no such exception for handguns.
+
+The court called these provisions, taken together, the "Nonresident Handgun Purchase Ban." It also noted a matching ATF regulation, [27 CFR 478.99(a)](https://www.ecfr.gov/current/title-27/chapter-II/subchapter-B/part-478/subpart-F/section-478.99), and said it did not need to address that rule separately.
+
+Applying the Supreme Court's test from *New York State Rifle & Pistol Association v. Bruen*, the majority held that buying a handgun is conduct the Second Amendment's text covers, so the government had to show the ban fits the nation's historical tradition of firearms regulation. It held that the government had not done so. The court reversed the district court's dismissal and "rendered judgment" for the plaintiffs.
+
+## Who the plaintiffs are
+
+The four plaintiffs are a Texas licensed manufacturer and dealer (Elite Precision Customs), two individual buyers who live in Arizona and New Mexico, and the Firearms Policy Coalition, a nonprofit gun-rights group. The individual buyers said they would buy handguns directly from the Texas dealer but for the ban. One said routing a purchase through a dealer in his home state typically costs him $30 to $40 and delays possession.
+
+## What is still unsettled
+
+**Who the ruling covers.** The Fifth Circuit's judgment is in favor of the plaintiffs. The court did not spell out the terms of the injunction they asked for. An [NSSF member alert](https://www2.nssf.org/l/127421/2026-09-21/5sh7qt) said the scope of relief is unsettled because the court rendered judgment "without any further instructions as to the parameters of the permanent injunction." Since the Supreme Court's 2025 decision in *Trump v. CASA*, federal courts have been limited in granting relief to people who are not parties. Whether this judgment protects only the four plaintiffs, or also members of the Firearms Policy Coalition, has not been settled in anything we found.
+
+**Whether the ruling is in effect.** A court of appeals decision takes effect when the court issues its mandate. The [court's docket entry for the opinion](https://www.courtlistener.com/docket/71826576/elite-precision-v-atf/) lists November 9, 2026 as the mandate issue date. The public mirror of the docket we checked on November 22 showed no filings after the September 18 judgment, so we could not confirm whether the mandate issued on that date or whether the government asked for rehearing.
+
+**Whether the Supreme Court will take it up.** The ruling conflicts with the Second Circuit, which upheld the same restrictions in *United States v. Vereen*. A split between federal appeals courts is one of the main reasons the Supreme Court agrees to hear a case. The government's deadline to ask the Supreme Court for review is generally 90 days after the judgment (December 17, 2026), or later if rehearing was sought or the deadline is extended.
+
+## If you buy handguns
+
+- **Outside Texas, Louisiana and Mississippi, nothing has changed.** Fifth Circuit decisions bind federal courts only in those three states. Everywhere else, a dealer still may not sell you a handgun if you live in another state, and the purchase still goes through a dealer in your home state.
+- **Even inside the Fifth Circuit, assume the old rule unless you are a plaintiff.** Unless a court order or ATF guidance says otherwise, a dealer that sells a handgun directly to a nonresident who is not covered by the judgment takes on criminal risk. Expect most dealers to keep requiring an in-state transfer.
+- **Your home state's law still applies.** Many states have their own requirements for acquiring a handgun, such as a purchase permit, a waiting period, or a requirement that the transfer happen through an in-state dealer. A federal ruling does not change those.
+- **The background check still applies.** Nothing in the decision touches Form 4473 or the NICS check.
+
+For how the in-state transfer works today, see our guide to [interstate purchases and FFL transfers](/blog/interstate-firearm-purchases-ffl-transfer-2026).
+
+## If you are a dealer
+
+The [NSSF alert](https://www2.nssf.org/l/127421/2026-09-21/5sh7qt) advised dealers to proceed with caution. Until ATF issues guidance or a court defines who the judgment protects, a direct handgun sale to a nonresident is a sale under the old rule for anyone who is not a party. If a customer says they are covered, ask for the court order that says so and talk to counsel before you rely on it.
+
+## Related: the under-21 handgun case
+
+The Fifth Circuit has also held the federal ban on dealer handgun sales to 18- to 20-year-olds unconstitutional, in *Reese v. ATF*, and the Justice Department said in September 2026 that it will no longer criminally enforce that limit against dealers. See [Can 18- to 20-year-olds buy a handgun in 2026?](/blog/can-18-20-year-olds-buy-handgun-2026)
+
+We will update this article if the government seeks Supreme Court review, a court defines the scope of the judgment, or ATF issues guidance.
+
+*Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
+  },
+  {
+    slug: "ammunition-laws-by-state-2026",
+    title: "Buying Ammunition in 2026: Background Checks, Licenses, Age Limits and Online Orders",
+    excerpt: "In most states you can buy ammunition with no more than an ID check. A handful require a license or a background check for every purchase, and that changes how online orders work. Here is the federal floor, the states with the strictest rules, and the California case that could change them.",
+    metaDescription: "Ammunition laws by state in 2026: federal age limits, states that require a license or background check to buy ammo (CA, NY, IL, MA, NJ, CT), and online order rules.",
+    category: "State Laws",
+    categorySlug: "state-laws",
+    publishedAt: "2026-11-23",
+    readTime: "8 min read",
+    content: `*This article reflects federal law and the state statutes we checked in November 2026. It covers the states with the most restrictive ammunition purchase rules, not every state's law, and local rules can add more. Check your state's law before you buy or ship. This is general information, not legal advice.*
+
+Federal law treats ammunition far more lightly than firearms. You do not need a federal license to sell it, and there is no federal background check to buy it. A handful of states fill that gap with their own rules, and those rules decide whether you can order ammunition online, whether a store has to check you against a state database, and what you have to show at the counter.
+
+## The federal floor
+
+**Age limits.** Under [18 U.S.C. 922(b)(1)](https://www.law.cornell.edu/uscode/text/18/922), a federally licensed dealer may not sell ammunition to anyone under 18, and may not sell ammunition other than shotgun or rifle ammunition to anyone under 21. That provision applies to licensed dealers. A separate provision, 922(x), bars anyone, licensed or not, from transferring ammunition "suitable for use only in a handgun" to a person under 18, with exceptions for things like supervised target shooting and hunting.
+
+The Justice Department said in September 2026 that it will no longer criminally enforce the federal under-21 limit on dealer *handgun* sales. That opinion addressed handguns; we did not find guidance on whether it extends to handgun ammunition. Many stores also set their own age policies. See [Can 18- to 20-year-olds buy a handgun in 2026?](/blog/can-18-20-year-olds-buy-handgun-2026) for where the age litigation stands.
+
+**Prohibited persons.** Anyone barred from possessing firearms under 922(g), such as a person with a felony conviction, is also barred from possessing ammunition.
+
+**No license to sell.** Federal law requires a license to manufacture or import ammunition, not to sell it at retail. That is why big-box stores and online retailers can sell ammunition without being firearms dealers.
+
+## States that require a license or a check for every purchase
+
+The states below go well beyond the federal floor. Each summary is based on the statute cited.
+
+**California.** Since July 1, 2019, ammunition vendors must get approval from the California Department of Justice before every sale ([Penal Code 30352](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=30352)). Most buyers go through a "Standard Ammunition Eligibility Check," which matches the buyer against the state's firearm records; buyers without a record can use a one-time "Basic" check, and holders of a Certificate of Eligibility can use that, according to the [California DOJ's ammunition FAQ](https://oag.ca.gov/firearms/apfaqs). Ammunition bought online or out of state generally must be delivered to a licensed California vendor, who runs the check before handing it over.
+
+**New York.** Sellers of ammunition must register with the State Police, and a seller may not transfer ammunition without running a background check through the state, under [Penal Law 400.03](https://www.nysenate.gov/legislation/laws/PEN/400.03). The State Police's [ammunition records page](https://gunsafety.ny.gov/ammunition-registration) explains the seller registration.
+
+**Illinois.** You must hold a Firearm Owner's Identification (FOID) card to acquire or possess ammunition, and a seller may not transfer ammunition to someone who does not display one ([430 ILCS 65/2 and 65/3](https://www.ilga.gov/Legislation/ILCS/Articles?ActID=1657&ChapterID=39)). Out-of-state sellers shipping to Illinois residents must get a copy of the buyer's FOID card and ID, and may ship only to an address on one of those documents.
+
+**Massachusetts.** Buying or possessing ammunition requires a Firearm Identification card or License to Carry, depending on the type of ammunition, under [Chapter 140](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140). Some online sellers ship to Massachusetts buyers only through a licensed dealer.
+
+**New Jersey.** Buying handgun ammunition requires a Firearms Purchaser Identification Card, a permit to purchase a handgun, or a permit to carry, shown with a photo ID ([N.J.S. 2C:58-3.3](https://law.justia.com/codes/new-jersey/title-2c/section-2c-58-3-3)). A 2022 law requires retail dealers to report handgun ammunition sales to the State Police electronically.
+
+**Connecticut.** Buying ammunition requires a pistol permit, an eligibility certificate, or an ammunition certificate, under [Conn. Gen. Stat. 29-38m](https://www.cga.ct.gov/current/pub/chap_529.htm#sec_29-38m). Selling ammunition to someone without one is a felony.
+
+Other states have narrower rules, such as additional age limits, limits on certain types of ammunition, or record-keeping duties for sellers. If you live outside the states above, check your own state's law before assuming the federal floor is all that applies.
+
+## The California case that could change this
+
+California's background check for every purchase is the strictest of these rules, and it is in court. In *Rhode v. Bonta*, a three-judge Ninth Circuit panel held on July 24, 2025 that the check violates the Second Amendment. The full court then agreed to rehear the case, which set the panel decision aside, and an 11-judge panel heard argument on March 25, 2026. The law has stayed in effect throughout. As of November 22, 2026, we found no decision from the larger panel; the Ninth Circuit lists pending cases on its [en banc status page](https://www.ca9.uscourts.gov/cases/en-banc/). Whatever it decides, further review by the full court or the Supreme Court is possible.
+
+## Ordering ammunition online
+
+- **Check the seller's shipping restrictions.** Many online retailers will not ship directly to California buyers, require a FOID card for Illinois, and set conditions for other states with licensing or background-check rules.
+- **Expect an adult signature.** Carriers set their own rules for shipping ammunition, and many retailers require an adult signature at delivery.
+- **Local rules can add more.** Some cities have their own ammunition ordinances on top of state law.
+
+## Traveling with ammunition
+
+Carrying ammunition through a state with strict rules is different from buying it there. For how federal transport protection works when you drive through such a state, see our guide to [driving to an out-of-state hunt](/blog/out-of-state-hunt-rifle-transport-cwd-carcass-rules), and for air travel, [flying with firearms](/blog/flying-with-firearms-tsa-rules).
 
 *Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
   },
