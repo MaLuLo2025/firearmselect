@@ -592,7 +592,7 @@ export const faqData: FaqEntry[] = [
   {
     id: "permit-before-buying",
     question: "Do I need a permit before I can buy a handgun?",
-    answer: "Federally, you need to be 21 (or 18 in some states for private sales), pass a background check, and have valid identification. A few states have universal background check or permit-to-purchase requirements that condition handgun purchases on additional documentation. Carrying concealed in public is what triggers the permit requirement in non-constitutional-carry states — buying does not.",
+    answer: "Not under federal law, but some states require one. Federally, a licensed dealer will run a background check and check your ID; ATF's published minimum age for buying a handgun from a dealer is 21, and an unlicensed private seller may not transfer a handgun to anyone under 18. (In September 2026 the Justice Department said it will not criminally enforce the dealer age-21 limit for law-abiding 18- to 20-year-olds, but ATF's guidance still says 21 and many states set 21 themselves.) Several states require a permit, license or certificate before you can buy a handgun, for example Maryland's Handgun Qualification License, and Washington adds a permit-to-purchase requirement in 2027. A purchase permit is separate from a carry permit; check your state's gun law page for both.",
     keywords: ["permit", "buy", "handgun", "background check", "purchase", "age requirement"],
     category: "Buying Your First Firearm",
     relatedLinks: [

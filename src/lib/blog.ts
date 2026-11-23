@@ -124,12 +124,15 @@ Dealers may not substitute any other document for the official eligibility card.
     category: "Concealed Carry",
     categorySlug: "concealed-carry",
     publishedAt: "2026-08-09",
-    readTime: "7 min read",
-    content: `Carrying a concealed firearm across state lines without verifying reciprocity is one of the more serious mistakes a permit holder can make. In states that do not recognize your home-state permit, carrying concealed can result in felony charges — not a citation, not a misdemeanor in most cases, but charges that can permanently affect your firearms rights. Understanding how reciprocity works before you travel is not optional.
+    dateModified: "2026-11-22",
+    readTime: "8 min read",
+    content: `*This article reflects state carry and reciprocity rules as of November 22, 2026. Reciprocity changes often; verify each state's current rules before you travel. This is general information, not legal advice.*
+
+Carrying a concealed firearm across state lines without verifying reciprocity is one of the more serious mistakes a permit holder can make. In states that do not recognize your home-state permit, carrying concealed can result in felony charges — not a citation, not a misdemeanor in most cases, but charges that can permanently affect your firearms rights. Understanding how reciprocity works before you travel is not optional.
 
 ## How Reciprocity Agreements Work
 
-Reciprocity is an agreement, either formal or informal, between states to honor each other's concealed carry permits. There is no federal law requiring any state to recognize any other state's permit. Each state sets its own policy.
+Reciprocity is an agreement, either formal or informal, between states to honor each other's concealed carry permits. There is no federal law requiring any state to recognize any other state's permit. Congress has considered national reciprocity repeatedly; the current bill, [H.R. 38](https://www.congress.gov/bill/119th-congress/house-bill/38), was reported by the House Judiciary Committee in 2025 and placed on the House calendar in October 2025, but as of November 22, 2026 it had not received a floor vote. Each state sets its own policy, either by statute (listing the states it honors, or setting a standard such as honoring any state that honors its permits) or by agreements entered into by its attorney general or governor.
 
 Reciprocity can take several forms:
 
@@ -139,22 +142,32 @@ Reciprocity can take several forms:
 
 **Unilateral recognition:** Some states honor all valid out-of-state permits regardless of whether the issuing state recognizes their permit in return. This is not uncommon among more permissive states.
 
-**Permitless carry states:** A growing number of states allow any legal firearm owner who could qualify for a permit to carry concealed without obtaining one. However, when traveling from a permitless carry state, you cannot rely on your state's permitless carry policy to protect you in another state — you need a permit the destination state recognizes.
+**Permitless carry states:** A growing number of states allow adults who are legally allowed to have a firearm to carry concealed without a permit. Your home state's permitless carry does not travel with you. Outside your home state, you need either a permit the state you are in recognizes, or that state's own permitless carry rules must cover visitors and you must meet them (age and other conditions vary). Not every permitless carry state extends it to non-residents; see [which constitutional carry states let visitors carry without a permit](/blog/constitutional-carry-states-for-non-residents-2026).
 
 ## States That Do Not Honor Most Out-of-State Permits
 
 Several states and jurisdictions have extremely limited or zero reciprocity with most other states:
 
-- **California** — does not honor any out-of-state concealed carry permits. Non-resident carry requires a California permit, which is not available to non-residents under standard procedures.
+- **California** — does not honor any out-of-state concealed carry permits. Since January 1, 2026, non-residents may apply for a California CCW license through a county sheriff or city police chief under AB 1078 (see the [California DOJ bulletin](https://oag.ca.gov/system/files/media/2026-dle-13.pdf)); applicants must meet the non-resident requirements, including live-fire training.
 - **New York** — does not honor out-of-state permits. New York City has additional, more restrictive requirements than the rest of the state.
 - **New Jersey** — does not honor out-of-state permits.
 - **Illinois** — does not honor out-of-state permits. Illinois residents may obtain a Firearm Owner's Identification (FOID) card and a concealed carry license, but neither covers non-residents from non-reciprocal states.
 - **Maryland** — does not honor most out-of-state permits.
 - **Hawaii** — does not honor out-of-state permits, and obtaining a Hawaii permit is extremely difficult by design.
-- **Massachusetts** — does not honor out-of-state permits. Massachusetts has a separate non-resident permit process, but approval is discretionary and not widely granted.
-- **Washington, D.C.** — does not honor any out-of-state permit. D.C. has its own licensing process; non-resident licenses are not issued.
+- **Massachusetts** — does not honor out-of-state permits. Non-residents can apply to the state for a Non-Resident Temporary License to Carry ([M.G.L. c. 140, § 131F](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section131F)). Since 2022 the statute says the license "shall" be issued unless the applicant is prohibited or found unsuitable; the license generally lasts one year, and processing can take time, so apply well before you travel.
+- **Washington, D.C.** — does not honor any out-of-state permit. Non-residents can apply to the Metropolitan Police Department for a D.C. concealed carry license, which requires registering the handgun with MPD and completing D.C.'s training (16 hours of classroom training plus 2 hours of range training, per [MPD](https://mpdc.dc.gov/node/1799821)).
 
 Driving through any of these jurisdictions with a loaded, concealed firearm — regardless of whether your permit is valid at your origin and destination — can result in arrest and prosecution.
+
+## The Law Where You Are Applies, Not Your Home State's
+
+Once you are in another state, its rules govern, even if your permit is honored there. That includes:
+
+- **Where you can carry.** States differ on restaurants that serve alcohol, places of worship, and other locations.
+- **Vehicle carry.** Rules on how a firearm must be stored in a vehicle, and whether a loaded magazine can be kept with it, vary significantly.
+- **Duty to inform.** Some states require you to tell an officer you are carrying when you are stopped; others do not.
+
+Check the rules for every state on your route, not just your destination.
 
 ## Non-Resident Permit Issues
 
@@ -1421,7 +1434,7 @@ Bruen created a new framework but did not resolve every question. Lower courts a
     category: "Education",
     categorySlug: "education",
     publishedAt: "2026-03-15",
-    dateModified: "2026-11-02",
+    dateModified: "2026-11-22",
     readTime: "9 min read",
     content: `Buying your first firearm is a decision that deserves careful thought, honest self-assessment, and a commitment to ongoing education. Whether your primary motivation is home defense, recreational shooting, or exercising your constitutional right, the process is more straightforward than most people expect. Here is what you need to know.
 
@@ -1435,11 +1448,11 @@ Do you have a plan for secure storage? If you have children in the home, secure 
 
 ## The purchase process
 
-The federal process for buying a firearm from a licensed dealer is the same in every state. You must be at least 18 years old to purchase a rifle or shotgun from a federally licensed dealer, and at least 21 to purchase a handgun. You will fill out ATF Form 4473 (details: https://www.atf.gov/firearms), which asks questions about your identity, residency, and eligibility. The dealer will then run a National Instant Criminal Background Check System (NICS) check through the FBI (https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/nics).
+The federal process for buying a firearm from a licensed dealer is the same in every state. Under federal law you must be at least 18 to buy a rifle or shotgun from a licensed dealer. ATF's published rule for handguns is 21 ([ATF minimum-age guidance](https://www.atf.gov/resource-center/minimum-age-gun-sales-and-transfers)); in September 2026 the Justice Department said it will not criminally enforce that limit against dealers selling to law-abiding 18- to 20-year-olds, but ATF's guidance has not changed and many state laws set 21 on their own. Our guide to [whether 18- to 20-year-olds can buy a handgun](/blog/can-18-20-year-olds-buy-handgun-2026) explains where that stands. You will fill out [ATF Form 4473](https://www.atf.gov/firearms/docs/4473-part-1-firearms-transaction-record-over-counter-atf-form-53009/download), which asks questions about your identity, residency, and eligibility. The dealer then runs a National Instant Criminal Background Check System (NICS) check, either with the FBI or, in states that run their own checks, with a state agency ([FBI NICS overview](https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/nics)).
 
 In most cases, the background check takes minutes. You will receive a "proceed," "delayed," or "denied" response. A "proceed" means you can complete the purchase. A "delayed" means NICS needs more time. If three business days pass with no answer (up to 10 for some buyers under 21), federal law allows the dealer to transfer, though the dealer is not required to and some wait for a final answer. Our guide to [delayed background checks](/blog/nics-background-check-delayed-what-happens-2026) explains the rules. A "denied" means you are prohibited from purchasing.
 
-Some states have additional requirements beyond the federal process. These may include waiting periods (typically 3 to 14 days), state-specific permits or licenses required before purchase, registration requirements, or additional state-level background checks.
+Some states have additional requirements beyond the federal process. These may include waiting periods (from 72 hours to 14 days in the states that have them; see our [waiting periods guide](/blog/firearm-waiting-periods)), state-specific permits or licenses required before purchase, registration requirements, or additional state-level background checks.
 
 ## Choosing your first firearm
 
@@ -2535,7 +2548,7 @@ If you receive notice of a temporary ERPO:
     category: "Gun Laws",
     categorySlug: "gun-laws",
     publishedAt: "2026-07-14",
-    dateModified: "2026-10-26",
+    dateModified: "2026-11-22",
     readTime: "6 min read",
     content: `Waiting periods impose a mandatory delay between the time of purchase and when a buyer can take possession of a firearm. If you've been surprised to learn your purchase won't be ready for several days, or if you're planning a purchase in an unfamiliar state, here's what you need to know.
 
@@ -2574,7 +2587,7 @@ Status as of October 2026. Several of the laws below are in active litigation; c
 
 **Vermont: 72 hours, capped at 7 business days ([13 V.S.A. § 4019a](https://legislature.vermont.gov/statutes/section/13/085/04019a)).** A person may not transfer a firearm until the earlier of two times: 72 hours after the dealer receives a unique identification number for the transfer from NICS, or seven business days after the dealer contacted NICS to start the check. The rule does not apply to transfers that do not require a background check under federal or Vermont law. A violation is punishable by up to one year in prison, a $500 fine, or both. The law took effect July 1, 2023. A federal district court denied a preliminary injunction, and the challengers' appeal, *Vermont Federation of Sportsmen's Clubs v. Birmingham* (2d Cir. No. 24-2026), was argued April 28, 2026. As of October 2026, the Second Circuit had not issued a decision, and the law is in effect.
 
-**No federal waiting period:** Federal law does not impose a waiting period. The NICS system allows dealers to transfer after a "proceed" response is received. The three-business-day default provision (the "Charleston Loophole") allows transfer after three business days if the check hasn't returned a response — but this is separate from state-mandated waiting periods.
+**No federal waiting period:** Federal law does not impose a waiting period. The NICS system allows dealers to transfer after a "proceed" response is received. The three-business-day default provision allows a dealer to transfer after three business days if the check hasn't returned a response (critics call this the "Charleston loophole," after the 2015 Charleston church shooting). For buyers under 21, federal law can extend that window to up to 10 business days when the check needs more time ([18 U.S.C. § 922(t)](https://www.law.cornell.edu/uscode/text/18/922)). Either way, this is separate from state-mandated waiting periods; our guide to [delayed background checks](/blog/nics-background-check-delayed-what-happens-2026) covers it in detail.
 
 ## The Rationale and the Counterarguments
 
@@ -2593,80 +2606,6 @@ Constitutional challenges to waiting periods have generally not succeeded in fed
 **Out-of-state purchases:** You cannot purchase a handgun from an FFL in another state and take it back to your home state. Handguns must be transferred through an FFL in your state of residence. Long guns from states bordering your home state can be purchased under certain circumstances — check ATF guidance and your state's law.
 
 **Private transfers:** State waiting period laws typically apply to transfers through licensed dealers. Private sales are governed by your state's specific private sale law, which varies.`,
-  },
-  {
-    slug: "ccw-reciprocity-guide",
-    title: "CCW Reciprocity: Which States Honor Your Carry Permit",
-    excerpt: "If you have a concealed carry permit from your home state, you may be able to carry in other states through reciprocity — but the rules vary by state and change over time. Carrying without valid reciprocity can be a felony.",
-    metaDescription: "CCW reciprocity guide: how concealed carry permit recognition works across states, which states have broad vs. limited reciprocity, constitutional carry states, and how to check current status before travel.",
-    category: "Gun Laws",
-    categorySlug: "gun-laws",
-    publishedAt: "2026-07-14",
-    dateModified: "2026-10-24",
-    readTime: "7 min read",
-    content: `If you have a concealed carry permit from your home state, you don't have to stop carrying when you cross state lines — as long as you're in a state that recognizes your permit. This is called reciprocity: the state you're visiting honors the carry permit issued by your home state.
-
-Reciprocity varies enormously by state and changes over time. Carrying in a state that doesn't honor your permit is a serious crime — potentially a felony — regardless of whether you're a law-abiding permit holder in your home state.
-
-## How Reciprocity Works
-
-Reciprocity isn't a federal right. There is no federal concealed carry reciprocity law as of October 2026 (federal legislation has been proposed repeatedly but not enacted; H.R. 38 was reported by the House Judiciary Committee in 2025, and we have not found a floor vote or enactment). Each state decides independently which other states' permits it will recognize.
-
-Most states approach this in one of two ways:
-
-**Statutory reciprocity:** The state's laws specify which other states' permits are honored, either by listing them or by providing a framework (e.g., "we honor permits from any state that honors our permits" or "we honor permits from states with training requirements equivalent to ours").
-
-**Administrative agreements:** Some states' attorneys general or governors enter into reciprocity agreements with other states.
-
-The result: the web of reciprocity varies for every home state. A Utah permit is honored in more states than a California permit. A Virginia permit's reciprocity changed when Virginia changed its permit requirements. What was true last year may not be true today.
-
-## States with Broad Reciprocity (Generally Recognized by Many States)
-
-Arizona, Utah, Florida, and Virginia permits are among those honored in the most states, historically. This is partly because these states have substantial training requirements or long-standing reciprocity networks.
-
-The Utah permit is particularly popular among out-of-state applicants because Utah offers non-resident permits and the Utah permit has historically had wide recognition nationally. However, availability and specific recognition should be verified currently — not relied on from any information older than a few months.
-
-## Restrictive States with Limited Recognition
-
-The following states are generally non-reciprocal with most other states — they honor few or no other states' permits:
-
-- California
-- New York
-- New Jersey
-- Massachusetts
-- Maryland
-- Hawaii
-
-Carrying in any of these states, even with a valid permit from your home state, is almost certainly illegal unless you have a permit specifically issued by that state (which residents of these states know is difficult or impossible to obtain, and non-residents cannot obtain).
-
-Illinois honors no other states' permits for regular carry. Illinois residents with FOID cards and CCW licenses can carry; visitors with out-of-state permits cannot.
-
-## Constitutional Carry States: A Different Situation
-
-Approximately 29 states have enacted some form of constitutional carry (counts vary by source and date) — allowing individuals who are otherwise legally permitted to carry a firearm to do so without a permit. In these states, whether your out-of-state permit is "recognized" is a different question than whether you can carry.
-
-Generally: in constitutional carry states, any person who could legally obtain that state's permit may carry without a permit. If you're from another state and you meet the residency, age, and eligibility requirements to carry in that state, you typically may carry without any permit in a constitutional carry state. But the specific legal framework varies by state — some constitutional carry states still technically have a permit recognition framework; others don't.
-
-## The Carry Law Applies to Where You Are, Not Where You're From
-
-This is the most important rule of traveling with a firearm: **you are subject to the laws of the state you're in, not your home state.**
-
-This applies to:
-- **Where you can carry:** Some states prohibit carry in restaurants that serve alcohol; others allow it. Some prohibit carry in church; some don't.
-- **Vehicle carry:** How the firearm must be stored, whether a loaded magazine can be in the vehicle with the firearm, and whether the firearm must be unloaded vary significantly.
-- **Disclosure obligation:** Whether you must tell a police officer you're carrying when stopped for a traffic violation varies by state.
-
-Know the laws of every state in your route before traveling, not just the destination state.
-
-## How to Check Current Reciprocity
-
-Several resources track current reciprocity:
-
-- **USCCA's reciprocity map:** usconcealedcarry.com maintains an updated interactive map
-- **USACarry.com:** State-by-state carry law summaries and reciprocity tables
-- **State attorney general websites:** Official and authoritative but vary in how current they are
-
-Verify the current status any time you plan to travel. Reciprocity agreements change when states update their laws, and a permit that was recognized last year may not be recognized today.`,
   },
 
   {

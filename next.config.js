@@ -37,6 +37,11 @@ const nextConfig = {
         destination: '/blog/self-defense-insurance-comparison-2026',
         statusCode: 301,
       },
+      {
+        source: '/blog/ccw-reciprocity-guide',
+        destination: '/blog/concealed-carry-reciprocity-states',
+        statusCode: 301,
+      },
     ];
   },
   async headers() {
