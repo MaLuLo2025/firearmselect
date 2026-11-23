@@ -742,7 +742,7 @@ export const stateLawDetails: StateLawDetail[] = [
       },
       {
         heading: "Prohibited Locations",
-        content: "Massachusetts prohibits carry in: schools and school grounds, courthouses, airports, and any location with posted prohibition. Chapter 135 of the Acts of 2024 added government buildings used for administration, courts or corrections (including grounds and parking areas, unless a town votes to exclude its own administrative buildings) and polling places or early-voting sites while open, plus 150 feet from the entrance.",
+        content: "Massachusetts prohibits carry in: schools and school grounds, courthouses, the secure areas of airports (and Massachusetts Port Authority regulations, 740 CMR 30.00, bar carrying firearms on Logan, Hanscom, and Worcester airport property except as those regulations allow), and any location with posted prohibition. Chapter 135 of the Acts of 2024 added government buildings used for administration, courts or corrections (including grounds and parking areas, unless a town votes to exclude its own administrative buildings) and polling places or early-voting sites while open, plus 150 feet from the entrance.",
       },
       {
         heading: "Purchase Requirements",

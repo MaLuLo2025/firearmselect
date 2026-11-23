@@ -1763,7 +1763,7 @@ Yes. Federal law requires dealers to refuse sales if they have reasonable cause 
 
 ---
 
-*Ready to find a dealer in your area? Browse [our dealer directory](/dealers) to see listings filtered by state and city.*`
+*Ready to find gun shops, ranges & instructors in your area? Browse [our directory](/dealers) to see listings filtered by state and city.*`
   },
   {
     slug: "constitutional-carry-states-for-non-residents-2026",
@@ -2795,7 +2795,7 @@ If your situation involves a move between states, a trust or estate, or a state 
 
 ---
 
-*Shopping for a suppressor or short-barreled firearm under the new rules? Browse [our dealer directory](/dealers) to find dealers near you.*`,
+*Shopping for a suppressor or short-barreled firearm under the new rules? Browse [our directory](/dealers) to find gun shops, ranges & instructors near you.*`,
   },
 
   {
@@ -2848,6 +2848,7 @@ If you're buying a semi-automatic firearm with a detachable magazine in Colorado
     category: "Legal Update",
     categorySlug: "legal-update",
     publishedAt: "2026-08-25",
+    dateModified: "2026-11-22",
     readTime: "4 min read",
     content: `For decades, federal law and United States Postal Service regulations prohibited shipping handguns through the mail. The rule turned the most ordinary logistics option in American life into a federally restricted channel for pistol owners — forcing them to use UPS or FedEx for warranty repairs, gunsmith services, moves across state lines, or private sales to FFLs.
 
@@ -2873,7 +2874,7 @@ Shipping a handgun through USPS would still require that the shipment comply wit
 
 ## What hasn't changed yet
 
-As of mid-August 2026, USPS has not formally updated its regulations to permit handgun shipping. The OLC opinion establishes the legal basis for the change, but the operational implementation is separate. Until USPS publishes updated shipping rules, attempting to ship a handgun through the mail could still result in the package being refused or intercepted — even if the underlying legal authority supports the shipment.
+As of November 22, 2026, USPS has not finalized updated regulations to permit handgun shipping. It published a [proposed rule on April 2, 2026](https://www.federalregister.gov/documents/2026/04/02/2026-06376/revised-mailing-standards-for-firearms) that would let lawful handguns be mailed on the same terms as rifles and shotguns, and the comment period closed in early May. The current edition of Publication 52 still treats handguns as nonmailable except between the parties it lists. The OLC opinion establishes the legal basis for the change, but the operational implementation is separate. Until USPS publishes a final rule, attempting to ship a handgun through the mail could still result in the package being refused or intercepted — even if the underlying legal authority supports the shipment.
 
 Gun owners should wait for formal USPS guidance before attempting to ship handguns through the postal system. The legal opinion is favorable; the operational reality hasn't caught up.
 
@@ -2892,9 +2893,9 @@ The change also has a symbolic dimension. The postal system is a public service;
     category: "Legal Update",
     categorySlug: "legal-update",
     publishedAt: "2026-09-08",
-    dateModified: "2026-10-26",
+    dateModified: "2026-11-22",
     readTime: "5 min read",
-    content: `*This article reflects the final rule and the Department of Justice's program page as of October 2026. Dates and procedures may change; check the DOJ page before you apply. This is general information, not legal advice.*
+    content: `*This article reflects the final rule and the Department of Justice's program page as of October 2026, with the November 4 public window updated November 22, 2026. Dates and procedures may change; check the DOJ page before you apply. This is general information, not legal advice.*
 
 On August 17, 2026, the Department of Justice announced a final rule reviving the federal process for restoring firearms rights under [18 U.S.C. § 925(c)](https://www.law.cornell.edu/uscode/text/18/925). The rule was published in the [Federal Register on August 20, 2026](https://www.federalregister.gov/documents/2026/08/20/2026-16981/application-for-relief-from-disabilities-imposed-by-federal-laws-with-respect-to-the-acquisition) (91 FR 54054) and took effect September 21, 2026. Section 925(c) lets the Attorney General grant relief from federal firearms disabilities, but beginning in 1992 Congress barred ATF from using appropriated funds to process applications, which left ATF's relief program unusable.
 
@@ -2906,7 +2907,7 @@ The Department's [program page](https://www.justice.gov/ffrr) says the program i
 - November 4, 2026: the application opens to the public, and the first 5,000 candidates can apply.
 - January 4, 2027: the application opens to the public for 500 more candidates, and the application fee begins.
 
-The rule says the Department began soliciting applications from individuals on September 21, 2026, and it anticipates an online portal. As of October 2026, the general-public window had not yet opened.
+The rule says the Department began soliciting applications from individuals on September 21, 2026, and it anticipates an online portal. The general-public window opened on November 4, 2026, and [AmmoLand reported](https://www.ammoland.com/2026/11/doj-gun-rights-restoration-5000-applicants/) that the 5,000 slots filled the same day. The next window, for 500 more candidates, is scheduled for January 4, 2027.
 
 ## The standard
 
@@ -2977,7 +2978,7 @@ The 2026 National Firearms Survey confirms that gun ownership in the United Stat
     category: "State Laws",
     categorySlug: "state-laws",
     publishedAt: "2026-09-08",
-    dateModified: "2026-10-24",
+    dateModified: "2026-11-22",
     readTime: "4 min read",
     content: `*As of October 2026: the sales and magazine restrictions described below are blocked by a statewide state-court injunction and are not currently being enforced. The status can change; check the current court record before relying on it. This is general information, not legal advice.*
 
@@ -2996,6 +2997,8 @@ Manufacturers and dealers have responded by offering compliant configurations of
 ## Where the law stands: statewide injunction
 
 Two Virginia circuit courts issued preliminary injunctions against the assault firearm and large-capacity magazine (over 15 rounds) provisions of SB 749/HB 217 before the July 1 date. In a [July 7, 2026 letter opinion](https://johnpierceesq.com/wp-content/uploads/2026/07/Washington-County-Statewide-070726.pdf) in *Santolla v. Katz* (Washington County Circuit Court, No. CL26-1139; copy hosted by the plaintiffs' counsel), the court extended its preliminary injunction statewide. It enjoins all law enforcement agencies of the Commonwealth and its localities, law enforcement officers as defined in Va. Code § 9.1-101, and commonwealth's attorneys from enforcing the challenged provisions, and it sets the start date at July 21, 2026 so that notice can reach those offices. The order states that the injunction continues on the same terms and conditions as the court's earlier June 29 letter opinion, which this article does not quote; news reports of those terms differ, so check the court record for the duration. Press reports also describe the case as stayed by agreement in late July pending the Supreme Court's decision, with the injunction left in place; confirm that against the docket.
+
+The other case, *Crump v. Katz* (Lancaster County Circuit Court), produced a separate preliminary injunction that, according to press reports of the order, runs through December 31, 2026 unless the court acts sooner. On November 2, 2026, the court extended that injunction to cover the Commonwealth itself, its agencies, and its employees, not just the Virginia State Police, according to [AmmoLand's report on the order](https://www.ammoland.com/2026/11/virginia-ar15-magazine-ban-injunction-expanded/).
 
 A separate provision restricting the public carry and transport of "assault firearms" (SB 727/HB 1524) is not in effect. A budget amendment approved June 29, 2026 delayed its effective date to July 1, 2027.
 
@@ -4065,7 +4068,7 @@ Penalties range from a civil fine to a felony-level sentence, and they usually c
 - **Vermont:** up to 1 year and/or $1,000, or up to 5 years and/or $5,000 if someone is killed or seriously injured.
 - **Texas:** a Class C misdemeanor, rising to Class A if the child discharges the firearm and causes death or serious bodily injury.
 - **Florida:** a second-degree misdemeanor.
-- **Maryland:** a misdemeanor with a fine of up to $1,000, according to a 2026 legislative fiscal note. A 2026 bill proposed adding jail time, so current law may differ.
+- **Maryland:** a misdemeanor with a fine of up to $1,000, according to a 2026 legislative fiscal note. A 2026 bill to add jail time (SB 362, the Ny'Kala Strawder Act) did not pass, so that penalty is unchanged as of November 2026.
 
 In states without a storage statute, prosecutors may still use general child-endangerment, negligence, or manslaughter laws after a tragedy. Not having a storage law doesn't mean there's no exposure.
 
@@ -4115,7 +4118,7 @@ The compliance investment is modest next to the exposure. A safe sized for the c
 
 ---
 
-*Need help evaluating your state's storage requirements or finding compliant storage options? Browse [our dealer directory](/dealers) to find dealers near you.*`,
+*Need help evaluating your state's storage requirements or finding compliant storage options? Browse [our directory](/dealers) to find gun shops, ranges & instructors near you.*`,
   },
   {
     slug: "bump-stocks-forced-reset-triggers-cargill-2026",
@@ -4205,7 +4208,7 @@ For an owner in a state without a ban, the practical position is straightforward
 
 ---
 
-*Looking to purchase an FRT, binary trigger, or similar device? Browse [our dealer directory](/dealers) to find dealers near you.*`,
+*Looking to purchase an FRT, binary trigger, or similar device? Browse [our directory](/dealers) to find gun shops, ranges & instructors near you.*`,
   },
   {
     slug: "wolford-v-lopez-carry-private-property-2026",
@@ -4307,7 +4310,7 @@ Wolford v. Lopez struck down Hawaii's rule that permit holders needed express pe
 
 ---
 
-*Planning your carry setup for everyday errands? Browse [our dealer directory](/dealers) to find dealers near you.*`,
+*Planning your carry setup for everyday errands? Browse [our directory](/dealers) to find gun shops, ranges & instructors near you.*`,
   },
 
   {
@@ -4364,7 +4367,7 @@ Effective April 28, 2026, a [final rule published at 91 Fed. Reg. 22714](https:/
 - marijuana in an FDA-approved drug product, and
 - marijuana "subject to a state medical marijuana license."
 
-Everything else, including adult-use (recreational) marijuana and unlicensed marijuana, **remains in Schedule I**. The DEA held a separate administrative hearing from June 29 through July 15, 2026 on whether to move the rest of marijuana to Schedule III. As of late September 2026, the administrative law judge's recommended decision had not been issued, and the DEA Administrator will make the final call ([Morgan Lewis summary](https://www.morganlewis.com/pubs/2026/09/high-time-for-a-change-post-dea-hearing-broader-marijuana-rescheduling-questions-remain)).
+Everything else, including adult-use (recreational) marijuana and unlicensed marijuana, **remains in Schedule I**. The DEA held a separate administrative hearing from June 29 through July 15, 2026 on whether to move the rest of marijuana to Schedule III. As of November 22, 2026, the administrative law judge's recommended decision had not been issued (the judge's orders are posted on [DEA's rescheduling page](https://www.dea.gov/marijuana-rescheduling-regulatory-actions)), and the DEA Administrator will make the final call ([Morgan Lewis summary](https://www.morganlewis.com/pubs/2026/09/high-time-for-a-change-post-dea-hearing-broader-marijuana-rescheduling-questions-remain)).
 
 ### Does Schedule III make a medical user a "lawful" user?
 
@@ -4417,7 +4420,7 @@ In every one of these situations the right move is the same: **talk to a lawyer 
 
 ---
 
-*Thinking about a first purchase and want to understand the paperwork? Browse [our dealer directory](/dealers) to find dealers near you.*`,
+*Thinking about a first purchase and want to understand the paperwork? Browse [our directory](/dealers) to find gun shops, ranges & instructors near you.*`,
   },
 
   {
@@ -4428,8 +4431,9 @@ In every one of these situations the right move is the same: **talk to a lawyer 
     category: "Legal Update",
     categorySlug: "legal-update",
     publishedAt: "2026-10-12",
+    dateModified: "2026-11-22",
     readTime: "10 min read",
-    content: `*This article reflects federal and state law as of October 2026. Laws in this area change frequently; verify current law in your state before relying on it. This is general information, not legal advice.*
+    content: `*This article reflects federal and state law as of October 2026, with the Fifth Circuit appeal status updated November 22, 2026. Laws in this area change frequently; verify current law in your state before relying on it. This is general information, not legal advice.*
 
 For more than fifty years the answer was simple: at 18 you could buy a rifle or shotgun from a gun store, but you had to wait until 21 for a handgun. In 2026 that answer got complicated. The statute has not changed. What changed is who is willing to enforce it, and where.
 
@@ -4452,7 +4456,7 @@ After *New York State Rifle & Pistol Ass'n v. Bruen* (2022) required gun laws to
 
 **The Fifth Circuit struck it down.** In *Reese v. ATF* ([opinion](https://law.justia.com/cases/federal/appellate-courts/ca5/23-30033/23-30033-2025-01-30.html)), decided January 30, 2025, a unanimous panel (opinion by Judge Edith Jones) held §§ 922(b)(1) and (c)(1) and their implementing regulations unconstitutional as applied to 18- to 20-year-olds. The court concluded that "the text of the Second Amendment includes eighteen-to-twenty-year-old individuals among 'the people'" and that the government had not identified a sufficient historical tradition supporting the ban. The Fifth Circuit covers Texas, Louisiana, and Mississippi. The government did not seek Supreme Court review.
 
-The relief that followed was narrower than the opinion. On remand, the district court in Louisiana limited the injunction to the individual plaintiffs and to members of the plaintiff organizations in the Fifth Circuit, with a membership cutoff date, and, according to the [Firearms Policy Coalition](https://www.firearmspolicy.org/reese), the plaintiffs are back at the Fifth Circuit (No. 26-30154) arguing that the relief is too narrow. On October 5, 2026, the government moved to voluntarily dismiss its own appeal in that round. As of this writing the Fifth Circuit has not ruled.
+The relief that followed was narrower than the opinion. On remand, the district court in Louisiana limited the injunction to the individual plaintiffs and to members of the plaintiff organizations in the Fifth Circuit, with a membership cutoff date, and, according to the [Firearms Policy Coalition](https://www.firearmspolicy.org/reese), the plaintiffs are back at the Fifth Circuit (No. 26-30154) arguing that the relief is too narrow. On October 5, 2026, the government moved to voluntarily dismiss its own appeal in that round and argued the case should be treated as moot; the plaintiffs opposed that in reply briefs filed in early November, telling the court the government had offered no evidence that ATF had told licensed dealers to process handgun sales to 18- to 20-year-olds. As of November 22, 2026, the Fifth Circuit had not ruled.
 
 **The Fourth Circuit upheld it.** In *McCoy v. ATF*, decided June 18, 2025, a divided Fourth Circuit panel reversed a Virginia district court and upheld the rule, reasoning that it is analogous to founding-era common-law rules limiting the contracting capacity of people under 21, according to the government's later [Supreme Court brief](https://www.supremecourt.gov/DocketPDF/25/25-24/379069/20251008120931833_25-24%20--%20McCoy%20v.%20ATF.pdf). Judge Quattlebaum dissented. The Fourth Circuit covers Maryland, Virginia, West Virginia, North Carolina, and South Carolina.
 
@@ -4537,7 +4541,7 @@ If you are 18 to 20 and planning a first handgun purchase, start with your state
 
 ---
 
-*Shopping for a first handgun? Browse [our dealer directory](/dealers) to find dealers near you.*`,
+*Shopping for a first handgun? Browse [our directory](/dealers) to find gun shops, ranges & instructors near you.*`,
   },
 
   {
@@ -4548,7 +4552,7 @@ If you are 18 to 20 and planning a first handgun purchase, start with your state
     category: "Legal Update",
     categorySlug: "legal-update",
     publishedAt: "2026-10-19",
-    dateModified: "2026-10-24",
+    dateModified: "2026-11-22",
     readTime: "9 min read",
     content: `*This article reflects the case docket and state law as of October 2026. The case is pending and the facts below will change; check the current docket and your state's law before relying on it. This is general information, not legal advice.*
 
@@ -4647,6 +4651,10 @@ Whatever the result, the opinion's reasoning may matter as much as the bottom li
 - **September 4, 2026:** Case set for argument.
 - **September 9, 2026:** Solicitor General's motion to participate in argument filed.
 - **October 21, 2026:** Cook County's and Connecticut's merits briefs submitted.
+- **October 29, 2026:** Petitioner Cutberto Viramontes asked to be dismissed from the case under Supreme Court Rule 46.2.
+- **November 5, 2026:** Cook County filed a suggestion of mootness, asking the Court to dismiss the Illinois case if Viramontes leaves; the petitioners responded November 11 and the county replied November 13.
+- **November 9, 2026:** The Court granted the Solicitor General's motion to take part in the argument.
+- **November 20, 2026:** Petitioners' reply brief submitted.
 - **Wednesday, December 2, 2026:** Oral argument.
 - **By the end of the Term:** The Court usually issues opinions in argued cases by the end of June or the first days of July. For a December argument, a decision could come at any point before then, but high-profile cases are often among the last released.
 
@@ -4654,8 +4662,7 @@ The Court posts argument transcripts on its [argument transcripts page](https://
 
 ## What to watch
 
-- **The amicus briefs filed in support of the respondents**, following their October 21 merits briefs.
-- **The Court's ruling on the Solicitor General's request for argument time.**
+- **The Court's ruling on Cook County's suggestion of mootness.** If the Court dismisses the Illinois case, the Connecticut case, *Grant v. Higgins*, presents the same question; press coverage reports that Cook County's own filing concedes the question would still be decided through *Grant*.
 - **The December 2 argument**, especially questions about "common use," "dangerous and unusual," and how a ruling would apply to sales-only laws and magazine limits.
 - **Related cases.** Other petitions on assault weapons and magazines may be held pending this decision and then sent back to lower courts in light of it.
 
@@ -4785,7 +4792,7 @@ If you are unsure, ask the dealer before you fill out the form, not after; a dea
 
 ---
 
-*Planning a holiday purchase? Browse [our dealer directory](/dealers) to find dealers near you.*`,
+*Planning a holiday purchase? Browse [our directory](/dealers) to find gun shops, ranges & instructors near you.*`,
   },
 
   {
@@ -5060,18 +5067,18 @@ We will update this article when the list is published or a court rules.
   {
     slug: "new-york-body-armor-ban-struck-down-2026",
     title: "A Federal Judge Struck Down New York's Body Armor Ban. Can You Buy a Vest Now?",
-    excerpt: "On October 21, 2026, a federal judge in Buffalo held that New York's ban on civilian body armor purchases violates the Second Amendment and permanently enjoined it, then paused his own order so the state could appeal. On November 4, 2026, the court extended that pause for the length of the state's appeal. Here is what the law says, what the court decided, what it left in place, and where the case stood as of November 5, 2026.",
-    metaDescription: "Heeter v. James explained: what New York's body armor ban says, why the court struck it down, the stay pending appeal, and the case's status as of November 5, 2026.",
+    excerpt: "On October 21, 2026, a federal judge in Buffalo held that New York's ban on civilian body armor purchases violates the Second Amendment and permanently enjoined it, then paused his own order so the state could appeal. On November 4, 2026, the court extended that pause for the length of the state's appeal, and on November 13 the Second Circuit granted the expedited schedule that keeps it in place. Here is what the law says, what the court decided, what it left in place, and where the case stood as of November 22, 2026.",
+    metaDescription: "Heeter v. James explained: what New York's body armor ban says, why the court struck it down, the stay pending appeal, and the case's status as of November 22, 2026.",
     category: "Legal Update",
     categorySlug: "legal-update",
     publishedAt: "2026-11-02",
-    dateModified: "2026-11-05",
+    dateModified: "2026-11-22",
     readTime: "9 min read",
-    content: `*This article reflects the court record and New York law as of November 5, 2026 (first published November 2, 2026, and updated November 5 after the state appealed and the court extended the stay). The ruling is stayed while the appeal proceeds, and the appeal could change what applies to you. Check the current docket before you rely on anything here. This is general information, not legal advice.*
+    content: `*This article reflects the court record and New York law as of November 22, 2026 (first published November 2, 2026; updated November 5 after the state appealed and the court extended the stay, and November 22 after the Second Circuit granted an expedited schedule). The ruling is stayed while the appeal proceeds, and the appeal could change what applies to you. Check the current docket before you rely on anything here. This is general information, not legal advice.*
 
 On October 21, 2026, a federal judge in Buffalo ruled that New York's ban on civilian purchases of body armor violates the Second Amendment. The decision in *Heeter v. James* permanently bars the state from enforcing the ban on buying and selling body armor. In the same order, the judge paused that relief for 14 days so the state could appeal. The state appealed on October 30, and on November 4 the court approved the parties' agreement to keep the ruling on hold while the appeal proceeds.
 
-So the short answer to the headline question, as of November 5, 2026, is no. The ban can still be enforced as written while the appeal is pending. Whether that changes depends on the U.S. Court of Appeals for the Second Circuit, and possibly the Supreme Court. Below is what the law says, what the court decided, what the ruling leaves untouched, and how to read the docket yourself.
+So the short answer to the headline question, as of November 22, 2026, is no. The ban can still be enforced as written while the appeal is pending. Whether that changes depends on the U.S. Court of Appeals for the Second Circuit, and possibly the Supreme Court. Below is what the law says, what the court decided, what the ruling leaves untouched, and how to read the docket yourself.
 
 ## What New York's law says
 
@@ -5111,9 +5118,9 @@ Even after the stay ends, several rules stay in place.
 - **Retailers' own policies.** Online and out-of-state sellers set their own shipping rules. A court ruling does not require any business to change them.
 - **Other states.** This decision binds only New York officials. It says nothing about other states' laws.
 
-## Where the case stands as of November 5, 2026
+## Where the case stands as of November 22, 2026
 
-The district court docket is public on CourtListener, which mirrors filings from the federal courts' PACER system and can lag behind it. As of November 5, 2026, the [CourtListener docket](https://www.courtlistener.com/docket/68907301/heeter-v-james/) (last updated November 4) shows these key entries:
+The district court docket is public on CourtListener, which mirrors filings from the federal courts' PACER system and can lag behind it. As of November 22, 2026, the district court [CourtListener docket](https://www.courtlistener.com/docket/68907301/heeter-v-james/) shows these key entries:
 
 - **Dkt. 95, October 21:** decision and order granting summary judgment, the permanent injunction, and the 14-day stay.
 - **Dkt. 96, October 21:** judgment for the plaintiffs.
@@ -5128,19 +5135,21 @@ The district court docket is public on CourtListener, which mirrors filings from
 
 In practical terms, if the expedited schedule is granted, the ban stays enforceable until the appeal, and any Supreme Court review, is over.
 
+**The Second Circuit granted it.** On November 13, 2026, the Second Circuit granted the state's motion to expedite the appeal (No. 26-3175), according to the [appeals court docket](https://www.courtlistener.com/docket/75072782/heeter-v-james/). The state's opening brief is due December 14, 2026, the plaintiffs' brief January 28, 2027, and the state's reply February 11, 2027. Under the stipulation, that means the stay continues through the appeal and any Supreme Court review.
+
 The Supreme Court's calendar is relevant too. The *Lamont* decision this court discussed is now before the Supreme Court as *Grant v. Higgins* (No. 25-566), consolidated with *Viramontes v. Cook County*. The cases are [set for argument on December 2, 2026](https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-566.html). A ruling there could shape how lower courts, including the Second Circuit, analyze bans on particular arms. See our post on [the Supreme Court's AR-15 ban case](/blog/supreme-court-ar15-ban-case-2026).
 
 ## If you live in New York
 
 - **Treat the law as in force while the appeal is pending.** Buying body armor outside an eligible profession is still a crime as written, and so is selling it to someone outside one.
-- **Check the docket yourself before you buy.** The CourtListener docket linked above will show the Second Circuit's ruling on the expedited schedule and any later order once it is posted. News coverage can run ahead of, or behind, the record.
+- **Check the docket yourself before you buy.** The CourtListener dockets linked above will show any later order once it is posted. News coverage can run ahead of, or behind, the record.
 - **Expect retailers to make their own calls.** A seller may keep New York restrictions in place after the injunction takes effect, and that is the seller's decision.
 - **If you are in an eligible profession,** the Department of State's page explains how to show proof of eligibility when you buy.
 - **Federal rules apply regardless.** If you have a felony conviction for a crime of violence, § 931 bars you from buying or possessing body armor no matter what happens in this case.
 
 For New York's firearms rules more generally, see our [New York gun laws guide](/new-york/gun-laws).
 
-We will update this article when the Second Circuit rules on the expedited schedule or the stay ends.
+We will update this article when the Second Circuit decides the appeal or the stay ends.
 
 *Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
   },
