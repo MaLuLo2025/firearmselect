@@ -1272,6 +1272,28 @@ export const faqData: FaqEntry[] = [
       { label: "Ammunition Laws by State (2026)", href: "/blog/ammunition-laws-by-state-2026" },
     ],
   },
+  {
+    id: "ghost-gun-80-percent-lower-legal",
+    question: "Is it legal to buy an 80% lower or build a gun at home?",
+    answer: "Under federal law, a person who isn't prohibited from having guns may build a firearm for personal use without a license or serial number, but ATF's 2022 rule treats many unfinished frames, receivers and parts kits as firearms, so they are sold through licensed dealers with a serial number and a background check. The Supreme Court upheld that rule on its face in 2025 (Bondi v. VanDerStok). A Texas federal court blocked it in August 2026 for Defense Distributed, the Second Amendment Foundation and its members, and the government has appealed. Many states, including California, New York, New Jersey and Washington, ban or restrict unserialized firearms, and Maine and Virginia add bans in 2027. Check your state's law first. See our [ghost gun explainer](/blog/ghost-guns-80-percent-lowers-vanderstok-state-laws-2026).",
+    keywords: ["ghost gun", "80% lower", "unfinished receiver", "build kit", "VanDerStok", "privately made firearm", "serial number", "3D printed"],
+    category: "Gun Laws",
+    relatedLinks: [
+      { label: "Ghost Guns After VanDerStok", href: "/blog/ghost-guns-80-percent-lowers-vanderstok-state-laws-2026" },
+      { label: "New Gun Laws on January 1, 2027", href: "/blog/new-gun-laws-january-1-2027" },
+    ],
+  },
+  {
+    id: "restraining-order-gun-ban",
+    question: "Can I keep my guns if I'm served with a restraining order?",
+    answer: "It depends on the order. Federal law (18 U.S.C. 922(g)(8)) bars possessing firearms or ammunition while you are subject to an order issued after a hearing you had notice of, that protects an intimate partner (a spouse, ex-spouse, co-parent or current or former cohabitant) or a child, and that includes a credible-threat finding or explicitly bars the use of force. The Supreme Court upheld that ban in United States v. Rahimi (2024). Temporary ex parte orders don't trigger the federal ban, but many state laws reach them, cover dating partners, and set surrender deadlines; California's is within 24 hours of service. Read the order and talk to a lawyer. See our [guide](/blog/domestic-violence-restraining-order-gun-ban-rahimi).",
+    keywords: ["restraining order", "protective order", "Rahimi", "922(g)(8)", "domestic violence", "surrender firearms", "922(g)(9)"],
+    category: "Gun Laws",
+    relatedLinks: [
+      { label: "Restraining Orders and Guns After Rahimi", href: "/blog/domestic-violence-restraining-order-gun-ban-rahimi" },
+      { label: "Red Flag Laws (ERPOs)", href: "/blog/red-flag-laws-erpos" },
+    ],
+  },
 ];
 
 export function getFaqsByCategory(category: string): FaqEntry[] {

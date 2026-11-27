@@ -5612,6 +5612,123 @@ Carrying ammunition through a state with strict rules is different from buying i
 
 *Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
   },
+  {
+    slug: "ghost-guns-80-percent-lowers-vanderstok-state-laws-2026",
+    title: "Ghost Guns After VanDerStok: The Federal Kit Rule, the 2026 Texas Ruling, and Stricter State Laws",
+    excerpt: "The Supreme Court upheld ATF's 2022 frame-or-receiver rule on its face in 2025. A 2026 Texas ruling blocks it for some buyers and is on appeal, while more states ban unserialized firearms. What federal law requires for kits and home builds, and where states go further.",
+    metaDescription: "Ghost gun and 80% lower laws in 2026: ATF's frame or receiver rule after Bondi v. VanDerStok, the Defense Distributed v. Blanche ruling and appeal, and state bans on unserialized firearms.",
+    category: "Legal Update",
+    categorySlug: "legal-update",
+    publishedAt: "2026-11-30",
+    readTime: "8 min read",
+    content: `*This article reflects federal law, the court decisions described, and the state laws we checked in November 2026. State law in this area changed in several states in 2026 and is still changing. Check your state's law before you buy, build, sell or transfer an unserialized firearm. This is general information, not legal advice.*
+
+"Ghost gun" is a political term, not a legal one. It usually means a firearm without a serial number, built at home from a kit, an unfinished frame or receiver (often sold as an "80% lower"), or a 3D printer. Whether you can buy the parts, build the gun, keep it, or sell it depends on two layers of law that are moving in opposite directions: a federal rule that has been upheld, then partly enjoined, and state laws that keep getting stricter.
+
+## The federal rule and VanDerStok
+
+In 2022, ATF changed its definitions of "frame or receiver" at [27 CFR 478.12](https://www.ecfr.gov/current/title-27/chapter-II/subchapter-B/part-478/subpart-B/section-478.12). Under the rule, a partially complete, disassembled or nonfunctional frame or receiver, including a parts kit, that is "designed to or may readily be completed, assembled, restored, or otherwise converted" to function as a frame or receiver counts as one. So does a weapon parts kit that may readily be converted to expel a projectile. The practical effect: covered kits and unfinished frames are sold like firearms, through licensed dealers, with a serial number and a background check.
+
+In **Bondi v. VanDerStok** (U.S. Supreme Court, March 26, 2025, 7-2), the Court rejected a facial challenge to the rule under the Gun Control Act. It held that the statute's definition of "firearm" can reach some weapon parts kits and some unfinished frames or receivers, so the rule is not invalid on its face. The decision did not say every kit or blank is covered, and it did not decide any Second Amendment or vagueness claims.
+
+## The 2026 ruling that limits the rule for some buyers
+
+Those constitutional claims came next. On August 17, 2026, Chief Judge Reed O'Connor of the Northern District of Texas ruled in **Defense Distributed v. Blanche** that the rule's definitions in 27 CFR 478.11 and 478.12(c) violate the Second Amendment and are void for vagueness as applied to Defense Distributed, the Second Amendment Foundation, and SAF's current and future members. The ruling did not vacate the rule nationwide. The injunction is tied to the plaintiffs, SAF members, and specific Defense Distributed products.
+
+The government appealed to the Fifth Circuit on October 14, 2026 (No. 26-10940). Until that appeal is decided, the rule still applies to everyone outside the injunction, and the scope of the injunction is itself a question the appeal may change.
+
+ATF is also reviewing the rule under a February 2025 executive order directing review of firearms regulations. As of November 2026, ATF had not proposed a replacement for the frame-or-receiver definitions.
+
+## What federal law allows at home
+
+Some federal rules haven't changed:
+
+- **Building for yourself.** Federal law does not require a license for a person who is not prohibited from possessing firearms to make a firearm for personal use, and does not require a serial number on a privately made firearm kept for personal use. NFA items (short-barreled rifles, machine guns and the like) are different and need prior ATF approval or are banned.
+- **Prohibited persons can't build.** Anyone barred from possessing firearms under 18 U.S.C. 922(g), such as a person with a felony conviction or subject to a qualifying domestic violence order, can't legally make one either.
+- **Detectability.** The Undetectable Firearms Act, 18 U.S.C. 922(p), makes it a crime to make or possess a firearm that a walk-through metal detector can't detect.
+- **Selling is a business question.** Building firearms to sell can require a manufacturer's license. A dealer that takes a privately made firearm into inventory must mark it with a serial number under ATF's rules.
+
+## The states that go further
+
+State law is where most of the restrictions are, and 2026 added more. Before 2026, fifteen states and the District of Columbia regulated unserialized firearms in some form, according to a [Duke Center for Firearms Law review](https://firearmslaw.duke.edu/2025/08/how-are-states-responding-to-vanderstok): California, Colorado, Connecticut, Delaware, Hawaii, Illinois, Maryland, Massachusetts, Nevada, New Jersey, New York, Oregon, Rhode Island, Vermont and Washington. In 2026, Colorado, Maine, New Jersey, New York, Virginia and Washington enacted new or tighter laws on unserialized and 3D-printed firearms.
+
+These laws differ a lot. Depending on the state, they may:
+
+- ban selling or buying unfinished frames and receivers, or require them to go through a licensed dealer;
+- require a serial number from a dealer or the state on any firearm you build, and sometimes on ones you already own;
+- ban possessing an unserialized firearm outright, or after a deadline. Maine's and Virginia's new bans start January 1, 2027, and Virginia's separate ban on possessing an unserialized firearm, frame or receiver starts July 1, 2027 (see [new gun laws taking effect January 1, 2027](/blog/new-gun-laws-january-1-2027));
+- restrict 3D printing of firearms or the files used to print them.
+
+If you already own a home-built firearm and live in, or move to, one of these states, find out whether you have to serialize or register it and by when. A federal court ruling in Texas doesn't change any state's law.
+
+## What is still unsettled
+
+- **The Fifth Circuit appeal** in Defense Distributed v. Blanche, and whether the as-applied ruling holds or grows.
+- **ATF's review** of the 2022 rule, and whether a revised rule follows.
+- **Challenges to state laws.** Courts in several states have heard Second Amendment challenges to state ghost gun laws; none has reached the Supreme Court.
+
+For the federal rules on who can't possess any firearm, see our guide to [restraining orders and guns after Rahimi](/blog/domestic-violence-restraining-order-gun-ban-rahimi), and for buying across state lines, [interstate firearm purchases](/blog/interstate-firearm-purchases-ffl-transfer-2026). For your state's law, start with [our state gun law guides](/states).
+
+*Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
+  },
+  {
+    slug: "domestic-violence-restraining-order-gun-ban-rahimi",
+    title: "Restraining Orders and Guns After Rahimi: Who Is Barred, for How Long, and What States Add",
+    excerpt: "A qualifying domestic violence restraining order makes possessing a gun a federal crime, and the Supreme Court upheld that ban in 2024. Which orders count, how long the ban lasts, the dating-relationship rule for convictions, and the surrender deadlines states add.",
+    metaDescription: "Federal gun ban for domestic violence restraining orders, 18 U.S.C. 922(g)(8) after United States v. Rahimi; 922(g)(9) convictions and the 2022 dating-relationship rule; state surrender laws.",
+    category: "Gun Laws",
+    categorySlug: "gun-laws",
+    publishedAt: "2026-11-30",
+    readTime: "7 min read",
+    content: `*This article reflects federal law, the Supreme Court's 2024 decision in United States v. Rahimi, and the state laws described, as of November 2026. Protective-order rules vary by state and by the type of order. If you are subject to an order, read it and talk to a lawyer in your state. This is general information, not legal advice.*
+
+A domestic violence restraining order can make it a federal crime to possess a gun, and in many states it also triggers a deadline to turn guns in. The Supreme Court upheld the federal ban in 2024. What it covers, and what it doesn't, depends on the kind of order and the relationship between the people involved.
+
+## The federal ban: 18 U.S.C. 922(g)(8)
+
+Under [18 U.S.C. 922(g)(8)](https://www.law.cornell.edu/uscode/text/18/922), a person subject to a court order may not possess a firearm or ammunition if the order:
+
+- was issued **after a hearing** the person had actual notice of and a chance to take part in;
+- restrains the person from harassing, stalking or threatening an **intimate partner**, or a child of the partner or of the person, or from conduct that would put the partner in reasonable fear of bodily injury; and
+- either includes a **finding that the person is a credible threat** to the partner's or child's physical safety, or **explicitly prohibits** the use, attempted use or threatened use of physical force against them.
+
+"Intimate partner" in this provision means a spouse or former spouse, a parent of the person's child, or someone who lives or has lived with the person ([18 U.S.C. 921(a)(32)](https://www.law.cornell.edu/uscode/text/18/921)). It does not cover a dating partner who never lived with the person. And because of the hearing requirement, a temporary **ex parte** order issued before the restrained person had a chance to appear does not trigger the federal ban, though it may trigger a state one.
+
+The ban lasts as long as the order does. When a qualifying order expires or is dissolved, the federal prohibition from that order ends.
+
+## What Rahimi decided
+
+In **United States v. Rahimi** (June 21, 2024), the Supreme Court upheld 922(g)(8) by an 8-1 vote. Writing for the Court, Chief Justice Roberts held that "an individual found by a court to pose a credible threat to the physical safety of another may be temporarily disarmed consistent with the Second Amendment." The Court relied on historical surety and "going armed" laws.
+
+The decision was narrow. It upheld the provision as applied to an order with a credible-threat finding. It did not decide whether the alternative path, an order that only explicitly prohibits the use of force, is constitutional on its own, and lower courts continue to hear challenges to other parts of 922(g).
+
+## Domestic violence convictions: 922(g)(9)
+
+A separate provision, [922(g)(9)](https://www.law.cornell.edu/uscode/text/18/922), bars anyone convicted of a **misdemeanor crime of domestic violence** from possessing firearms. The Bipartisan Safer Communities Act of 2022 expanded it to convictions involving a **dating relationship**, which it defines as a continuing serious relationship of a romantic or intimate nature, not a casual acquaintance. For a dating-relationship conviction, the ban can end after five years if the person has only one such conviction and no other disqualification, under 18 U.S.C. 921(a)(33)(C). The expansion applies to convictions entered on or after June 25, 2022.
+
+For other domestic violence misdemeanors, the ban has no automatic end. Expungement, a pardon or a set-aside of the conviction can lift it in some circumstances.
+
+## State law usually adds more
+
+Many states go further than federal law. Depending on the state, a protective order may:
+
+- cover **dating partners** and other family or household members;
+- apply to **temporary or ex parte orders**, not just orders issued after a hearing;
+- require the restrained person to **surrender** firearms within a set time and file proof with the court.
+
+California is an example. Under [Family Code 6389](https://california.public.law/codes/ca_fam_code_section_6389), a person subject to a protective order may not own, possess, purchase or receive a firearm or ammunition while the order is in effect, and must surrender firearms immediately on a law enforcement officer's request or, if no request is made, within 24 hours of being served, with proof filed with the court within 48 hours.
+
+Red flag laws are a different tool: an **extreme risk protection order** doesn't depend on a domestic relationship at all. See our guide to [red flag laws](/blog/red-flag-laws-erpos).
+
+## If you are subject to an order
+
+- **Read the order** for any firearm terms and deadlines. State orders often spell them out.
+- **Follow the surrender process** your state sets: law enforcement, a licensed dealer, or another permitted third party, and keep the receipt.
+- **Don't buy or receive firearms or ammunition** while a qualifying order is in effect. A licensed dealer's background check should flag a federal prohibition, but the duty is yours.
+- **Ask a lawyer** before the hearing if you own firearms. Whether an order will qualify under federal law can depend on its exact findings and terms.
+
+*Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
+  },
 ];
 
 const slugs = blogPosts.map((p) => p.slug);
