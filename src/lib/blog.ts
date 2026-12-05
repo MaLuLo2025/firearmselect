@@ -4486,16 +4486,16 @@ If you are 18 to 20 and planning a first handgun purchase, start with your state
   {
     slug: "supreme-court-ar15-ban-case-2026",
     title: "The Supreme Court's AR-15 Ban Case: What's at Stake and When",
-    excerpt: "The Supreme Court will hear argument on December 2, 2026, in two consolidated challenges to bans on AR-15-style rifles. Here is what the Court agreed to decide, which laws could be affected, the legal test it will apply, and what stays the same while the case is pending.",
-    metaDescription: "Viramontes v. Cook County and Grant v. Higgins: the question presented, the December 2, 2026 argument, the Bruen/Rahimi test, and which bans could be affected.",
+    excerpt: "The Supreme Court heard argument on December 2, 2026, in two consolidated challenges to bans on AR-15-style rifles. What the Court is deciding, what the justices asked both sides, which laws could be affected, and what stays the same until a decision.",
+    metaDescription: "Khaya (formerly Viramontes) v. Cook County and Grant v. Higgins: the question presented, the December 2, 2026 argument, the Bruen/Rahimi test, and which bans could be affected.",
     category: "Legal Update",
     categorySlug: "legal-update",
     publishedAt: "2026-10-19",
-    dateModified: "2026-11-22",
+    dateModified: "2026-12-05",
     readTime: "9 min read",
-    content: `*This article reflects the case docket and state law as of October 2026. The case is pending and the facts below will change; check the current docket and your state's law before relying on it. This is general information, not legal advice.*
+    content: `*This article reflects the case docket and the argument transcript as of December 5, 2026, after the December 2 argument. The case is pending and the facts below will change; check the current docket and your state's law before relying on it. This is general information, not legal advice.*
 
-For years, the most common question in Second Amendment law was whether the Supreme Court would ever take an AR-15 case. That question is answered. On June 30, 2026, the Court agreed to hear two consolidated challenges to bans on AR-15-style rifles, and it has set argument for Wednesday, December 2, 2026.
+For years, the most common question in Second Amendment law was whether the Supreme Court would ever take an AR-15 case. That question is answered. On June 30, 2026, the Court agreed to hear two consolidated challenges to bans on AR-15-style rifles, and it heard argument on Wednesday, December 2, 2026.
 
 What the Court has not done is decide anything. Every ban on the books today is still the law in the places that have one. This article covers what the Court agreed to decide, which laws are in play, the legal test the justices will apply, the realistic range of outcomes, and the dates to watch.
 
@@ -4503,7 +4503,7 @@ What the Court has not done is decide anything. Every ban on the books today is 
 
 The Court granted review in two cases and consolidated them for a single one-hour argument:
 
-- **Viramontes v. Cook County, Illinois, No. 25-238.** The challengers are contesting Cook County's ordinance banning "assault weapons," including AR-15-style rifles. The U.S. Court of Appeals for the Seventh Circuit ruled for the county on June 2, 2025 (Seventh Circuit No. 24-1437). [Supreme Court docket](https://www.supremecourt.gov/docket/docketfiles/html/public/25-238.html).
+- **Khaya v. Cook County, Illinois, No. 25-238** (filed as *Viramontes v. Cook County*; the Court dismissed petitioner Cutberto Viramontes at his request on November 23, 2026, and the case now carries the next petitioner's name). The challengers are contesting Cook County's ordinance banning "assault weapons," including AR-15-style rifles. The U.S. Court of Appeals for the Seventh Circuit ruled for the county on June 2, 2025 (Seventh Circuit No. 24-1437). [Supreme Court docket](https://www.supremecourt.gov/docket/docketfiles/html/public/25-238.html).
 - **Grant v. Higgins, No. 25-566.** The challengers are contesting Connecticut's state assault weapons law. The Second Circuit upheld the law on August 22, 2025 (Second Circuit No. 23-1344). [Supreme Court docket](https://www.supremecourt.gov/docket/docketfiles/html/public/25-566.html).
 
 Neither petition was granted quickly. Both dockets show the cases were distributed for the justices' private conference again and again through the first half of 2026 before the grant on the last day of June.
@@ -4583,6 +4583,26 @@ Whatever the result, the opinion's reasoning may matter as much as the bottom li
 
 **Your own plans.** If you are weighing whether to buy now or wait, the decision is yours, but base it on current law, not on a forecast. A purchase that is illegal in your jurisdiction today does not become legal because the Supreme Court might rule a certain way next year. Nothing about the pending case changes background checks, waiting periods, or the rules for [buying from a dealer in another state](/blog/interstate-firearm-purchases-ffl-transfer-2026).
 
+## What the justices asked on December 2
+
+The [transcript](https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-238_jiek.pdf) shows both sides pressed on the limits of their tests. Questions at argument don't predict votes, and the excerpts below are a sample, not a scorecard.
+
+**The challengers' "common use" test.** Patterson argued that the case "should be resolved by a straightforward application of Heller," because AR-15-style rifles "are owned by millions of Americans and legal in a large majority of states." The Solicitor General, supporting the challengers, argued that "the government may not ban weapons that are in common use for lawful purposes." Several justices probed how that test works:
+
+- Chief Justice Roberts asked about the reverse case: a weapon owned by only a few thousand people.
+- Justice Kagan asked whether a new weapon that "hasn't been widely adopted yet, nor has it been widely prohibited yet" is "automatically in common use."
+- Justice Jackson asked how a court evaluates what "the people have determined about this arm" if not by looking at legislation.
+- Justice Barrett asked the challengers to assume she didn't accept the common use test and to say whether they "live or die on common use."
+- Justice Sotomayor asked whether a state could ban carrying an AR-15 anywhere in public.
+
+**The governments' "unusually dangerous" test.** Prelogar argued that "Our nation's history of arms regulation permits bans on unusually dangerous weapons," and that AR-15s fit that tradition because of their capabilities. Justices asked about the other side of that line:
+
+- Justice Thomas asked the challengers about the historical basis for banning "mere possession in the home," and Patterson answered that "At the founding, there were no arms bans."
+- Justice Barrett told the challengers' side that each party had "a line-drawing problem," and asked whether, under the Solicitor General's reading, "'dangerous' doesn't do any work because everything's turning on whether it's unusual."
+- Justice Kavanaugh asked about deference to legislatures and how schools can protect themselves.
+
+**Mootness.** The Court has not yet ruled on Cook County's request to dismiss the Illinois case. The Connecticut case, *Grant v. Higgins*, presents the same question either way.
+
 ## Key dates
 
 - **June 30, 2026:** Certiorari granted; cases consolidated, one hour of argument allotted.
@@ -4594,18 +4614,20 @@ Whatever the result, the opinion's reasoning may matter as much as the bottom li
 - **November 5, 2026:** Cook County filed a suggestion of mootness, asking the Court to dismiss the Illinois case if Viramontes leaves; the petitioners responded November 11 and the county replied November 13.
 - **November 9, 2026:** The Court granted the Solicitor General's motion to take part in the argument.
 - **November 20, 2026:** Petitioners' reply brief submitted.
-- **Wednesday, December 2, 2026:** Oral argument.
+- **November 23, 2026:** The Court dismissed the case as to Viramontes only, under Rule 46.2.
+- **November 24, 2026:** The Court deferred Cook County's request to dismiss the Illinois case as moot until oral argument.
+- **Wednesday, December 2, 2026:** Argued, for about two hours. Peter Patterson argued for the challengers, Solicitor General D. John Sauer for the United States supporting them, and Elizabeth Prelogar for Cook County and Connecticut.
 - **By the end of the Term:** The Court usually issues opinions in argued cases by the end of June or the first days of July. For a December argument, a decision could come at any point before then, but high-profile cases are often among the last released.
 
 The Court posts argument transcripts on its [argument transcripts page](https://www.supremecourt.gov/oral_arguments/argument_transcript/2026) the same day an argument is heard. Reading the transcript shows what the justices focused on, without anyone else's spin.
 
 ## What to watch
 
-- **The Court's ruling on Cook County's suggestion of mootness.** If the Court dismisses the Illinois case, the Connecticut case, *Grant v. Higgins*, presents the same question; press coverage reports that Cook County's own filing concedes the question would still be decided through *Grant*.
-- **The December 2 argument**, especially questions about "common use," "dangerous and unusual," and how a ruling would apply to sales-only laws and magazine limits.
+- **The Court's ruling on Cook County's suggestion of mootness**, deferred to argument. If the Court dismisses the Illinois case, the Connecticut case, *Grant v. Higgins*, presents the same question.
+- **The opinion's test.** Whether the Court adopts a "common use" test, an "unusually dangerous" test, or something else will matter for magazine limits and sales-only laws as much as for the rifles themselves.
 - **Related cases.** Other petitions on assault weapons and magazines may be held pending this decision and then sent back to lower courts in light of it.
 
-We will update this article after the argument and again when the Court rules.
+We will update this article when the Court rules.
 
 ---
 
@@ -5076,7 +5098,7 @@ In practical terms, if the expedited schedule is granted, the ban stays enforcea
 
 **The Second Circuit granted it.** On November 13, 2026, the Second Circuit granted the state's motion to expedite the appeal (No. 26-3175), according to the [appeals court docket](https://www.courtlistener.com/docket/75072782/heeter-v-james/). The state's opening brief is due December 14, 2026, the plaintiffs' brief January 28, 2027, and the state's reply February 11, 2027. Under the stipulation, that means the stay continues through the appeal and any Supreme Court review.
 
-The Supreme Court's calendar is relevant too. The *Lamont* decision this court discussed is now before the Supreme Court as *Grant v. Higgins* (No. 25-566), consolidated with *Viramontes v. Cook County*. The cases are [set for argument on December 2, 2026](https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-566.html). A ruling there could shape how lower courts, including the Second Circuit, analyze bans on particular arms. See our post on [the Supreme Court's AR-15 ban case](/blog/supreme-court-ar15-ban-case-2026).
+The Supreme Court's calendar is relevant too. The *Lamont* decision this court discussed is now before the Supreme Court as *Grant v. Higgins* (No. 25-566), consolidated with *Khaya v. Cook County* (filed as *Viramontes v. Cook County*). The cases were [argued on December 2, 2026](https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/25-566.html). A ruling there could shape how lower courts, including the Second Circuit, analyze bans on particular arms. See our post on [the Supreme Court's AR-15 ban case](/blog/supreme-court-ar15-ban-case-2026).
 
 ## If you live in New York
 
@@ -5726,6 +5748,130 @@ Red flag laws are a different tool: an **extreme risk protection order** doesn't
 - **Follow the surrender process** your state sets: law enforcement, a licensed dealer, or another permitted third party, and keep the receipt.
 - **Don't buy or receive firearms or ammunition** while a qualifying order is in effect. A licensed dealer's background check should flag a federal prohibition, but the duty is yours.
 - **Ask a lawyer** before the hearing if you own firearms. Whether an order will qualify under federal law can depend on its exact findings and terms.
+
+*Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
+  },
+  {
+    slug: "where-guns-are-banned-federal-law-post-offices-parks-schools",
+    title: "Where Federal Law Bans Guns: Post Offices, Federal Buildings, National Parks and School Zones",
+    excerpt: "Your state permit doesn't override federal location bans. What 18 U.S.C. 930 covers, where the post office ban stands after a 2025 ruling and the government's dropped appeal, how national parks work, and the school-zone rule.",
+    metaDescription: "Federal gun-free places: federal facilities and courts (18 U.S.C. 930), the post office ban and FPC v. Blanche, national parks (54 U.S.C. 104906), and the Gun-Free School Zones Act (18 U.S.C. 922(q)).",
+    category: "Gun Laws",
+    categorySlug: "gun-laws",
+    publishedAt: "2026-12-07",
+    readTime: "8 min read",
+    content: `*This article reflects federal statutes and court records as of December 5, 2026. It is general information, not legal advice. State law adds its own restricted places.*
+
+A carry permit, or a state's permitless-carry law, answers a state question. It doesn't override federal law. A handful of federal statutes and regulations ban guns in specific places no matter what your state allows, and one of the best known, the post office ban, has changed for some people and not others. Here is where things stand.
+
+## Federal buildings: 18 U.S.C. 930
+
+Under [18 U.S.C. 930(a)](https://www.law.cornell.edu/uscode/text/18/930), knowingly possessing a firearm or other dangerous weapon in a **federal facility** is a crime punishable by up to one year in prison. A federal facility is "a building or part thereof owned or leased by the Federal Government, where Federal employees are regularly present for the purpose of performing their official duties." That covers federal office buildings, Social Security and IRS offices, visitor centers staffed by federal employees, and similar sites.
+
+Three points about the statute:
+
+- **Court facilities carry a higher penalty.** Federal courtrooms, judges' chambers, clerks' offices and the adjoining corridors are "federal court facilities," and the maximum is two years (930(e)).
+- **Notice must be posted.** No one can be convicted for a federal facility or court facility unless notice of the law is posted conspicuously at each public entrance, or the person had actual notice (930(h)).
+- **There are exceptions.** They include on-duty law enforcement, and "the lawful carrying of firearms or other dangerous weapons in a Federal facility incident to hunting or other lawful purposes" (930(d)(3)). Its reach is not well defined, so don't rely on it as a general permission to carry.
+
+## Post offices: a ban that now depends on who you are
+
+The Postal Service's own regulation, [39 CFR 232.1(l)](https://www.law.cornell.edu/cfr/text/39/232.1), says no one on postal property may carry firearms, "either openly or concealed, or store the same on postal property, except for official purposes." Postal property includes parking lots, so the rule has reached a gun left in a locked car.
+
+On September 30, 2025, the U.S. District Court for the Northern District of Texas held that 18 U.S.C. 930(a) and 39 CFR 232.1(l) violate the Second Amendment as applied to ordinary post offices and postal property (*Firearms Policy Coalition v. Blanche*, No. 4:24-cv-00565-O). The government appealed, then moved to dismiss its appeal on July 16, 2026, leaving the ruling in place.
+
+The limits matter:
+
+- **The injunction protects the plaintiffs**, including members of the Firearms Policy Coalition and the Second Amendment Foundation. It doesn't protect everyone.
+- **The regulation hasn't been repealed.** As of this writing, 39 CFR 232.1(l) still reads as quoted above, and the statute is unchanged.
+- **Other cases are pending.** Separate challenges are in other courts, and the outcome there may differ.
+
+If you are not covered by the injunction, treat post offices and their parking lots as off-limits until the law changes. If you are a member of a plaintiff organization, carry proof of membership and read the court's order for its exact scope.
+
+## National parks: state law, with federal buildings excepted
+
+Since 2010, federal law has let people possess firearms in units of the National Park System if they are not otherwise prohibited and their possession complies with the law of the state where the park is located. [54 U.S.C. 104906](https://www.law.cornell.edu/uscode/text/54/104906) bars the Interior Department from enforcing any regulation to the contrary.
+
+That rule is about the park, not every structure in it. A visitor center, ranger station or administrative office where federal employees regularly work is a federal facility, and 18 U.S.C. 930 still applies inside. Watch for posted notices at the entrances. Other federal lands follow their own rules; national wildlife refuges, Army Corps of Engineers projects and military installations are not covered by the national park statute.
+
+## School zones: 18 U.S.C. 922(q)
+
+The federal Gun-Free School Zones Act makes it a crime to knowingly possess a firearm in a school zone: on the grounds of a public, parochial or private K-12 school, or within 1,000 feet of the grounds ([18 U.S.C. 922(q)](https://www.law.cornell.edu/uscode/text/18/922)). The 1,000-foot zone reaches homes, roads and businesses near schools. The exceptions in 922(q)(2)(B) include possession:
+
+- on private property that isn't part of school grounds;
+- by someone licensed to carry by the **state where the school zone is located**, if that state verifies the person's qualifications before issuing the license;
+- of a firearm that is not loaded and is in a locked container, or a locked rack on a motor vehicle;
+- in a program approved by the school, or under a contract with the school.
+
+The licensing exception is the one most carriers rely on, and it has two traps. A permit from another state doesn't count, even if your state honors it. And in permitless-carry states, carrying without a permit doesn't fit the exception, which is one reason many people in those states still get a permit. State law can be stricter about school grounds themselves.
+
+## Other federal places
+
+- **Airports.** The secure area past the checkpoint is off-limits, and checked firearms must follow TSA rules. See [flying with firearms](/blog/flying-with-firearms-tsa-rules).
+- **Military bases.** Each installation sets its own rules for privately owned firearms; ask before you drive on.
+- **Private property.** Federal law doesn't decide whether you can carry into a store. State law and the owner do. See [Wolford v. Lopez and private property](/blog/wolford-v-lopez-carry-private-property-2026).
+
+## Before you go
+
+1. Check for posted notices at federal buildings and courthouses.
+2. Plan where the gun will be when you have to go into a federal building. Some sites have nowhere legal to leave it, including post office lots for anyone the injunction doesn't cover.
+3. If you carry near schools, know whether you hold a qualifying permit from that state.
+4. Check your state's own list of restricted places; it is usually longer than the federal one.
+
+---
+
+*Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
+  },
+  {
+    slug: "carrying-a-gun-in-your-car-state-laws",
+    title: "Carrying a Gun in Your Car: Permits, Permitless Carry and Travel Through Other States",
+    excerpt: "A car is where carry laws differ most. How a few states treat a handgun in a vehicle, from Texas and Virginia to Pennsylvania and California, what federal law protects when you drive through, and what to check before a trip.",
+    metaDescription: "Vehicle carry laws: Texas Penal Code 46.02(a-1), Virginia 18.2-308(C)(8), Pennsylvania 6106, California 25610 and 25140, and the federal safe-passage rule in 18 U.S.C. 926A.",
+    category: "Travel & Transport",
+    categorySlug: "travel-transport",
+    publishedAt: "2026-12-07",
+    readTime: "8 min read",
+    content: `*This article reflects the statutes cited as of December 5, 2026. It covers a sample of states, not all 50. It is general information, not legal advice.*
+
+Most carry questions are about walking around. The harder ones are about the car. A handgun on the seat is legal in one state, needs a permit in the next, and has to be unloaded and locked up in a third. Here is how vehicle carry works in a few representative states, what federal law protects when you travel, and how to check the states on your route.
+
+## Why the car is different
+
+States regulate guns in vehicles in a few different ways:
+
+- **Permitless carry extends to the car.** In many permitless-carry states, an adult who may legally possess a handgun may have it in the car without a permit, sometimes with conditions about how it's carried.
+- **A container rule.** Some states that otherwise require a permit let anyone who may legally possess a handgun keep it in a closed container or compartment in the vehicle.
+- **The car counts as carrying.** Some states treat a gun in a vehicle like concealed carry, so you need a license.
+- **Unloaded and locked.** The strictest states require handguns to be unloaded and locked away unless you hold that state's license.
+
+## Four examples
+
+**Texas: permitless, with a holster rule for visible handguns.** Texas generally allows a person who may legally possess a handgun to carry it inside a vehicle they own or control without a license (Penal Code 46.02(a)). Under [Texas Penal Code 46.02(a-1)](https://texas.public.law/statutes/tex._penal_code_section_46.02), carrying a handgun in that vehicle is an offense if the handgun is in plain view, unless the person is 21 or older or licensed and the handgun is in a holster. It is also an offense if the person is engaged in criminal activity (other than a traffic violation) or is prohibited from possessing a firearm.
+
+**Virginia: a container exception.** Virginia's concealed carry statute doesn't apply to "any person who may lawfully possess a firearm and is carrying a handgun while in a personal, private motor vehicle or vessel and such handgun is secured in a container or compartment in the vehicle or vessel" ([Va. Code 18.2-308(C)(8)](https://law.lis.virginia.gov/vacode/title18.2/chapter7/section18.2-308/)). Without a permit, the gun belongs in a closed glove box or console, not on your person.
+
+**Pennsylvania: a license to carry in the car.** Pennsylvania doesn't require a permit for open carry in most of the state, but its law makes it a crime to carry a firearm "in any vehicle" without a valid license, with listed exceptions (18 Pa.C.S. 6106(a)). The exceptions include people transporting under federal safe-passage rules and holders of licenses Pennsylvania recognizes. A separate provision restricts loaded long guns in vehicles. See the [Pennsylvania State Police guide](https://www.pa.gov/en/agencies/psp/programs/firearms/carrying-firearms-in-pennsylvania.html).
+
+**California: unloaded and locked, unless licensed.** Without a California concealed carry license, a handgun in a vehicle generally has to be unloaded and locked in the trunk or in a locked container (Penal Code 25610). A "locked container" doesn't include the glove box or console (Penal Code 16850). A handgun left in an unattended vehicle must be locked in the trunk, in a locked container out of plain view, or in a locked container permanently affixed to the vehicle (Penal Code 25140). The [California Attorney General](https://www.oag.ca.gov/firearms/travel) summarizes the transport rules.
+
+## Driving through another state: 18 U.S.C. 926A
+
+The Firearm Owners Protection Act gives travelers a federal "safe passage" right. Under [18 U.S.C. 926A](https://www.law.cornell.edu/uscode/text/18/926A), a person who isn't prohibited may transport a firearm from any place where they may lawfully possess and carry it to any other place where they may lawfully possess and carry it, if during the trip:
+
+- the firearm is unloaded; and
+- neither the firearm nor ammunition is readily accessible from the passenger compartment, or, in a vehicle without a trunk, both are in a locked container other than the glove compartment or console.
+
+The protection covers the trip itself. Overnight stays and long detours in a restrictive state may fall outside it, so plan the route to pass through. It also requires that you be allowed to have the gun at both ends of the trip.
+
+## Before a trip
+
+1. List every state on the route, including the ones you only drive through.
+2. Check each state's vehicle rule, not just its carry rule; our [state gun law guides](/states) are a starting point.
+3. Check whether your permit is honored on the way; see [concealed carry reciprocity](/blog/concealed-carry-reciprocity-states).
+4. If any state on the route doesn't honor your permit, pack to the 926A standard: unloaded, in the trunk or a locked case, ammunition separate.
+5. Know whether a state requires you to tell an officer you have a gun during a stop. Some do; check before you go.
+
+---
 
 *Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
   },

@@ -128,10 +128,11 @@ export const faqData: FaqEntry[] = [
     id: "restricted-locations",
     question: "Where can't I legally carry a firearm?",
     answer:
-      "Federal law prohibits firearms in certain locations regardless of state law, including federal buildings, post offices, and schools (with limited state-law exceptions). Most states add their own restricted locations such as courthouses, bars, polling places, hospitals, and places of worship. Private business owners can also exclude people who are carrying, and how a \"no guns\" sign is treated varies by state. In June 2026 the Supreme Court struck down Hawaii's rule that barred permit holders from carrying onto private property open to the public without the owner's permission, but that ruling left owners' right to prohibit carry and states' sensitive-place lists in place. Penalties for carrying in restricted areas can range from misdemeanors to felonies. Always know the specific prohibited locations in your state. For more, see our article on [Wolford v. Lopez and private property](/blog/wolford-v-lopez-carry-private-property-2026).",
+      "Federal law prohibits firearms in certain locations regardless of state law, including federal buildings and courthouses, and school zones (with limited exceptions). The post office ban is enjoined only for the plaintiffs in a 2025 Texas case and members of the Firearms Policy Coalition and Second Amendment Foundation; for everyone else it is still on the books. Most states add their own restricted locations such as courthouses, bars, polling places, hospitals, and places of worship. Private business owners can also exclude people who are carrying, and how a \"no guns\" sign is treated varies by state. In June 2026 the Supreme Court struck down Hawaii's rule that barred permit holders from carrying onto private property open to the public without the owner's permission, but that ruling left owners' right to prohibit carry and states' sensitive-place lists in place. Penalties for carrying in restricted areas can range from misdemeanors to felonies. Always know the specific prohibited locations in your state. For more, see our articles on [federal gun-free places](/blog/where-guns-are-banned-federal-law-post-offices-parks-schools) and [Wolford v. Lopez and private property](/blog/wolford-v-lopez-carry-private-property-2026).",
     keywords: ["prohibited", "restricted", "carry", "location", "school", "federal building", "church", "bar", "private property", "no guns sign"],
     category: "Gun Laws",
     relatedLinks: [
+      { label: "Where Federal Law Bans Guns", href: "/blog/where-guns-are-banned-federal-law-post-offices-parks-schools" },
       { label: "After Wolford: Carrying Into Stores and Restaurants", href: "/blog/wolford-v-lopez-carry-private-property-2026" },
       { label: "State Gun Law Guides", href: "/states" },
       { label: "State Carry Laws", href: "/carry-laws" },
@@ -1119,8 +1120,8 @@ export const faqData: FaqEntry[] = [
     id: "supreme-court-ar15-case",
     question: "Is the Supreme Court deciding whether AR-15 bans are constitutional?",
     answer:
-      "The Court has agreed to hear Viramontes v. Cook County (No. 25-238) and Grant v. Higgins (No. 25-566), consolidated challenges to bans on AR-15-style rifles. Argument is set for December 2, 2026. Cook County has asked the Court to dismiss the Illinois case as moot if its petitioner withdraws; Grant v. Higgins would still present the question. The Court has not ruled, and laws currently in force remain in force unless a court has separately blocked them. The Court usually issues opinions by the end of its term in late June or early July.",
-    keywords: ["Supreme Court", "AR-15", "assault weapons ban", "Viramontes", "Grant v. Higgins", "oral argument", "December 2"],
+      "Yes. The Court heard argument on December 2, 2026, in Khaya v. Cook County (No. 25-238, filed as Viramontes v. Cook County) and Grant v. Higgins (No. 25-566), consolidated challenges to bans on AR-15-style rifles. The Court deferred Cook County's request to dismiss the Illinois case as moot until argument; Grant v. Higgins presents the same question either way. The Court has not ruled, and laws currently in force remain in force unless a court has separately blocked them. The Court usually issues opinions by the end of its term in late June or early July.",
+    keywords: ["Supreme Court", "AR-15", "assault weapons ban", "Viramontes", "Khaya", "Grant v. Higgins", "oral argument", "December 2"],
     category: "Gun Laws",
     relatedLinks: [
       { label: "The Supreme Court's AR-15 Ban Case", href: "/blog/supreme-court-ar15-ban-case-2026" },
@@ -1292,6 +1293,17 @@ export const faqData: FaqEntry[] = [
     relatedLinks: [
       { label: "Restraining Orders and Guns After Rahimi", href: "/blog/domestic-violence-restraining-order-gun-ban-rahimi" },
       { label: "Red Flag Laws (ERPOs)", href: "/blog/red-flag-laws-erpos" },
+    ],
+  },
+  {
+    id: "gun-in-car",
+    question: "Can I keep a handgun in my car without a permit?",
+    answer: "It depends on the state. Many permitless-carry states allow it, sometimes with conditions; Texas, for example, requires a handgun in plain view in a vehicle to be holstered. Some states let anyone who may legally have a handgun keep it in a closed container or compartment, as Virginia does. Pennsylvania requires a license to carry a firearm in a vehicle, and California generally requires a handgun to be unloaded and locked in the trunk or a locked container unless you hold a California license. When you drive through a state that doesn't honor your permit, federal law (18 U.S.C. 926A) protects transport if the gun is unloaded and not accessible from the passenger compartment. See our [guide to carrying in your car](/blog/carrying-a-gun-in-your-car-state-laws).",
+    keywords: ["car", "vehicle", "glove box", "console", "transport", "926A", "FOPA", "road trip", "trunk"],
+    category: "Travel & Transport",
+    relatedLinks: [
+      { label: "Carrying a Gun in Your Car", href: "/blog/carrying-a-gun-in-your-car-state-laws" },
+      { label: "Concealed Carry Reciprocity", href: "/blog/concealed-carry-reciprocity-states" },
     ],
   },
 ];
