@@ -4035,7 +4035,7 @@ These standards depend on the facts. A firearm in your holster is plainly under 
 
 **Vehicles: elsewhere.** Oregon's storage legislation treats a handgun left unattended in a vehicle and visible from outside as *not* secured. Many states have no vehicle storage rule at all, but a gun stolen from a car can still lead to civil claims and, in some states, reporting duties.
 
-**Lost and stolen firearms.** Some storage laws come paired with theft-reporting deadlines. Illinois's Safe Gun Storage Act, for example, includes a requirement to report a lost or stolen firearm to local law enforcement within 48 hours.
+**Lost and stolen firearms.** Some storage laws come paired with theft-reporting deadlines. Illinois's Safe Gun Storage Act, for example, includes a requirement to report a lost or stolen firearm to local law enforcement within 48 hours. See our [state-by-state guide to lost and stolen firearm reporting laws](/blog/lost-stolen-firearm-reporting-laws-by-state).
 
 ## Practical compliance
 
@@ -5948,6 +5948,84 @@ Even where a landlord cannot ban firearms in a tenant's home, rules for shared s
 - **Renewing in Tennessee?** A renewal or extension on or after January 1, 2027 brings the lease under the new law.
 
 For your state's carry and possession rules, see our [state gun law guides](/states).
+
+*Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
+  },
+  {
+    slug: "lost-stolen-firearm-reporting-laws-by-state",
+    title: "Lost or Stolen Gun? State Reporting Laws and Deadlines (2026)",
+    excerpt: "Federal law doesn't require private owners to report a lost or stolen firearm, but 16 states and D.C. do, with deadlines from immediately to seven days. Here is each state's rule, read from the statute.",
+    metaDescription: "Lost or stolen firearm reporting laws by state: deadlines for D.C., Ohio, Hawaii, New York, Washington, New Jersey, Illinois, Virginia, Connecticut, Maryland, Oregon, California, Colorado, Michigan, Delaware and Massachusetts.",
+    category: "Gun Laws",
+    categorySlug: "gun-laws",
+    publishedAt: "2026-12-14",
+    readTime: "7 min read",
+    content: `*This article reflects the statute text we read on each state's official code site (or an official mirror) in December 2026. Deadlines and penalties change, and some states attach other consequences, such as permit or ID card action, that we don't list here. This is general information, not legal advice.*
+
+If a firearm goes missing, the first legal question is whether you have to tell the police, and how fast. Federal law doesn't require it of private owners. Sixteen states and the District of Columbia do, with deadlines that run from "immediately" to seven days. The other 34 states have no general reporting requirement for individual owners, although filing a report is often still the practical thing to do.
+
+## Federal law: dealers yes, private owners no
+
+Federal firearms licensees must report the theft or loss of a firearm from their inventory or collection within 48 hours of discovering it, to ATF and to local law enforcement ([27 CFR 478.39a](https://www.ecfr.gov/current/title-27/chapter-II/subchapter-B/part-478/subpart-H/section-478.39a); [18 U.S.C. 923(g)(6)](https://www.law.cornell.edu/uscode/text/18/923)). There is no matching federal duty for a private owner. That gap is why the state laws below exist.
+
+## States that require owners to report
+
+Grouped by deadline. The clock usually starts when you discover the loss or theft; several states also count from when you "should have known."
+
+### Immediately
+
+- **District of Columbia.** A registrant must notify the Chief of Police in writing of the loss, theft or destruction of a registered firearm, with the circumstances if known, immediately upon discovery ([D.C. Code § 7-2502.08](https://code.dccouncil.gov/us/dc/council/code/sections/7-2502.08)).
+- **Ohio.** It is an offense to knowingly fail to report "forthwith" to law enforcement the loss or theft of any firearm in your possession or under your control ([Ohio Rev. Code 2923.20](https://codes.ohio.gov/ohio-revised-code/section-2923.20)).
+
+### 24 hours
+
+- **Hawaii.** Report the loss, theft or destruction of a firearm you own or possess within 24 hours of discovery, to the police department of the county where you live and the county where it happened ([HRS § 134-29](https://www.capitol.hawaii.gov/hrscurrent/Vol03_Ch0121-0200D/HRS0134/HRS_0134-0029.htm)).
+- **New York.** Owners and others lawfully in possession must report the loss or theft of a firearm, rifle or shotgun, and of ammunition stolen with it, to a police department or sheriff's office within 24 hours of discovery (N.Y. Penal Law § 400.10).
+- **Rhode Island.** Report to local law enforcement within 24 hours of discovery ([R.I. Gen. Laws § 11-47-48.1](https://webserver.rilegislature.gov/Statutes/TITLE11/11-47/11-47-48.1.htm)).
+- **Washington.** Report to the local law enforcement agency where the loss or theft occurred within 24 hours of discovery, unless the delay is for good cause shown. Failing to report is a civil infraction with a penalty of up to $1,000 ([RCW 9.41.368](https://app.leg.wa.gov/RCW/default.aspx?cite=9.41.368)).
+
+### 36 hours
+
+- **New Jersey.** Report within 36 hours to the chief law enforcement officer of the municipality where the loss or theft occurred, or to the Superintendent of State Police if the municipality has no local police force (N.J.S.A. 2C:58-19).
+
+### 48 hours
+
+- **Illinois.** Report to local law enforcement within 48 hours of learning of the loss or theft. Illinois shortened this from 72 hours effective January 1, 2026, under the Safe Gun Storage Act (720 ILCS 5/24-4.1).
+- **Virginia.** Report to any local law enforcement agency or the State Police within 48 hours after you discover the loss or theft, or after someone with personal knowledge tells you about it ([Va. Code § 18.2-287.5](https://law.lis.virginia.gov/vacode/title18.2/chapter7/section18.2-287.5/)).
+
+### 72 hours
+
+- **Connecticut.** Report to the local police department for the town where it happened (or the State Police troop if the town has none) within 72 hours of when you discovered or should have discovered the loss or theft. Antique firearms are excluded ([Conn. Gen. Stat. § 53-202g](https://www.cga.ct.gov/current/pub/chap_943.htm)).
+- **Maryland.** For a "regulated firearm" (handguns and certain other firearms Maryland regulates), report to the local law enforcement agency within 72 hours after first discovering the loss or theft ([Md. Public Safety § 5-146](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gps&section=5-146&enactments=false)).
+- **Oregon.** Report as soon as practicable, but no later than 72 hours after you knew or reasonably should have known. Each unreported firearm is a separate Class B violation, and the statute also creates civil liability exposure if an unreported firearm is later used to injure someone (ORS 166.397).
+
+### 5 days
+
+- **California.** Report to local law enforcement where the loss or theft occurred within five days of when you knew or reasonably should have known. You must also report a recovery within five days. Antique firearms are excluded ([Cal. Penal Code § 25250](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=25250)).
+- **Colorado.** An owner with reasonable cause to believe a firearm was lost or stolen must report it to a law enforcement agency within five days of discovering it (C.R.S. 18-12-113).
+- **Michigan.** The requirement covers theft only: an owner must report a stolen firearm within five days of learning of the theft. There is no duty to report a loss ([MCL 28.430](https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-28-430)).
+
+### 7 days
+
+- **Delaware.** Report within seven days of discovery to the law enforcement agency where it happened or any State Police troop. A first offense is a civil violation with a penalty of $75 to $100 (11 Del. C. § 1461).
+- **Massachusetts.** Report through the state's electronic firearms registration system within seven days to the licensing authority or State Police where the firearm is registered and to the Department of Criminal Justice Information Services ([M.G.L. c. 140, § 121B](https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section121B)). Voters upheld the 2024 law that created this system in November 2026.
+
+## States without a reporting requirement
+
+The other 34 states, including Texas, Florida, Pennsylvania and Arizona, have no general statute requiring a private owner to report a lost or stolen firearm. Bills to add one are filed regularly; South Carolina, for example, has seen several that died in committee. Check your state's law each year.
+
+## Why report even where it isn't required
+
+- **The serial number gets into the national system.** A police report lets the firearm be entered in the FBI's National Crime Information Center, which is how a recovered gun finds its way back to its owner.
+- **It creates a record.** If the firearm is later used in a crime, a prompt report shows when it left your control.
+- **Insurance.** Homeowner's and renter's policies typically require a police report for a theft claim. Check your policy.
+- **Storage laws.** Some states' safe-storage laws are tied to whether a firearm was reported stolen. See our guide to [firearm storage laws by state](/blog/firearm-storage-laws-state-2026).
+
+## What to have ready
+
+Write down each firearm's make, model, caliber and serial number now, and keep the list somewhere other than your gun safe. Most state reporting laws, and every police report, will ask for those details. Keep your purchase receipts with it.
+
+For your state's other ownership and storage rules, see our [state gun law guides](/states).
 
 *Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
   },

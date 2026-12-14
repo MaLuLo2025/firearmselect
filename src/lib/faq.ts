@@ -203,6 +203,17 @@ export const faqData: FaqEntry[] = [
 
   // ── Safety & Storage ──────────────────────────────────────
   {
+    id: "report-lost-stolen-gun",
+    question: "Do I have to report a lost or stolen gun?",
+    answer: "It depends on your state. Federal law requires licensed dealers to report within 48 hours but puts no reporting duty on private owners. Sixteen states and D.C. do: D.C. and Ohio require an immediate report; Hawaii, New York, Rhode Island and Washington 24 hours; New Jersey 36 hours; Illinois and Virginia 48 hours; Connecticut, Maryland (regulated firearms) and Oregon 72 hours; California, Colorado and Michigan (theft only) five days; Delaware and Massachusetts seven days. Even where it isn't required, a police report gets the serial number into the national stolen-gun database. See our [state-by-state guide](/blog/lost-stolen-firearm-reporting-laws-by-state).",
+    keywords: ["lost", "stolen", "theft", "report", "police", "missing", "serial number", "burglary"],
+    category: "Safety & Storage",
+    relatedLinks: [
+      { label: "Lost or Stolen Gun Reporting Laws by State", href: "/blog/lost-stolen-firearm-reporting-laws-by-state" },
+      { label: "Firearm Storage Laws by State", href: "/blog/firearm-storage-laws-state-2026" },
+    ],
+  },
+  {
     id: "basic-safety-rules",
     question: "What are the basic rules of firearm safety?",
     answer:
