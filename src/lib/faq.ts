@@ -28,6 +28,17 @@ export type FaqCategory = (typeof faqCategories)[number];
 export const faqData: FaqEntry[] = [
   // ── Gun Laws ──────────────────────────────────────────────
   {
+    id: "landlord-gun-ban",
+    question: "Can my landlord ban guns in my apartment?",
+    answer: "It depends on your state and on who the landlord is. Most states have no statute on point, so a no-firearms clause in a private lease is treated like other lease terms. Texas (Property Code 92.026) and Minnesota (624.714, subd. 17(f)) bar landlords from prohibiting tenants' lawful firearm possession, and Tennessee's Public Chapter 606 does the same for leases signed or renewed on or after January 1, 2027, while letting landlords require concealment or a case in common areas. Public housing raises separate constitutional questions: Virginia bars public housing leases from restricting lawful possession in the unit, and a 2022 Tennessee appeals court decision struck down a housing authority's ban. See our [guide to landlord gun bans](/blog/can-landlord-ban-guns-rental).",
+    keywords: ["landlord", "lease", "apartment", "rental", "tenant", "renter", "public housing", "condo"],
+    category: "Gun Laws",
+    relatedLinks: [
+      { label: "Can a Landlord Ban Guns?", href: "/blog/can-landlord-ban-guns-rental" },
+      { label: "State Gun Law Guides", href: "/states" },
+    ],
+  },
+  {
     id: "permit-to-buy",
     question: "Do I need a permit to buy a firearm?",
     answer:

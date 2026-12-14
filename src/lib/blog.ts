@@ -5510,6 +5510,7 @@ This change doesn't create a right to carry. You still need to be lawfully allow
 
 - **California** enacted several other firearms bills in 2026 with January 1, 2027 or later start dates, including changes to the Firearm Safety Certificate, protective-order rules and serial-number offenses. Some provisions phase in over several years. The California Department of Justice usually publishes an information bulletin on new laws around the turn of the year.
 - **Washington's** permit-to-purchase requirement starts later, on May 1, 2027. See [our guide](/blog/washington-permit-to-purchase-2027).
+- **Tennessee's** new law barring most residential landlords from prohibiting tenants' lawful firearms (Public Chapter 606) also takes effect January 1, 2027, for leases signed or renewed on or after that date. See [our guide](/blog/can-landlord-ban-guns-rental).
 
 Before you buy, sell, build or travel with a firearm in January, check your state's current law. See our [state gun law guides](/states).
 
@@ -5872,6 +5873,81 @@ The protection covers the trip itself. Overnight stays and long detours in a res
 5. Know whether a state requires you to tell an officer you have a gun during a stop. Some do; check before you go.
 
 ---
+
+*Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
+  },
+  {
+    slug: "can-landlord-ban-guns-rental",
+    title: "Can a Landlord Ban Guns? Private Rentals, Public Housing and Tennessee's New Law",
+    excerpt: "Whether a landlord can ban firearms depends on state law, and most states have none. Texas and Minnesota bar landlord gun bans, Tennessee joins them on January 1, 2027, and public housing raises separate constitutional questions.",
+    metaDescription: "Can your landlord ban guns? Texas Property Code 92.026, Minnesota 624.714, Tennessee Public Chapter 606 (Jan. 1, 2027), Virginia public housing rule, and what to check before you sign.",
+    category: "Gun Laws",
+    categorySlug: "gun-laws",
+    publishedAt: "2026-12-14",
+    readTime: "7 min read",
+    content: `*This article reflects statutes and bill records we checked in December 2026. Most states have no statute on this question, and the law can change. This is general information, not legal advice. Read your lease and your state's current law, and talk to a lawyer in your state about a specific dispute.*
+
+Renters ask a simple question that has an uneven answer: can my landlord ban guns? For a private rental, the answer depends almost entirely on state law, and most states have not passed a law on it. A handful have. Tennessee joins them on January 1, 2027. Public housing is a separate question, because a government landlord is bound by the Constitution in a way a private landlord is not.
+
+## The starting point: a lease is a contract
+
+Federal law does not directly address whether a private landlord may put a no-firearms clause in a residential lease. Where no state statute applies, a no-firearms clause is a lease term like a no-pets or no-smoking clause. A tenant who breaks it can face whatever remedies the lease and the state's landlord-tenant law allow for a lease violation, which can include notice to cure and, in the end, eviction proceedings.
+
+That makes two documents matter before you sign: the lease itself, and any community rules or regulations the lease incorporates. A firearms restriction can sit in either one.
+
+## States that limit landlord gun bans
+
+These states have statutes that stop a landlord from prohibiting lawful firearm possession by tenants. Each is worded differently, so the details matter.
+
+### Texas
+
+[Texas Property Code § 92.026](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.92.htm) says that, unless state or federal law prohibits firearms on the property, a landlord may not prohibit a tenant or a tenant's guest from lawfully possessing, carrying, transporting or storing a firearm, a firearm part or ammunition:
+
+- in the tenant's rental unit;
+- in a vehicle in a parking area the landlord provides for tenants or guests; or
+- in other locations the landlord controls, as needed to enter or exit the unit or the parking area.
+
+Texas has parallel provisions for manufactured home lots ([§ 94.257](https://statutes.capitol.texas.gov/Docs/PR/htm/PR.94.htm)) and condominium property (§ 82.121). A 2025 bill that would have added civil penalties to § 92.026 (HB 2031) did not pass.
+
+### Minnesota
+
+Minnesota's permit-to-carry statute, [Minn. Stat. § 624.714, subd. 17(f)](https://www.revisor.mn.gov/statutes/cite/624.714), says it directly: "A landlord may not restrict the lawful carry or possession of firearms by tenants or their guests."
+
+### Tennessee, starting January 1, 2027
+
+Tennessee used to be the leading example of the opposite rule: landlords could ban firearms through the lease. That changes with Senate Bill 350, signed April 6, 2026 as [Public Chapter 606](https://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=SB0350&ga=114). Under the enacted text ([House Amendment 1](https://www.capitol.tn.gov/Bills/114/Amend/HA0604.pdf)), which adds new sections 66-7-113 and 66-28-206 to the Tennessee Code:
+
+- A landlord may not prohibit a residential tenant's lawful possession, carrying, transportation or storage of a firearm, firearm parts or ammunition in the tenant's home, in a vehicle in the tenant parking area, or in other landlord-controlled areas to the extent needed to go directly between them.
+- A landlord **may** require the tenant to keep a firearm concealed, holstered or in a carrying container while moving between the vehicle and the home and while in common areas such as elevators and shared hallways. If a tenant doesn't comply, the landlord may ask the tenant to stop and use other remedies the lease spells out, but those remedies can't bar lawful possession inside the home.
+- The law does not apply to premises leased to state agencies, facilities licensed by or contracted with the state's mental health or children's services departments, licensed hospitals, nursing homes and assisted care living facilities, certain independent living units, and school property covered by Tenn. Code § 39-17-1309.
+- A tenant harmed by a violation may sue for declaratory and injunctive relief, actual and punitive damages, and attorney fees. A landlord is not civilly liable solely for complying with the law.
+
+Timing matters. The act takes effect January 1, 2027 and applies to leases and community rules **entered into, amended, extended or renewed on or after that date**. A lease signed in 2026 with a no-firearms clause is not rewritten on January 1; the new rule reaches it when it is renewed, extended or amended. Unlike the Texas and Minnesota statutes, Tennessee's enacted text protects tenants, not tenants' guests.
+
+## Public housing
+
+When the landlord is a government housing authority, the Second Amendment and state constitutions enter the picture.
+
+- **Virginia** bars a rental agreement in public housing from requiring a tenant to agree to a ban or restriction on lawful firearm possession inside the unit, unless federal law or regulation requires it ([Va. Code § 55.1-1208(A)(6)](https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1208/)). The statute is limited to public housing; it does not address private landlords.
+- **Tennessee's** Court of Appeals held in 2022, in *Columbia Housing & Redevelopment Corp. v. Braden*, that a public housing authority's ban on firearms in tenants' homes was an unconstitutional lease condition ([summary from the Duke Center for Firearms Law](https://firearmslaw.duke.edu/2022/10/tennessee-state-court-strikes-down-public-housing-complexs-gun-ban)).
+
+Other courts have reached similar results under state constitutions, but there is no nationwide rule. Whether a given housing authority's firearms policy survives a challenge after the Supreme Court's *Bruen* decision is unsettled and depends on the jurisdiction. If you live in public or subsidized housing, read the authority's lease and house rules and get advice specific to your state before relying on any of these cases.
+
+Note that "subsidized" is not always "public." A privately owned building that accepts housing vouchers is generally treated as a private landlord for this purpose, and the private-rental rules above apply.
+
+## Common areas are different from your unit
+
+Even where a landlord cannot ban firearms in a tenant's home, rules for shared spaces can differ. Tennessee's new law expressly lets landlords require concealment or a case in common areas. Texas protects carrying only as needed to get between the unit and the parking area. Neither statute gives a tenant a right to open carry at the pool or in the leasing office. And state criminal law still applies on top of any lease: carry permit rules, places where carry is prohibited, and safe storage laws.
+
+## What to do before you sign
+
+- **Read the whole lease and the community rules** for any firearms, weapons or "dangerous items" clause.
+- **Check your state's law.** If your state has a statute like Texas's, Minnesota's or Tennessee's, a conflicting lease clause may be unenforceable, but the wording of each statute controls what is protected and where.
+- **Ask in writing** if the lease is unclear, and keep the answer.
+- **Know the storage rules.** Some states require secure storage when children or prohibited persons may have access. See our guide to [firearm storage laws by state](/blog/firearm-storage-laws-state-2026).
+- **Renewing in Tennessee?** A renewal or extension on or after January 1, 2027 brings the lease under the new law.
+
+For your state's carry and possession rules, see our [state gun law guides](/states).
 
 *Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
   },
