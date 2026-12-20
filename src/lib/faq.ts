@@ -1054,11 +1054,12 @@ export const faqData: FaqEntry[] = [
     id: "magazine-capacity-states-2026",
     question: "Which states restrict magazine capacity in 2026?",
     answer:
-      "Twelve states plus DC: California, Colorado (some categories), Connecticut, Delaware, DC, Hawaii, Illinois, Maryland (certain categories), Massachusetts, New Jersey, New York, Oregon, Vermont (long guns only), and Washington. Most set the limit at 10 rounds. Laws and active court injunctions change frequently — always verify the current statute. Our [full magazine capacity guide](/blog/magazine-capacity-limits-by-state-2026) covers grandfather rules and transport specifics.",
+      "Fourteen states plus DC: California, Colorado (some categories), Connecticut, Delaware, DC, Hawaii, Illinois, Maryland (certain categories), Massachusetts, New Jersey, New York, Oregon, Rhode Island, Vermont (long guns only), and Washington. Most set the limit at 10 rounds. In December 2026 the Supreme Court agreed to review New Jersey's 10-round limit in Davenport v. ANJRPC; New Jersey's law stays in effect while the case is pending. Laws and active court injunctions change frequently — always verify the current statute. Our [full magazine capacity guide](/blog/magazine-capacity-limits-by-state-2026) covers grandfather rules and transport specifics.",
     keywords: ["magazine capacity", "state laws", "restricted states", "2026", "10 round limit", "grandfathered"],
     category: "Gun Laws",
     relatedLinks: [
       { label: "Magazine Capacity Limits by State: Full Guide", href: "/blog/magazine-capacity-limits-by-state-2026" },
+      { label: "The Supreme Court's Magazine Ban Case", href: "/blog/supreme-court-magazine-ban-davenport-2027" },
       { label: "State Gun Law Guides", href: "/states" },
     ],
   },
@@ -1142,7 +1143,7 @@ export const faqData: FaqEntry[] = [
     id: "supreme-court-ar15-case",
     question: "Is the Supreme Court deciding whether AR-15 bans are constitutional?",
     answer:
-      "Yes. The Court heard argument on December 2, 2026, in Khaya v. Cook County (No. 25-238, filed as Viramontes v. Cook County) and Grant v. Higgins (No. 25-566), consolidated challenges to bans on AR-15-style rifles. The Court deferred Cook County's request to dismiss the Illinois case as moot until argument; Grant v. Higgins presents the same question either way. The Court has not ruled, and laws currently in force remain in force unless a court has separately blocked them. The Court usually issues opinions by the end of its term in late June or early July.",
+      "Yes. The Court heard argument on December 2, 2026, in Khaya v. Cook County (No. 25-238, filed as Viramontes v. Cook County) and Grant v. Higgins (No. 25-566), consolidated challenges to bans on AR-15-style rifles. The Court deferred Cook County's request to dismiss the Illinois case as moot until argument; Grant v. Higgins presents the same question either way. The Court has not ruled, and laws currently in force remain in force unless a court has separately blocked them. The Court usually issues opinions by the end of its term in late June or early July. On December 16, 2026, it also agreed to hear New Jersey's magazine-limit case, Davenport v. ANJRPC (No. 26-452).",
     keywords: ["Supreme Court", "AR-15", "assault weapons ban", "Viramontes", "Khaya", "Grant v. Higgins", "oral argument", "December 2"],
     category: "Gun Laws",
     relatedLinks: [
@@ -1326,6 +1327,17 @@ export const faqData: FaqEntry[] = [
     relatedLinks: [
       { label: "Carrying a Gun in Your Car", href: "/blog/carrying-a-gun-in-your-car-state-laws" },
       { label: "Concealed Carry Reciprocity", href: "/blog/concealed-carry-reciprocity-states" },
+    ],
+  },
+  {
+    id: "celebratory-gunfire",
+    question: "Is it illegal to fire a gun into the air on New Year's Eve?",
+    answer: "Often, yes. There is no single federal law, but many states and cities prohibit it. Arizona's Shannon's Law (A.R.S. 13-3107) makes negligently discharging a firearm within or into city limits a class 6 felony, Texas makes reckless discharge in cities of 100,000 or more a Class A misdemeanor (Penal Code 42.12), and Florida bans discharge in public places and reckless discharge on residential property (Fla. Stat. 790.15). Elsewhere it can be charged as reckless endangerment, unlawful discharge or under a city ordinance, and as assault or homicide if a falling bullet hurts someone. See our [guide to celebratory gunfire laws](/blog/celebratory-gunfire-new-years-laws).",
+    keywords: ["celebratory gunfire", "New Year's Eve", "Fourth of July", "Shannon's Law", "discharge", "firing into the air", "falling bullet"],
+    category: "Safety & Storage",
+    relatedLinks: [
+      { label: "Celebratory Gunfire Laws", href: "/blog/celebratory-gunfire-new-years-laws" },
+      { label: "Firearm Storage Laws by State", href: "/blog/firearm-storage-laws-state-2026" },
     ],
   },
 ];

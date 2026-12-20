@@ -3189,11 +3189,12 @@ Document the condition immediately — photographs, the original work order, any
   {
     slug: "magazine-capacity-limits-by-state-2026",
     title: "Magazine Capacity Limits by State: A 2026 Guide for Travelers, Movers, and Owners",
-    excerpt: "Twelve states plus DC restrict magazine capacity — and federal safe-passage law protects less than most travelers think. A state-by-state 2026 breakdown of restrictions, grandfathering rules, and the transport traps that turn legal magazines into felony contraband at the state line.",
+    excerpt: "Fourteen states plus DC restrict magazine capacity — and federal safe-passage law protects less than most travelers think. A state-by-state 2026 breakdown of restrictions, grandfathering rules, and the transport traps that turn legal magazines into felony contraband at the state line.",
     metaDescription: "2026 state-by-state guide to magazine capacity restrictions: which 12 states plus DC restrict them, why federal safe-passage law only partially protects travelers, and what to do before you move.",
     category: "State Laws",
     categorySlug: "state-laws",
     publishedAt: "2026-09-14",
+    dateModified: "2026-12-21",
     readTime: "9 min read",
     content: `Magazine capacity restrictions are the most quietly enforced firearm laws in the country. Most gun owners understand which states restrict handguns, "assault weapons," and concealed carry permits. Fewer understand which states restrict magazine capacity — and among those, fewer still understand what happens when they travel with, transport through, or move into a restrictive state carrying magazines that were legal where they bought them.
 
@@ -3201,15 +3202,15 @@ The stakes are real: possessing a standard-capacity magazine in the wrong state 
 
 ## The states with magazine capacity restrictions
 
-As of 2026, twelve states plus the District of Columbia impose some form of magazine capacity limit on ordinary rifles and handguns:
+As of 2026, fourteen states plus the District of Columbia impose some form of magazine capacity limit on ordinary rifles and handguns:
 
 **10-round limit:**
-California, Connecticut, Delaware, District of Columbia, Hawaii, Illinois, Maryland (some categories), Massachusetts, New Jersey, New York, Oregon, Vermont (long guns only), Washington
+California, Connecticut, Delaware, District of Columbia, Hawaii, Illinois, Maryland (some categories), Massachusetts, New Jersey, New York, Oregon, Rhode Island, Vermont (long guns only), Washington
 
 **15-round limit:**
 Colorado (with some categories at 10)
 
-State laws have moved substantially in the past several years, both in the direction of new restrictions and, through federal court rulings, in the direction of striking down existing ones. Illinois' Protect Illinois Communities Act has been the subject of extended Seventh Circuit litigation. California's magazine ban has cycled through Ninth Circuit rulings. Washington and Delaware are newer additions.
+State laws have moved substantially in the past several years, both in the direction of new restrictions and, through federal court rulings, in the direction of striking down existing ones. Illinois' Protect Illinois Communities Act has been the subject of extended Seventh Circuit litigation. California's magazine ban has cycled through Ninth Circuit rulings. Washington and Delaware are newer additions. In December 2026 the Supreme Court agreed to decide whether New Jersey's 10-round limit is constitutional; see [the Davenport case](/blog/supreme-court-magazine-ban-davenport-2027).
 
 The practical implication: always verify current law before traveling with or transporting magazines through any of these jurisdictions. This article reflects the general landscape as of 2026, but statutes and injunctions change.
 
@@ -3291,7 +3292,7 @@ A traveler who does all five will almost never be the one charged. A traveler wh
 
 ### Which states have magazine capacity limits in 2026?
 
-Twelve states plus the District of Columbia currently impose magazine capacity restrictions on ordinary rifles and handguns: California, Colorado, Connecticut, Delaware, DC, Hawaii, Illinois, Maryland (certain categories), Massachusetts, New Jersey, New York, Oregon, Vermont (long guns only), and Washington. Most set the limit at 10 rounds; Colorado uses 15 for some categories. Laws and active injunctions change — always verify the current statute before relying on this list.
+Fourteen states plus the District of Columbia currently impose magazine capacity restrictions on ordinary rifles and handguns: California, Colorado, Connecticut, Delaware, DC, Hawaii, Illinois, Maryland (certain categories), Massachusetts, New Jersey, New York, Oregon, Rhode Island ([R.I. Gen. Laws § 11-47.1-3](https://webserver.rilegislature.gov/Statutes/TITLE11/11-47.1/11-47.1-3.htm), 10 rounds, since June 20, 2022), Vermont (long guns only), and Washington. Most set the limit at 10 rounds; Colorado uses 15 for some categories. Laws and active injunctions change — always verify the current statute before relying on this list.
 
 ### Does federal safe-passage law protect me if I'm transporting standard-capacity magazines through a restrictive state?
 
@@ -6026,6 +6027,105 @@ The other 34 states, including Texas, Florida, Pennsylvania and Arizona, have no
 Write down each firearm's make, model, caliber and serial number now, and keep the list somewhere other than your gun safe. Most state reporting laws, and every police report, will ask for those details. Keep your purchase receipts with it.
 
 For your state's other ownership and storage rules, see our [state gun law guides](/states).
+
+*Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
+  },
+  {
+    slug: "supreme-court-magazine-ban-davenport-2027",
+    title: "The Supreme Court Will Hear New Jersey's Magazine Ban: What Davenport v. ANJRPC Asks",
+    excerpt: "On December 16, 2026, the Supreme Court agreed to decide whether states may ban magazines that hold more than 10 rounds. What the Court took, what it left out, where New Jersey's law stands now, and how the case fits with the AR-15 cases argued December 2.",
+    metaDescription: "Davenport v. Association of New Jersey Rifle and Pistol Clubs (No. 26-452): the Supreme Court granted review December 16, 2026, limited to New Jersey's 10-round magazine limit. What it means and what happens next.",
+    category: "Legal Update",
+    categorySlug: "legal-update",
+    publishedAt: "2026-12-21",
+    readTime: "6 min read",
+    content: `On December 16, 2026, the Supreme Court agreed to decide whether a state may ban ammunition magazines that hold more than 10 rounds. The case is *Davenport v. Association of New Jersey Rifle and Pistol Clubs, Inc.*, No. 26-452. It will be the Court's first direct ruling on magazine-capacity limits, and it comes two weeks after the Court heard argument on AR-15 bans.
+
+## What the Court agreed to decide
+
+New Jersey's petition asked two questions ([questions presented](https://www.supremecourt.gov/docket/docketfiles/html/qp/26-00452qp.pdf)):
+
+1. Whether the Second and Fourteenth Amendments prohibit restrictions on semi-automatic assault rifles.
+2. Whether the Second and Fourteenth Amendments prohibit restrictions on large capacity magazines.
+
+The Court's order reads: "Petition GRANTED limited to Question 2 presented by the petition" ([docket](https://www.supremecourt.gov/docket/docketfiles/html/public/26-452.html)). So *Davenport* is a magazine case only. The rifle question is already before the Court in the cases argued December 2; see [the Supreme Court AR-15 case](/blog/supreme-court-ar15-ban-case-2026).
+
+## The New Jersey law
+
+New Jersey first limited magazines to 15 rounds in 1990. A 2018 law lowered the limit to 10 rounds, gave owners 180 days to transfer, modify, render inoperable or surrender magazines that held more, and allowed registration of certain firearms with fixed or detachable 15-round magazines that couldn't be modified (N.J. Stat. Ann. §§ 2C:39-1(y), 2C:39-3(j), 2C:39-19 and 2C:39-20, as described in the state's petition). The law doesn't limit how many magazines or how much ammunition a person may own.
+
+## How the case got here
+
+Gun owners and the Association of New Jersey Rifle & Pistol Clubs sued the day the 2018 law was signed. They lost at the early stages, and the Supreme Court sent the case back in 2022 for reconsideration under *Bruen*. The case was then combined with challenges to New Jersey's assault-weapons law.
+
+On July 17, 2026, the full Third Circuit, ruling 10-5, held both New Jersey's magazine limit and its assault-weapons restrictions unconstitutional. According to New Jersey's petition, the majority reasoned that restrictions on a class of weapons "in common use for lawful purposes" fail *Bruen*'s historical test, and treated "dangerous and unusual" and "in common use" as mutually exclusive categories. The dissent would have upheld the laws based on historical regulation of weapons such as Bowie knives.
+
+## Is New Jersey's limit in effect now?
+
+Yes. The Third Circuit stayed its mandate while New Jersey sought Supreme Court review, and its order keeps the stay in place until the Supreme Court decides the case. As the state's petition puts it, the magazine and assault-weapons provisions "remain in effect." Don't treat the Third Circuit ruling as permission to possess magazines over 10 rounds in New Jersey.
+
+## What happens next
+
+The Court hasn't set an argument date. Briefing usually takes several months, so the case could be argued in the spring and decided by the end of June 2027, though the Court could also schedule it for the following term. The AR-15 cases are expected to be decided by the end of June 2027 as well.
+
+A decision could reach beyond New Jersey. About a dozen states and the District of Columbia limit magazine capacity; see [magazine capacity limits by state](/blog/magazine-capacity-limits-by-state-2026). How those laws fare will depend on what the Court says about "common use" and the historical test, which is also central to the AR-15 cases.
+
+## What to do now
+
+- **Follow current law where you are.** Nothing changes until the Court rules, and the ruling may not end every question.
+- **If you travel through New Jersey or another limit state,** follow the transport rules in our [magazine guide](/blog/magazine-capacity-limits-by-state-2026) and [carrying a gun in your car](/blog/carrying-a-gun-in-your-car-state-laws).
+- **Watch for the argument date** on the Supreme Court's docket.
+
+*This article reflects the Supreme Court docket and New Jersey's petition as of December 20, 2026. It is general information, not legal advice.*
+
+---
+
+*Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
+  },
+  {
+    slug: "celebratory-gunfire-new-years-laws",
+    title: "Firing a Gun Into the Air on New Year's Eve: What the Law Says",
+    excerpt: "Bullets fired into the air come down, and many states and cities treat celebratory gunfire as a crime. Arizona's Shannon's Law, Texas and Florida discharge statutes, local ordinances, and what to do instead.",
+    metaDescription: "Is celebratory gunfire illegal? Arizona's Shannon's Law (A.R.S. 13-3107, class 6 felony), Texas Penal Code 42.12, Florida 790.15, city ordinances and safe alternatives for New Year's Eve.",
+    category: "Gun Laws",
+    categorySlug: "gun-laws",
+    publishedAt: "2026-12-21",
+    readTime: "5 min read",
+    content: `Firing a gun into the air to ring in the new year is dangerous, and in many places it's a crime. A bullet fired upward has to come down somewhere, and it can come down on a roof, a car or a person a long way from where it was fired. The person who pulled the trigger usually can't see where it lands.
+
+There is no single federal law on celebratory gunfire. It's governed by state discharge statutes, general laws on reckless conduct, and city and county ordinances. Here is how a few states handle it.
+
+## Arizona: a felony inside city limits
+
+Arizona's law is known as Shannon's Law, after Shannon Smith, a 14-year-old killed by a falling bullet in her Phoenix backyard in 1999. Since 2000, Arizona has made it a felony when a person "with criminal negligence discharges a firearm within or into the limits of any municipality" ([A.R.S. § 13-3107](https://www.azleg.gov/ars/13/03107.htm)). It's a class 6 felony.
+
+The statute has exceptions, including shooting on a properly supervised range, lawful hunting, using blanks, discharges more than one mile from any occupied structure, and lawful self-defense under Arizona's justification statutes. Firing into the air to celebrate is not among them.
+
+## Texas: a misdemeanor in large cities
+
+In Texas, a person commits a Class A misdemeanor by recklessly discharging a firearm "inside the corporate limits of a municipality having a population of 100,000 or more" ([Texas Penal Code § 42.12](https://statutes.capitol.texas.gov/Docs/PE/htm/PE.42.htm#42.12)). The statute says it doesn't affect a city's power to ban discharge by ordinance, and if the conduct is also another crime, prosecutors may charge either one.
+
+## Florida: public places and residential property
+
+Florida makes it a first-degree misdemeanor to knowingly discharge a firearm in a public place or over a paved road or occupied premises, or to recklessly or negligently discharge one outdoors on residential property ([Fla. Stat. § 790.15](http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0790/Sections/0790.15.html)). The same section separately restricts recreational shooting outdoors in areas that are primarily residential.
+
+## Other states and cities
+
+Most states don't have a statute aimed at celebratory gunfire specifically. That doesn't make it legal. Depending on the facts, it can be charged as reckless endangerment, unlawful discharge, disorderly conduct or a weapons offense, and if a falling bullet injures or kills someone, as assault or homicide. Many cities and counties also ban discharging a firearm within their limits except at ranges and in self-defense. Check your state's statutes and your city or county code before assuming anything is allowed.
+
+## Your permit and your rights
+
+A conviction can cost more than a fine. A felony conviction, such as under Arizona's law, generally makes it a federal crime to possess firearms or ammunition afterward (18 U.S.C. § 922(g)(1)). Check what a conviction would mean for your state carry permit as well.
+
+## Celebrate safely
+
+- **Leave the guns locked up.** If guests are drinking, keep firearms secured and out of reach; see our [storage laws guide](/blog/firearm-storage-laws-state-2026) and [safety guide](/safety).
+- **Use a range.** If you want to shoot over the holiday, go to a range during its open hours.
+- **Report it.** If you hear gunfire near midnight, call your local non-emergency number, or 911 if someone may be hurt.
+
+*This article reflects the statutes cited as of December 20, 2026. Laws vary by state, county and city. It is general information, not legal advice.*
+
+---
 
 *Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
   },
