@@ -119,7 +119,7 @@ for the Deployment Gotchas entry below.
 - All outbound links open in new tabs with rel="noopener noreferrer"
 - No advocacy language — present law as it is
 - Firearms-appropriate disclaimer on every page (include dealers, ranges, and instructors)
-- Colorado law, Durango/La Plata County venue, binding arbitration in TOS
+- Florida law, Volusia County venue, binding arbitration + class action waiver in TOS (matches the live terms page; updated 2026-12-20)
 
 ## Current State
 - [x] Project scaffolded with Broadsheet theme
