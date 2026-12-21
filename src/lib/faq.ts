@@ -577,7 +577,7 @@ export const faqData: FaqEntry[] = [
     category: "Gun Laws",
     relatedLinks: [
       { label: "Stand Your Ground vs Duty to Retreat", href: "/blog/stand-your-ground-vs-duty-to-retreat" },
-      { label: "Castle Doctrine and Stand Your Ground: Full Guide", href: "/blog/castle-doctrine-stand-your-ground" },
+      { label: "Castle Doctrine: Full Guide", href: "/blog/castle-doctrine-stand-your-ground" },
     ],
   },
   {
@@ -588,7 +588,7 @@ export const faqData: FaqEntry[] = [
     category: "Gun Laws",
     relatedLinks: [
       { label: "Stand Your Ground vs Duty to Retreat", href: "/blog/stand-your-ground-vs-duty-to-retreat" },
-      { label: "Castle Doctrine and Stand Your Ground: Full Guide", href: "/blog/castle-doctrine-stand-your-ground" },
+      { label: "Castle Doctrine: Full Guide", href: "/blog/castle-doctrine-stand-your-ground" },
       { label: "State-by-State Gun Laws", href: "/laws" },
     ],
   },
@@ -643,7 +643,7 @@ export const faqData: FaqEntry[] = [
     category: "Gun Laws",
     relatedLinks: [
       { label: "Stand Your Ground vs Duty to Retreat", href: "/blog/stand-your-ground-vs-duty-to-retreat" },
-      { label: "Castle Doctrine and Stand Your Ground: Full Guide", href: "/blog/castle-doctrine-stand-your-ground" },
+      { label: "Castle Doctrine: Full Guide", href: "/blog/castle-doctrine-stand-your-ground" },
     ],
   },
 
@@ -755,7 +755,7 @@ export const faqData: FaqEntry[] = [
     keywords: ["castle doctrine", "stand your ground", "duty to retreat", "home defense", "self-defense law"],
     category: "Gun Laws",
     relatedLinks: [
-      { label: "Castle Doctrine and Stand Your Ground: Full Guide", href: "/blog/castle-doctrine-stand-your-ground" },
+      { label: "Castle Doctrine: Full Guide", href: "/blog/castle-doctrine-stand-your-ground" },
       { label: "State Gun Law Guides", href: "/states" },
     ],
   },
@@ -767,7 +767,7 @@ export const faqData: FaqEntry[] = [
     keywords: ["stand your ground", "deadly force", "misconception", "self-defense", "reasonable belief"],
     category: "Gun Laws",
     relatedLinks: [
-      { label: "Castle Doctrine and Stand Your Ground: Full Guide", href: "/blog/castle-doctrine-stand-your-ground" },
+      { label: "Castle Doctrine: Full Guide", href: "/blog/castle-doctrine-stand-your-ground" },
       { label: "What Does the Law Require Before Using Deadly Force?", href: "/resources/faq#deadly-force-requirements" },
     ],
   },
@@ -779,7 +779,7 @@ export const faqData: FaqEntry[] = [
     keywords: ["self-defense", "state law", "variation", "duty to retreat", "castle doctrine", "stand your ground"],
     category: "Gun Laws",
     relatedLinks: [
-      { label: "Castle Doctrine and Stand Your Ground: Full Guide", href: "/blog/castle-doctrine-stand-your-ground" },
+      { label: "Castle Doctrine: Full Guide", href: "/blog/castle-doctrine-stand-your-ground" },
       { label: "State Gun Law Guides", href: "/states" },
     ],
   },
@@ -793,7 +793,7 @@ export const faqData: FaqEntry[] = [
     keywords: ["initial aggressor", "self-defense", "stand your ground", "castle doctrine", "start fight"],
     category: "Gun Laws",
     relatedLinks: [
-      { label: "Castle Doctrine and Stand Your Ground: Full Guide", href: "/blog/castle-doctrine-stand-your-ground" },
+      { label: "Castle Doctrine: Full Guide", href: "/blog/castle-doctrine-stand-your-ground" },
     ],
   },
   // ── Self-Defense Insurance ──────────────────────────────────

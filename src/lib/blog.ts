@@ -171,6 +171,8 @@ Check the rules for every state on your route, not just your destination.
 
 ## Non-Resident Permit Issues
 
+For the jurisdictions that recognize no out-of-state permits and the partial-recognition traps in others, see [States That Don't Honor Concealed Carry Permits](/blog/states-that-dont-honor-concealed-carry-permits).
+
 Some states issue non-resident permits that may be honored by states that do not recognize your home-state permit. Utah, Florida, and Arizona are among the states that issue non-resident permits, and those permits have reciprocity agreements with a broader range of states than some home-state permits carry.
 
 However, non-resident permits are not a universal solution. Some states honor only resident permits from the issuing state, not non-resident versions. Verify whether a non-resident permit from a secondary state is recognized before relying on it.
@@ -326,85 +328,65 @@ Understand which type of course you are seeking before you search for an instruc
   },
   {
     slug: "castle-doctrine-stand-your-ground",
-    title: "Castle Doctrine and Stand Your Ground: What They Mean and How They Differ",
-    excerpt: "Castle doctrine removes your duty to retreat in your home. Stand your ground goes further. Both still require a reasonable belief of imminent death or serious bodily harm.",
-    metaDescription: "Castle doctrine vs stand your ground: legal definitions, how they differ, which states have each, what neither doctrine allows, and why self-defense law varies so much by state.",
+    title: "Castle Doctrine: What It Covers at Home, in Your Car and at Work, and What It Doesn't",
+    excerpt: "Castle doctrine removes the duty to retreat in your home, and many states add a presumption of reasonable fear when someone breaks in. Here is where it applies, who it does not cover, and what it does not allow.",
+    metaDescription: "Castle doctrine explained: no duty to retreat at home, statutory presumptions in Florida, Texas and Ohio, vehicle and workplace coverage, exceptions, and how it differs from stand your ground.",
     category: "Gun Laws",
     categorySlug: "gun-laws",
     publishedAt: "2026-08-09",
+    dateModified: "2026-12-20",
     readTime: "7 min read",
-    content: `Castle doctrine and stand your ground are two of the most frequently misunderstood concepts in self-defense law. They are not the same thing, they do not apply in the same places, and neither of them eliminates the core legal requirements for justified use of force. Understanding the distinction matters both for legal compliance and for realistic expectations about how these laws function.
+    content: `*This article reflects the statutes cited as of December 20, 2026. Self-defense law is set state by state and changes through legislation and court decisions. This is general information, not legal advice.*
 
-## What Castle Doctrine Is
+Castle doctrine is the self-defense rule for your home. In its simplest form, it says you do not have to retreat from an attacker in your own dwelling before defending yourself. Many states go further and write a presumption into the statute: if someone unlawfully and forcibly breaks into your home (and in some states your occupied vehicle or workplace), the law presumes you reasonably feared death or serious harm.
 
-Castle doctrine is a legal principle that removes the duty to retreat before using force in self-defense when you are in your home (and in many states, your vehicle and workplace). The name derives from the historic common-law concept that a person's home is their castle — a place where they have a right to defend themselves without first attempting to flee.
+It is a narrower and older rule than stand your ground. Stand your ground removes the duty to retreat anywhere you have a right to be, and we cover it separately in [Stand Your Ground vs Duty to Retreat](/blog/stand-your-ground-vs-duty-to-retreat). This article is about what castle doctrine covers, where it applies, and where it stops.
 
-Nearly every U.S. state recognizes some form of castle doctrine. The specifics vary, but the general principle is consistent: if you are in your home and someone unlawfully enters to commit a crime, you do not have a legal obligation to retreat before using force in self-defense.
+## The two parts of castle doctrine
 
-Under castle doctrine, a person using force in their home still must meet several requirements:
+**No duty to retreat at home.** Even states that otherwise require retreat in public generally drop that requirement inside your dwelling. New York is a duty-to-retreat state: under [N.Y. Penal Law § 35.15(2)(a)](https://www.nysenate.gov/legislation/laws/PEN/35.15), a person may not use deadly force if he or she knows the danger can be avoided with complete personal safety by retreating. The same subsection makes an exception for a person in his or her dwelling who is not the initial aggressor.
 
-- **Imminent threat:** The threat must be happening or about to happen — not a past event or a speculative future threat
-- **Reasonable belief:** A reasonable person in the same situation would believe that force was necessary to prevent death or serious bodily injury
-- **Proportionality:** Deadly force is generally justified only when the threat involves potential death or serious bodily harm
-- **Lawful presence:** You must be lawfully present in the location where you invoke the doctrine
-- **Not the initial aggressor:** In most states, you cannot claim castle doctrine if you were the one who initiated the conflict
+**A presumption of reasonable fear.** Many states add a statutory presumption that shifts the usual question of whether your fear was reasonable. Three examples show how the wording varies:
 
-Some states extend castle doctrine to vehicles and workplaces. Others limit it strictly to the residence. The definition of "home" can also include a hotel room, a rented space, or a tent in some jurisdictions.
+- **Florida.** Under [Fla. Stat. § 776.013](http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0776/Sections/0776.013.html), a person is presumed to have held a reasonable fear of imminent death or great bodily harm when using defensive force against someone who was unlawfully and forcefully entering, or had entered, a dwelling, residence or occupied vehicle, if the defender knew or had reason to believe that an unlawful and forcible entry was occurring or had occurred.
+- **Texas.** Under [Tex. Penal Code § 9.32(b)](https://statutes.capitol.texas.gov/Docs/PE/htm/PE.9.htm#9.32), a belief that deadly force was immediately necessary is presumed reasonable if the actor knew or had reason to believe the other person was unlawfully and with force entering the actor's occupied habitation, vehicle, or place of business or employment, the actor did not provoke the person, and the actor was not otherwise engaged in criminal activity (other than a Class C traffic misdemeanor).
+- **Ohio.** Under [Ohio Rev. Code § 2901.05(B)(2)](https://codes.ohio.gov/ohio-revised-code/section-2901.05), a person is presumed to have acted in self-defense when using deadly force against someone unlawfully entering, or who has unlawfully entered, the residence or vehicle the defender occupies. The statute says the presumption is rebuttable by a preponderance of the evidence.
 
-## What Stand Your Ground Adds
+A presumption is not the same as automatic immunity. It changes the starting point of the analysis; the facts can still overcome it.
 
-Stand your ground laws extend the no-duty-to-retreat principle beyond the home. In states with stand your ground laws, a person who is lawfully present in any location has no duty to retreat before using force in self-defense — not just in the home, but in a parking lot, on a sidewalk, in a public park, or anywhere else they have a legal right to be.
+## Where it applies: home, vehicle, workplace
 
-Approximately 38 states have some form of stand your ground law, either through explicit statute or through court precedent. The details vary considerably.
+The dwelling is the core of castle doctrine everywhere. Beyond that, states differ:
 
-Stand your ground does not change the underlying requirements for justified use of force. You still need:
+- **Vehicles.** Florida's presumption covers an occupied vehicle, Texas covers the actor's occupied vehicle, and Ohio covers the vehicle the defender occupies. Other states limit castle doctrine to the home.
+- **Workplace.** Texas includes the actor's place of business or employment. Florida and Ohio do not list it in the presumption statutes cited above.
+- **Yard, porch and driveway.** Whether the area around the house (curtilage) counts as part of the dwelling depends on the state's statutory definitions and court decisions. Do not assume your front yard is treated like your living room.
 
-- An imminent threat
-- A reasonable belief that force was necessary
-- Proportionality (deadly force only when facing potential death or serious bodily harm)
-- Lawful presence in the location
-- Not being the initial aggressor
+## Who it does not cover
 
-What stand your ground removes is only the procedural requirement to attempt escape first. It does not authorize offensive violence, preemptive strikes, or the use of force in response to verbal threats or minor physical altercations that do not rise to the level of serious bodily harm.
+The presumptions come with exceptions, and they are where many real cases turn:
 
-## How They Differ
+- **People who have a right to be there.** Florida's presumption does not apply if the person against whom force is used has the right to be in, or is a lawful resident of, the dwelling or vehicle (such as an owner, lessee or titleholder), unless there is a domestic violence injunction or a written no-contact order against that person. Ohio's presumption likewise does not apply if that person has a right to be in, or is a lawful resident of, the residence or vehicle.
+- **Taking back your own child.** Florida's presumption does not apply when the person being removed is a child or grandchild of, or in the lawful custody of, the person against whom force is used.
+- **Defenders engaged in crime.** Florida excludes a defender engaged in criminal activity or using the dwelling or vehicle to further it; Texas requires that the actor was not otherwise engaged in criminal activity; Ohio excludes a defender who is unlawfully in the residence or vehicle.
+- **Law enforcement.** Florida's presumption does not apply against an officer entering in the performance of official duties who identified himself or herself, or whom the defender knew or reasonably should have known was an officer.
+- **Provocation.** Texas requires that the actor did not provoke the person; New York's dwelling exception applies only if the defender is not the initial aggressor.
 
-The practical difference is geography:
+## What castle doctrine does not do
 
-- Home: no duty to retreat under either doctrine.
-- Vehicle (varies by state): castle doctrine often covers it; stand your ground covers it.
-- Workplace (varies by state): castle doctrine sometimes covers it; stand your ground covers it.
-- Public spaces: under castle doctrine a duty to retreat may still apply; under stand your ground there is no duty to retreat.
+Castle doctrine does not turn every intruder into a lawful target. The general requirements for justified deadly force still frame the case: a reasonable belief that force was immediately necessary to prevent death or serious bodily harm (or, in some statutes, a listed violent felony). Someone who is on your property but poses no threat is not covered by these presumptions, and the presumptions themselves depend on an unlawful and forcible entry, not mere presence.
 
-In a state with castle doctrine but without stand your ground, a person involved in a confrontation in a public place may still have a legal duty to attempt retreat before using deadly force, if retreat can be accomplished safely.
+It also does not travel. The law of the place where force is used controls, so a visitor relies on that state's version, not their home state's.
 
-In a state with stand your ground, that duty to retreat does not apply regardless of location.
+## How it relates to stand your ground
 
-## Which States Have Stand Your Ground Laws
+Castle doctrine and stand your ground answer the same narrow question (do you have to retreat first?) in different places. Castle doctrine answers it for the home and, in some states, the vehicle or workplace, and many states add a presumption about reasonable fear. Stand your ground answers it for anywhere you have a legal right to be. A state can have castle doctrine without stand your ground; New York is an example. For how states divide on retreat in public places, see [Stand Your Ground vs Duty to Retreat](/blog/stand-your-ground-vs-duty-to-retreat).
 
-Approximately 38 states have some form of stand your ground protection, through statute or case law. This group includes Alabama, Alaska, Arizona, Florida, Georgia, Idaho, Indiana, Iowa, Kansas, Kentucky, Louisiana, Michigan, Mississippi, Missouri, Montana, Nevada, New Hampshire, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Utah, West Virginia, and Wyoming, among others.
+## Before you rely on it
 
-States without stand your ground laws — often called "duty to retreat" states — include New York, Massachusetts, New Jersey, Connecticut, Delaware, Maryland, Rhode Island, and Washington, D.C. In these jurisdictions, a person in a public space may be required to demonstrate that retreat was not possible or safe before deadly force can be legally justified.
+Read your own state's statute, including its definitions of "dwelling," "residence" and "vehicle" and its list of exceptions. Our [state gun law guides](/states) link to each state's code. If you keep a firearm for home defense, a consultation with a lawyer who practices in your state is worth more than any summary, including this one.
 
-State laws in this area continue to evolve through legislation and court interpretation. Verify the current status in any state you travel through.
-
-## Common Misconceptions
-
-**"Stand your ground means you can shoot anyone who threatens you."** This is incorrect. Stand your ground does not eliminate the imminence, reasonableness, and proportionality requirements. A verbal argument, minor physical altercation, or threat that does not rise to the level of imminent serious bodily harm does not justify deadly force under stand your ground.
-
-**"If I'm in my house, I can use any force I want."** Castle doctrine protects the use of force that would otherwise be justified — it removes the duty to retreat, but the underlying requirements for justified force still apply. Shooting a trespasser who poses no immediate threat of death or serious bodily harm is not protected by castle doctrine.
-
-**"Being the victim means I can always claim self-defense."** Initial aggressors — people who start a fight, then escalate — have limited or no access to self-defense claims in most states. The concept of "reclaiming" the right to self-defense after being the initial aggressor involves complex legal analysis.
-
-**"Stand your ground is automatic immunity."** In states where stand your ground provides immunity from prosecution or civil suit, the immunity must be claimed and evaluated by a court. It is not automatically applied. Some states hold pretrial immunity hearings; in others, stand your ground is an affirmative defense presented at trial.
-
-## Why Duty to Retreat Still Matters When You Travel
-
-If you carry concealed and travel across state lines, you move between different legal frameworks. A state with a robust stand your ground law may share a border with a duty-to-retreat state. Understanding which framework applies where you are is part of responsible carry.
-
-In a duty-to-retreat state, prosecutors may argue that a concealed carrier who could have retreated safely had an obligation to do so before using force. Whether that argument succeeds depends on the specific facts, but the legal exposure is real.
-
-This is one more reason to research the laws of every state you enter when carrying, not just your home state.`,
+*Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
   },
   {
     slug: "buying-gun-at-gun-show",
@@ -1626,6 +1608,8 @@ Most reciprocity maps show you where your permit *is* honored. That's the easy h
 
 This is a plain-language overview of where permit holders run into the worst trouble as of 2026. It is general information, not legal advice. If you travel armed, read the destination state's actual statute before you pack your gun in a suitcase.
 
+For how reciprocity and recognition work in general, including federal transport rules, see our [concealed carry reciprocity guide](/blog/concealed-carry-reciprocity-states).
+
 ## The states that recognize no out-of-state permits
 
 Seven states and the District of Columbia do not honor any out-of-state concealed carry permit. If you carry a firearm concealed in these jurisdictions on a permit issued elsewhere, you are carrying without a license under their law — full stop.
@@ -1928,7 +1912,7 @@ In duty-to-retreat states, a person facing an imminent threat must attempt to re
 
 The key qualifier is "if it can be accomplished safely." Duty to retreat does not require a defender to flee in a way that increases their danger — turning your back on an armed attacker, for example, is not a required retreat. The duty applies only when retreat is actually a safer option than confrontation.
 
-The Castle Doctrine is a near-universal exception. In nearly every duty-to-retreat state, a person inside their own home (and often their own vehicle, place of business, or curtilage) has no duty to retreat from an unlawful intruder. The legal premise is that one's home is the place of last refuge — there is no further place to retreat to. The Castle Doctrine is conceptually distinct from stand-your-ground; it predates SYG by centuries and exists even in states that otherwise impose a duty to retreat in public.
+The Castle Doctrine is a near-universal exception. In nearly every duty-to-retreat state, a person inside their own home (and often their own vehicle, place of business, or curtilage) has no duty to retreat from an unlawful intruder. The legal premise is that one's home is the place of last refuge — there is no further place to retreat to. The Castle Doctrine is conceptually distinct from stand-your-ground; it predates SYG by centuries and exists even in states that otherwise impose a duty to retreat in public. Our [castle doctrine guide](/blog/castle-doctrine-stand-your-ground) covers where it applies, the statutory presumptions some states add, and who it does not cover.
 
 ## Stand your ground
 
@@ -1947,7 +1931,7 @@ The breakdown shifts as legislatures change rules and courts issue rulings. Roug
 - **Duty to retreat:** A smaller group of states retains a duty to retreat in public, generally with a Castle Doctrine exception for the home. New York, Massachusetts, and Connecticut are commonly cited examples.
 - **Mixed or unclear:** A few states have rules that are difficult to characterize cleanly — duty to retreat with broad exceptions, or SYG with narrow exceptions.
 
-FirearmSelect's [state-by-state law pages](/laws) identify the rule for each state and link to the relevant statute. Because legal rules change and case law shifts, the official source — your state's penal code and your state's appellate decisions — is what controls.
+FirearmSelect's [state-by-state law pages](/states) identify the rule for each state and link to the relevant statute. Because legal rules change and case law shifts, the official source — your state's penal code and your state's appellate decisions — is what controls.
 
 ## The analysis courts actually run
 
@@ -2917,9 +2901,9 @@ The 2026 National Firearms Survey confirms that gun ownership in the United Stat
     category: "State Laws",
     categorySlug: "state-laws",
     publishedAt: "2026-09-08",
-    dateModified: "2026-11-22",
+    dateModified: "2026-12-20",
     readTime: "4 min read",
-    content: `*As of October 2026: the sales and magazine restrictions described below are blocked by a statewide state-court injunction and are not currently being enforced. The status can change; check the current court record before relying on it. This is general information, not legal advice.*
+    content: `*As of December 20, 2026: the sales and magazine restrictions described below are blocked by a statewide state-court injunction and are not currently being enforced. The status can change; check the current court record before relying on it. This is general information, not legal advice.*
 
 Virginia's ban on the sale of specified semi-automatic firearms (in the same legislation as a limit on magazines holding more than 15 rounds) was scheduled to take effect on July 1, 2026, making the Commonwealth one of a small number of states to enact such restrictions. The law prohibits the sale, transfer, and manufacture of certain semi-automatic firearms within Virginia — but not possession. Virginians who already own affected firearms may keep them.
 
@@ -2965,7 +2949,7 @@ If you're an FFL in Virginia, the legal picture requires careful attention. The 
 
 ## The bottom line
 
-Virginia's semi-auto sales ban is enacted law, but as of October 2026 a statewide injunction blocks its enforcement and the related carry provision does not take effect until July 1, 2027. The law's scope is specific rather than categorical. Understanding the exact boundaries of what's covered and monitoring the court record, including the U.S. Supreme Court's pending AR-15 case, are the practical steps for Virginia gun owners and dealers.`,
+Virginia's semi-auto sales ban is enacted law, but as of December 20, 2026 a statewide injunction blocks its enforcement (the separate Lancaster County injunction in *Crump v. Katz* is reported to run through December 31, 2026; the Washington County injunction in *Santolla v. Katz* remains in place) and the related carry provision does not take effect until July 1, 2027. The law's scope is specific rather than categorical. Understanding the exact boundaries of what's covered and monitoring the court record, including the U.S. Supreme Court's pending AR-15 case, are the practical steps for Virginia gun owners and dealers.`,
   },
 
   {
