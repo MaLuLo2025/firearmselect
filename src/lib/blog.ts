@@ -5525,8 +5525,9 @@ Before you buy, sell, build or travel with a firearm in January, check your stat
     category: "Legal Update",
     categorySlug: "legal-update",
     publishedAt: "2026-11-23",
+    dateModified: "2026-12-20",
     readTime: "7 min read",
-    content: `*This article reflects the court record and federal law as of November 22, 2026. The case may still be reviewed, and who the ruling protects is unsettled. Check the current docket and talk to your dealer before you rely on anything here. This is general information, not legal advice.*
+    content: `*This article reflects the court record and federal law as of December 20, 2026. The case may still be reviewed, and who the ruling protects is unsettled. Check the current docket and talk to your dealer before you rely on anything here. This is general information, not legal advice.*
 
 For decades, buying a handgun from a dealer in another state has meant an extra step: the dealer ships the gun to a licensed dealer in your home state, and you pick it up there. On September 18, 2026, a divided panel of the U.S. Court of Appeals for the Fifth Circuit held that the federal laws behind that rule violate the Second Amendment.
 
@@ -5556,7 +5557,7 @@ The four plaintiffs are a Texas licensed manufacturer and dealer (Elite Precisio
 
 **Whether the ruling is in effect.** A court of appeals decision takes effect when the court issues its mandate. The [court's docket entry for the opinion](https://www.courtlistener.com/docket/71826576/elite-precision-v-atf/) lists November 9, 2026 as the mandate issue date. The public mirror of the docket we checked on November 22 showed no filings after the September 18 judgment, so we could not confirm whether the mandate issued on that date or whether the government asked for rehearing.
 
-**Whether the Supreme Court will take it up.** The ruling conflicts with the Second Circuit, which upheld the same restrictions in *United States v. Vereen*. A split between federal appeals courts is one of the main reasons the Supreme Court agrees to hear a case. The government's deadline to ask the Supreme Court for review is generally 90 days after the judgment (December 17, 2026), or later if rehearing was sought or the deadline is extended.
+**Whether the Supreme Court will take it up.** The ruling conflicts with the Second Circuit, which upheld the same restrictions in *United States v. Vereen*. A split between federal appeals courts is one of the main reasons the Supreme Court agrees to hear a case. The government's original deadline to ask the Supreme Court for review was December 17, 2026. On December 2, 2026 the Solicitor General asked for more time, saying the government needed it to decide whether to seek review at all, and on December 4 Justice Alito extended the deadline to January 16, 2027 ([Supreme Court docket No. 26A789](https://www.supremecourt.gov/docket/docketfiles/html/public/26A789.html)). As of December 20, 2026 no petition had been filed.
 
 ## If you buy handguns
 
