@@ -961,8 +961,8 @@ export const stateLawDetails: StateLawDetail[] = [
   },
   {
     stateSlug: "oregon",
-    effectiveDate: "Various; Measure 114 (2022) subject to ongoing litigation",
-    effectiveLaw: "ORS Chapter 166; Ballot Measure 114 (2022, pending litigation)",
+    effectiveDate: "Various; Measure 114 (2022) provisions apply from January 1, 2028",
+    effectiveLaw: "ORS Chapter 166; Ballot Measure 114 (2022, operative January 1, 2028 under HB 4145)",
     sections: [
       {
         heading: "Concealed Carry",
@@ -975,7 +975,7 @@ export const stateLawDetails: StateLawDetail[] = [
       },
       {
         heading: "Ballot Measure 114 (2022)",
-        content: "Oregon voters approved Measure 114 in November 2022, which would require a permit to purchase any firearm (including training and background check), ban magazines holding more than 10 rounds, and impose additional requirements. As of early 2025, the measure's implementation has been blocked by state court litigation. The Oregon Supreme Court heard arguments in 2024. Check current status before relying on these provisions.",
+        content: "Oregon voters approved Measure 114 in November 2022. It requires a permit to purchase any firearm (with a background check) and bans magazines holding more than 10 rounds. It has never taken effect: state-court litigation blocked it, and HB 4145 (Oregon Laws 2026, chapter 120) makes its permit and magazine provisions apply only to transfers and conduct on or after January 1, 2028. On December 3, 2026 the Oregon Supreme Court upheld most of the measure under the Oregon Constitution, including the permit requirement and the magazine limit (narrowed so it does not reach smaller magazines merely because they could be modified to hold more), but struck the in-person training and proficiency requirement. A federal challenge is on hold at the Ninth Circuit. Check current status before relying on these provisions.",
       },
       {
         heading: "Who Cannot Carry",
@@ -987,7 +987,7 @@ export const stateLawDetails: StateLawDetail[] = [
       },
       {
         heading: "Purchase Requirements",
-        content: "All firearms sales require a background check (Oregon enacted universal background checks in 2015 under SB 941). There is no waiting period under current law (Measure 114's permit-to-purchase system remains enjoined). There is no state firearms registry. Measure 114's magazine ban and permit-to-purchase are pending litigation.",
+        content: "All firearms sales require a background check (Oregon enacted universal background checks in 2015 under SB 941). There is no state firearms registry. Measure 114's permit-to-purchase system and magazine ban are not in effect before January 1, 2028 (see above).",
       },
     ],
     citations: "ORS Chapter 166 (offenses against public order — weapons); SB 941 (2015, universal background checks); Ballot Measure 114 (2022, pending litigation).",

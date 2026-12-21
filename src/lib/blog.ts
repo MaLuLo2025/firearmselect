@@ -3189,7 +3189,7 @@ Document the condition immediately — photographs, the original work order, any
   {
     slug: "magazine-capacity-limits-by-state-2026",
     title: "Magazine Capacity Limits by State: A 2026 Guide for Travelers, Movers, and Owners",
-    excerpt: "Fourteen states plus DC restrict magazine capacity — and federal safe-passage law protects less than most travelers think. A state-by-state 2026 breakdown of restrictions, grandfathering rules, and the transport traps that turn legal magazines into felony contraband at the state line.",
+    excerpt: "Thirteen states plus DC restrict magazine capacity — and federal safe-passage law protects less than most travelers think. A state-by-state 2026 breakdown of restrictions, grandfathering rules, and the transport traps that turn legal magazines into felony contraband at the state line.",
     metaDescription: "2026 state-by-state guide to magazine capacity restrictions: which 12 states plus DC restrict them, why federal safe-passage law only partially protects travelers, and what to do before you move.",
     category: "State Laws",
     categorySlug: "state-laws",
@@ -3202,10 +3202,10 @@ The stakes are real: possessing a standard-capacity magazine in the wrong state 
 
 ## The states with magazine capacity restrictions
 
-As of 2026, fourteen states plus the District of Columbia impose some form of magazine capacity limit on ordinary rifles and handguns:
+As of December 2026, thirteen states plus the District of Columbia impose some form of magazine capacity limit on ordinary rifles and handguns:
 
 **10-round limit:**
-California, Connecticut, Delaware, District of Columbia, Hawaii, Illinois, Maryland (some categories), Massachusetts, New Jersey, New York, Oregon, Rhode Island, Vermont (long guns only), Washington
+California, Connecticut, Delaware, District of Columbia, Hawaii, Illinois, Maryland (some categories), Massachusetts, New Jersey, New York, Rhode Island, Vermont (long guns only), Washington
 
 **15-round limit:**
 Colorado (with some categories at 10)
@@ -3292,7 +3292,7 @@ A traveler who does all five will almost never be the one charged. A traveler wh
 
 ### Which states have magazine capacity limits in 2026?
 
-Fourteen states plus the District of Columbia currently impose magazine capacity restrictions on ordinary rifles and handguns: California, Colorado, Connecticut, Delaware, DC, Hawaii, Illinois, Maryland (certain categories), Massachusetts, New Jersey, New York, Oregon, Rhode Island ([R.I. Gen. Laws § 11-47.1-3](https://webserver.rilegislature.gov/Statutes/TITLE11/11-47.1/11-47.1-3.htm), 10 rounds, since June 20, 2022), Vermont (long guns only), and Washington. Most set the limit at 10 rounds; Colorado uses 15 for some categories. Virginia enacted a ban on the sale, purchase and transfer of magazines holding more than 15 rounds in 2026 (SB 749/HB 217), but state-court preliminary injunctions have blocked its enforcement statewide since July 21, 2026, so it is not counted above; see [Virginia's semi-auto sales ban](/blog/virginia-ar15-sales-ban-2026). Laws and active injunctions change — always verify the current statute before relying on this list.
+Thirteen states plus the District of Columbia currently impose magazine capacity restrictions on ordinary rifles and handguns: California, Colorado, Connecticut, Delaware, DC, Hawaii, Illinois, Maryland (certain categories), Massachusetts, New Jersey, New York, Rhode Island ([R.I. Gen. Laws § 11-47.1-3](https://webserver.rilegislature.gov/Statutes/TITLE11/11-47.1/11-47.1-3.htm), 10 rounds, since June 20, 2022), Vermont (long guns only), and Washington. Most set the limit at 10 rounds; Colorado uses 15 for some categories. Virginia enacted a ban on the sale, purchase and transfer of magazines holding more than 15 rounds in 2026 (SB 749/HB 217), but state-court preliminary injunctions have blocked its enforcement statewide since July 21, 2026, so it is not counted above; see [Virginia's semi-auto sales ban](/blog/virginia-ar15-sales-ban-2026). Oregon voters approved a 10-round limit in Measure 114 (2022), but it has never taken effect: court challenges blocked it, and in 2026 the legislature made the measure's magazine and permit provisions apply only on or after January 1, 2028 (HB 4145, Oregon Laws 2026, chapter 120). On December 3, 2026 the Oregon Supreme Court upheld most of Measure 114 under the state constitution, including the magazine limit, so Oregon is not counted above until the limit takes effect. Laws and active injunctions change — always verify the current statute before relying on this list.
 
 ### Does federal safe-passage law protect me if I'm transporting standard-capacity magazines through a restrictive state?
 
