@@ -6114,6 +6114,105 @@ A conviction can cost more than a fine. A felony conviction, such as under Arizo
 
 *Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
   },
+  {
+    slug: "virginia-concealed-carry-reciprocity-2027",
+    title: "Virginia Ended Its Carry Reciprocity Agreements. What Changes for Visitors and Virginia Permit Holders",
+    excerpt: "Virginia revoked all 14 of its written concealed carry reciprocity agreements in December 2026. Visitors see no change until July 1, 2027, but Virginia permit holders may lose recognition in some states sooner.",
+    metaDescription: "Virginia ended its 14 concealed carry reciprocity agreements in December 2026. What changes for out-of-state permit holders before and after July 1, 2027, and for Virginia permit holders traveling elsewhere.",
+    category: "Concealed Carry",
+    categorySlug: "concealed-carry",
+    publishedAt: "2026-12-28",
+    readTime: "6 min read",
+    content: `*This article reflects Virginia law and Virginia State Police guidance as of December 27, 2026. Recognition between states changes often. Check the current rules of every state you will carry in before you travel. This is general information, not legal advice.*
+
+Virginia ended all of its written concealed carry reciprocity agreements in early December 2026. The change affects two groups differently. Visitors carrying in Virginia on another state's permit see no change until July 1, 2027. Virginia permit holders who carry in other states may be affected sooner, because some of those states honored Virginia permits only because a written agreement existed.
+
+## What happened
+
+A 2026 law (SB 115, Chapter 879 of the 2026 Acts of Assembly) told the Virginia Attorney General's office to review every written reciprocity agreement and revoke, by December 1, 2026, any agreement with a state whose permit laws are not "substantially similar" to Virginia's. According to the [Virginia State Police reciprocity page](https://vsp.virginia.gov/services/firearms/reciprocity-and-recognition/), Virginia had agreements with 14 states: Alaska, Florida, Idaho, Kentucky, Mississippi, New Mexico, North Carolina, Ohio, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas and West Virginia. The Attorney General's office determined that none of them is substantially similar, and the agreements are no longer in force.
+
+## If you carry in Virginia on another state's permit
+
+Nothing changes before July 1, 2027. Under the current version of [Va. Code § 18.2-308.014](https://law.lis.virginia.gov/vacode/title18.2/chapter7/section18.2-308.014/), Virginia recognizes a valid concealed handgun permit from any state, as long as the holder:
+
+- is at least 21 years old,
+- carries a valid government-issued photo ID (issued by any state, the U.S. Department of Defense or the U.S. Department of State),
+- shows the permit and the ID when a law enforcement officer asks, and
+- has never had a Virginia concealed handgun permit revoked.
+
+On July 1, 2027, the amended statute takes over. From then on, Virginia will recognize another state's permit only if the holder is at least 21, the issuing state provides round-the-clock instant verification of its permits, and that state's requirements are substantially similar to Virginia's. The Attorney General's office must decide which states qualify before July 1, 2027, and the State Police will publish the list. As of December 27, 2026, no list had been published, so which permits Virginia will honor after that date is not yet known.
+
+**Virginia residents** face one more change on July 1, 2027: a Virginia resident who does not hold a Virginia concealed handgun permit will no longer be able to carry concealed in Virginia on a permit issued by another state.
+
+## If you hold a Virginia permit and carry in other states
+
+This is where the change can bite first. Recognition works state by state. Many states honor Virginia permits under their own statutes, with no agreement needed, and Virginia's decision does not change those states' laws. Other states honor an out-of-state permit only when a written reciprocity agreement is in place. For Virginia permit holders, losing the agreement can mean losing recognition in those states.
+
+Pennsylvania is the example most often cited. Pennsylvania and Virginia renewed a written agreement in June 2025. Pennsylvania's Attorney General has identified December 31, 2026 and July 1, 2027 as the dates that matter for recognition between the two states. If you carry in Pennsylvania on a Virginia permit, check the Pennsylvania Attorney General's reciprocity page before you travel; do not assume your permit is still honored.
+
+For the other 13 states, check each one's attorney general or state police page. The Virginia State Police recommend contacting the state you will travel through, or checking its website, before you go.
+
+## What has not changed
+
+- **Permitless carry states.** In a state that allows permitless carry for visitors, an eligible adult may not need any permit. See our guide to [constitutional carry for non-residents](/blog/constitutional-carry-states-for-non-residents-2026).
+- **Federal transport.** The federal safe-passage rule for transporting a firearm unloaded and locked through a state is a separate law, explained in our [reciprocity guide](/blog/concealed-carry-reciprocity-states).
+- **Non-resident permits.** Some travelers hold a non-resident permit from another state for wider recognition. Whether Virginia will honor a given non-resident permit after July 1, 2027 depends on the Attorney General's list.
+
+## Before you travel
+
+1. Confirm whether your destination honors your permit under its own law or only by agreement.
+2. If it is agreement-based and the state was one of the 14, check its current guidance.
+3. Recheck Virginia's list before July 1, 2027 if you carry in Virginia on an out-of-state permit.
+
+For the states that recognize no out-of-state permits, see [States That Don't Honor Concealed Carry Permits](/blog/states-that-dont-honor-concealed-carry-permits). Our [Virginia gun law guide](/virginia/gun-laws) covers the state's other rules.
+
+*Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
+  },
+  {
+    slug: "oregon-measure-114-supreme-court-ruling-2026",
+    title: "Oregon's Supreme Court Upheld Most of Measure 114. What Takes Effect, and When",
+    excerpt: "The Oregon Supreme Court upheld Measure 114's permit to purchase and 10-round magazine limit on December 3, 2026, struck the training and proficiency test, and narrowed the magazine ban. None of it applies before January 1, 2028.",
+    metaDescription: "Oregon Supreme Court Measure 114 ruling explained: permit to purchase upheld, training and test struck, magazine ban narrowed, and why nothing takes effect before January 1, 2028.",
+    category: "State Laws",
+    categorySlug: "state-laws",
+    publishedAt: "2026-12-28",
+    readTime: "5 min read",
+    content: `*This article reflects the Oregon Supreme Court's December 3, 2026 decision and Oregon law as of December 27, 2026, based on the court's ruling as reported and the legislature's own records. The legislature may change how the measure is carried out before it takes effect, and a federal challenge is still pending. This is general information, not legal advice.*
+
+On December 3, 2026, the Oregon Supreme Court upheld most of Ballot Measure 114, the permit-to-purchase and magazine law Oregon voters approved in November 2022. The court struck one part and narrowed another. None of it is in effect yet: under a 2026 law, the measure's permit and magazine provisions apply only from January 1, 2028.
+
+## What the court decided
+
+The case came up through Harney County Circuit Court, which had blocked the measure under the Oregon Constitution, and the Oregon Court of Appeals, which reversed in 2025. The Supreme Court affirmed and reversed in part and sent the case back to Harney County. The decision was limited to the Oregon Constitution's right to bear arms (Article I, section 27); it did not decide any Second Amendment question.
+
+According to reporting on the opinion by OPB and KATU:
+
+- **Permit to purchase: upheld.** Requiring a permit, with a background check, before buying a firearm does not violate the Oregon Constitution.
+- **Training course and in-person proficiency test: struck.** The court said the measure gave too little detail about the course and the test and no objective standards for assessing them.
+- **10-round magazine limit: upheld, but narrowed.** The court held the ban unconstitutional only as applied to magazines that could later be modified to hold more than 10 rounds. Without that language, the ban covers magazines that currently hold more than 10 rounds.
+
+The decision was not unanimous. Justice Christopher Garrett dissented and would have struck the magazine ban and the permit requirement.
+
+## When it takes effect
+
+Not before January 1, 2028. [HB 4145 (2026)](https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/HB4145), enacted as chapter 120 of Oregon Laws 2026, provides that the measure's permit requirement does not apply to firearm transfers before January 1, 2028, and that its large-capacity magazine provisions apply to conduct on or after that date. The bill also changed some permit eligibility rules.
+
+Senate President Rob Wagner has said he will introduce a bill in the 2027 session to set up the programs. What the permit process will look like in 2028, including who issues permits and what training, if any, will be required, is not settled.
+
+## What it means now
+
+- **Buying a firearm in Oregon today:** no permit to purchase is required. Oregon's existing background check requirement for transfers still applies.
+- **Magazines:** no state magazine capacity limit is in effect in Oregon as of December 2026. If the law takes effect as written on January 1, 2028, magazines holding more than 10 rounds would be covered. Read the final text, including any exceptions for magazines already owned, before then.
+- **The federal case:** a separate federal challenge under the Second Amendment is on hold at the Ninth Circuit while the U.S. Supreme Court decides related cases. For those, see our explainers on the [AR-15 case](/blog/supreme-court-ar15-ban-case-2026) and the [New Jersey magazine case](/blog/supreme-court-magazine-ban-davenport-2027).
+
+## Related reading
+
+- [Magazine capacity limits by state](/blog/magazine-capacity-limits-by-state-2026)
+- [Washington's permit to purchase, starting May 1, 2027](/blog/washington-permit-to-purchase-2027)
+- Our [Oregon gun law guide](/oregon/gun-laws)
+
+*Looking for local gun shops, ranges & instructors? Browse [FirearmSelect's listings by state and city](/dealers).*`,
+  },
 ];
 
 const slugs = blogPosts.map((p) => p.slug);

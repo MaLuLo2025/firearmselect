@@ -1340,6 +1340,30 @@ export const faqData: FaqEntry[] = [
       { label: "Firearm Storage Laws by State", href: "/blog/firearm-storage-laws-state-2026" },
     ],
   },
+  {
+    id: "virginia-recognizes-out-of-state-permit",
+    question: "Does Virginia still honor my out-of-state concealed carry permit?",
+    answer: "Yes, through June 30, 2027. Virginia ended its 14 written reciprocity agreements in December 2026, but Va. Code § 18.2-308.014 still recognizes a valid permit from any state if you are at least 21, carry government photo ID, show both on request and have never had a Virginia permit revoked. From July 1, 2027, Virginia will honor only permits from states the Attorney General lists as substantially similar, and the list was not yet published as of December 27, 2026. Virginia permit holders should check each destination state, because some states honored Virginia permits only by agreement. See our [explainer](/blog/virginia-concealed-carry-reciprocity-2027).",
+    keywords: ["Virginia", "reciprocity", "recognition", "out-of-state permit", "July 1, 2027", "SB 115", "Pennsylvania"],
+    category: "Concealed Carry",
+    relatedLinks: [
+      { label: "Virginia's Reciprocity Changes", href: "/blog/virginia-concealed-carry-reciprocity-2027" },
+      { label: "Virginia Gun Laws", href: "/virginia/gun-laws" },
+      { label: "Concealed Carry Reciprocity Guide", href: "/blog/concealed-carry-reciprocity-states" },
+    ],
+  },
+  {
+    id: "oregon-measure-114-in-effect",
+    question: "Is Oregon's Measure 114 in effect?",
+    answer: "Not yet. On December 3, 2026 the Oregon Supreme Court upheld most of Measure 114 under the state constitution, including the permit to purchase and the 10-round magazine limit (narrowed to magazines that currently hold more than 10 rounds), and struck the training course and proficiency test. HB 4145 (Oregon Laws 2026, chapter 120) makes the permit and magazine provisions apply only from January 1, 2028. Until then, no permit to purchase or magazine limit applies in Oregon. See our [explainer](/blog/oregon-measure-114-supreme-court-ruling-2026).",
+    keywords: ["Oregon", "Measure 114", "permit to purchase", "magazine", "10 rounds", "HB 4145", "2028"],
+    category: "Gun Laws",
+    relatedLinks: [
+      { label: "Oregon's Measure 114 Ruling", href: "/blog/oregon-measure-114-supreme-court-ruling-2026" },
+      { label: "Oregon Gun Laws", href: "/oregon/gun-laws" },
+      { label: "Magazine Capacity Limits by State", href: "/blog/magazine-capacity-limits-by-state-2026" },
+    ],
+  },
 ];
 
 export function getFaqsByCategory(category: string): FaqEntry[] {
